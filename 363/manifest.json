@@ -980,5 +980,16 @@
   "2862": 24994,
   "2863": 38194,
   "2859": 122446
+ },
+ "layout": {
+  "map": "363/map/（地圖包；目前未抽取，分類見該目錄README）",
+  "effects_spr": "363/basic/effects/spr/",
+  "effects_list_spr": "363/basic/effects/list-spr-363-需要的gfx.txt",
+  "skill_icons_tbt": "363/basic/icons/skill-icons-tbt/",
+  "sound_skill": "363/basic/sound/skill/（技能／特效音效，含怪物命中1391/1836/3016/3065/3074）",
+  "sound_equip": "363/basic/sound/equip/（穿脫裝2800-2863 wav＋equipsound-363.def）",
+  "sprites": "363/basic/sprites/（角色/怪物/NPC/變身；目前未抽取）",
+  "ui_dialog": "363/basic/ui-dialog/（對話框/HUD/UI；目前未抽取）",
+  "docs": "363/docs/"
  }
 }

@@ -3,8 +3,13 @@
 只放「已抽取、前端會用」的素材，不放原檔。
 
 ## 放什麼
-- `363/`：363 抽取素材（特效 spr、list.spr 定義、黑妖圖示 tbt、技能音效與穿脫裝 wav、equipsound 對照、manifest、交辦文件）
-  - 內容與 `loveckrs/Godot_lj1` 分支 `lj1_tcp_pet` 的 `lj1_web/android-tcp/363-materials/`（`4512ef42`）相同，之後以本倉庫為準、該處只留指標。
+- `363/`：363 抽取素材，分類見 `363/README.md`
+  - `363/map/`：地圖包素材（目前未抽取）
+  - `363/basic/effects/`：特效 SPR＋list.spr 定義
+  - `363/basic/icons/`：技能圖示 tbt
+  - `363/basic/sound/skill/`、`363/basic/sound/equip/`：技能音效／穿脫裝音效
+  - `363/basic/sprites/`、`363/basic/ui-dialog/`：精靈圖、對話框/HUD/UI（目前未抽取）
+  - 素材檔案與 `loveckrs/Godot_lj1` 分支 `lj1_tcp_pet` 的 `lj1_web/android-tcp/363-materials/`（`4512ef42`）相同，本倉庫已重新分類，之後以本倉庫為準、該處只留指標。
 - 之後 182 抽取素材放 `182/`，同樣只放抽取後檔案。
 
 ## 不放什麼
