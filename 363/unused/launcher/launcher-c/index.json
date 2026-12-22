@@ -1,0 +1,500 @@
+[
+ {
+  "name": "agreeBut.bmp",
+  "offset": 3656,
+  "original_size": 19860,
+  "stored_size": 17592
+ },
+ {
+  "name": "arrow_down.bmp",
+  "offset": 21248,
+  "original_size": 508,
+  "stored_size": 477
+ },
+ {
+  "name": "arrow_up.bmp",
+  "offset": 21725,
+  "original_size": 508,
+  "stored_size": 408
+ },
+ {
+  "name": "bar1.bmp",
+  "offset": 22133,
+  "original_size": 14460,
+  "stored_size": 1602
+ },
+ {
+  "name": "bar2.bmp",
+  "offset": 23735,
+  "original_size": 14460,
+  "stored_size": 1584
+ },
+ {
+  "name": "bar_span.bmp",
+  "offset": 25319,
+  "original_size": 6836,
+  "stored_size": 2753
+ },
+ {
+  "name": "bar_thumb.bmp",
+  "offset": 28072,
+  "original_size": 164,
+  "stored_size": 168
+ },
+ {
+  "name": "cancelBut.bmp",
+  "offset": 28240,
+  "original_size": 18880,
+  "stored_size": 17575
+ },
+ {
+  "name": "cancelServerBut.bmp",
+  "offset": 45815,
+  "original_size": 19860,
+  "stored_size": 18069
+ },
+ {
+  "name": "cc000.bmp",
+  "offset": 63884,
+  "original_size": 11848,
+  "stored_size": 5889
+ },
+ {
+  "name": "cc001.bmp",
+  "offset": 69773,
+  "original_size": 11848,
+  "stored_size": 5665
+ },
+ {
+  "name": "cc002.bmp",
+  "offset": 75438,
+  "original_size": 11848,
+  "stored_size": 6421
+ },
+ {
+  "name": "cc003.bmp",
+  "offset": 81859,
+  "original_size": 11848,
+  "stored_size": 5539
+ },
+ {
+  "name": "cc004.bmp",
+  "offset": 87398,
+  "original_size": 11848,
+  "stored_size": 5455
+ },
+ {
+  "name": "cc005.bmp",
+  "offset": 92853,
+  "original_size": 11848,
+  "stored_size": 5292
+ },
+ {
+  "name": "cc006.bmp",
+  "offset": 98145,
+  "original_size": 11848,
+  "stored_size": 5678
+ },
+ {
+  "name": "cc007.bmp",
+  "offset": 103823,
+  "original_size": 11848,
+  "stored_size": 6060
+ },
+ {
+  "name": "cc008.bmp",
+  "offset": 109883,
+  "original_size": 11848,
+  "stored_size": 5655
+ },
+ {
+  "name": "cc009.bmp",
+  "offset": 115538,
+  "original_size": 11848,
+  "stored_size": 5364
+ },
+ {
+  "name": "cc010.bmp",
+  "offset": 120902,
+  "original_size": 11848,
+  "stored_size": 5689
+ },
+ {
+  "name": "cc011.bmp",
+  "offset": 126591,
+  "original_size": 11848,
+  "stored_size": 6425
+ },
+ {
+  "name": "cc012.bmp",
+  "offset": 133016,
+  "original_size": 11848,
+  "stored_size": 6146
+ },
+ {
+  "name": "cc013.bmp",
+  "offset": 139162,
+  "original_size": 11848,
+  "stored_size": 5629
+ },
+ {
+  "name": "cc014.bmp",
+  "offset": 144791,
+  "original_size": 11848,
+  "stored_size": 5351
+ },
+ {
+  "name": "cc015.bmp",
+  "offset": 150142,
+  "original_size": 11848,
+  "stored_size": 5988
+ },
+ {
+  "name": "cc016.bmp",
+  "offset": 156130,
+  "original_size": 11848,
+  "stored_size": 6023
+ },
+ {
+  "name": "cc017.bmp",
+  "offset": 162153,
+  "original_size": 11848,
+  "stored_size": 5649
+ },
+ {
+  "name": "cc018.bmp",
+  "offset": 167802,
+  "original_size": 11848,
+  "stored_size": 5724
+ },
+ {
+  "name": "cc019.bmp",
+  "offset": 173526,
+  "original_size": 11848,
+  "stored_size": 5739
+ },
+ {
+  "name": "cc020.bmp",
+  "offset": 179265,
+  "original_size": 11848,
+  "stored_size": 5502
+ },
+ {
+  "name": "cc021.bmp",
+  "offset": 184767,
+  "original_size": 11848,
+  "stored_size": 5561
+ },
+ {
+  "name": "cc022.bmp",
+  "offset": 190328,
+  "original_size": 11848,
+  "stored_size": 5418
+ },
+ {
+  "name": "cc023.bmp",
+  "offset": 195746,
+  "original_size": 11848,
+  "stored_size": 5846
+ },
+ {
+  "name": "cc024.bmp",
+  "offset": 201592,
+  "original_size": 11848,
+  "stored_size": 6196
+ },
+ {
+  "name": "cc025.bmp",
+  "offset": 207788,
+  "original_size": 11848,
+  "stored_size": 5572
+ },
+ {
+  "name": "cc026.bmp",
+  "offset": 213360,
+  "original_size": 11848,
+  "stored_size": 6173
+ },
+ {
+  "name": "cc027.bmp",
+  "offset": 219533,
+  "original_size": 11848,
+  "stored_size": 5971
+ },
+ {
+  "name": "cc028.bmp",
+  "offset": 225504,
+  "original_size": 11848,
+  "stored_size": 5367
+ },
+ {
+  "name": "cc029.bmp",
+  "offset": 230871,
+  "original_size": 11848,
+  "stored_size": 6147
+ },
+ {
+  "name": "cc030.bmp",
+  "offset": 237018,
+  "original_size": 11848,
+  "stored_size": 5989
+ },
+ {
+  "name": "cc031.bmp",
+  "offset": 243007,
+  "original_size": 11848,
+  "stored_size": 5647
+ },
+ {
+  "name": "cc032.bmp",
+  "offset": 248654,
+  "original_size": 11848,
+  "stored_size": 5724
+ },
+ {
+  "name": "cc033.bmp",
+  "offset": 254378,
+  "original_size": 11848,
+  "stored_size": 5773
+ },
+ {
+  "name": "cc034.bmp",
+  "offset": 260151,
+  "original_size": 11848,
+  "stored_size": 6354
+ },
+ {
+  "name": "cc035.bmp",
+  "offset": 266505,
+  "original_size": 11848,
+  "stored_size": 5815
+ },
+ {
+  "name": "cc036.bmp",
+  "offset": 272320,
+  "original_size": 11848,
+  "stored_size": 6281
+ },
+ {
+  "name": "cc037.bmp",
+  "offset": 278601,
+  "original_size": 11848,
+  "stored_size": 6360
+ },
+ {
+  "name": "cc038.bmp",
+  "offset": 284961,
+  "original_size": 11848,
+  "stored_size": 6523
+ },
+ {
+  "name": "cc039.bmp",
+  "offset": 291484,
+  "original_size": 11848,
+  "stored_size": 6534
+ },
+ {
+  "name": "cc040.bmp",
+  "offset": 298018,
+  "original_size": 11848,
+  "stored_size": 6044
+ },
+ {
+  "name": "cc041.bmp",
+  "offset": 304062,
+  "original_size": 11848,
+  "stored_size": 5408
+ },
+ {
+  "name": "cc042.bmp",
+  "offset": 309470,
+  "original_size": 11848,
+  "stored_size": 4245
+ },
+ {
+  "name": "cc043.bmp",
+  "offset": 313715,
+  "original_size": 11848,
+  "stored_size": 3737
+ },
+ {
+  "name": "cc044.bmp",
+  "offset": 317452,
+  "original_size": 11848,
+  "stored_size": 3878
+ },
+ {
+  "name": "cc045.bmp",
+  "offset": 321330,
+  "original_size": 11848,
+  "stored_size": 5640
+ },
+ {
+  "name": "cc046.bmp",
+  "offset": 326970,
+  "original_size": 11848,
+  "stored_size": 6546
+ },
+ {
+  "name": "cc047.bmp",
+  "offset": 333516,
+  "original_size": 11848,
+  "stored_size": 6502
+ },
+ {
+  "name": "cc048.bmp",
+  "offset": 340018,
+  "original_size": 11848,
+  "stored_size": 6548
+ },
+ {
+  "name": "cc049.bmp",
+  "offset": 346566,
+  "original_size": 11848,
+  "stored_size": 6340
+ },
+ {
+  "name": "cc050.bmp",
+  "offset": 352906,
+  "original_size": 11848,
+  "stored_size": 6330
+ },
+ {
+  "name": "cc051.bmp",
+  "offset": 359236,
+  "original_size": 11848,
+  "stored_size": 6377
+ },
+ {
+  "name": "cc052.bmp",
+  "offset": 365613,
+  "original_size": 11848,
+  "stored_size": 6399
+ },
+ {
+  "name": "config.txt",
+  "offset": 372012,
+  "original_size": 2297,
+  "stored_size": 1430
+ },
+ {
+  "name": "disagreeBut.bmp",
+  "offset": 373442,
+  "original_size": 19860,
+  "stored_size": 19557
+ },
+ {
+  "name": "eula-k.txt",
+  "offset": 392999,
+  "original_size": 13099,
+  "stored_size": 8238
+ },
+ {
+  "name": "eula-kt.txt",
+  "offset": 401237,
+  "original_size": 13099,
+  "stored_size": 8238
+ },
+ {
+  "name": "eulaBG.bmp",
+  "offset": 409475,
+  "original_size": 956804,
+  "stored_size": 382054
+ },
+ {
+  "name": "exitBut.bmp",
+  "offset": 791529,
+  "original_size": 1180,
+  "stored_size": 934
+ },
+ {
+  "name": "hyper1.bmp",
+  "offset": 792463,
+  "original_size": 3904,
+  "stored_size": 1355
+ },
+ {
+  "name": "hyper2.bmp",
+  "offset": 793818,
+  "original_size": 1980,
+  "stored_size": 900
+ },
+ {
+  "name": "hyper3.bmp",
+  "offset": 794718,
+  "original_size": 1980,
+  "stored_size": 925
+ },
+ {
+  "name": "hyper4.bmp",
+  "offset": 795643,
+  "original_size": 1980,
+  "stored_size": 958
+ },
+ {
+  "name": "hyper5.bmp",
+  "offset": 796601,
+  "original_size": 1980,
+  "stored_size": 884
+ },
+ {
+  "name": "page01.bmp",
+  "offset": 797485,
+  "original_size": 2692,
+  "stored_size": 1882
+ },
+ {
+  "name": "page02.bmp",
+  "offset": 799367,
+  "original_size": 2692,
+  "stored_size": 1874
+ },
+ {
+  "name": "page03.bmp",
+  "offset": 801241,
+  "original_size": 2692,
+  "stored_size": 1831
+ },
+ {
+  "name": "recoverBut.bmp",
+  "offset": 803072,
+  "original_size": 19860,
+  "stored_size": 16242
+ },
+ {
+  "name": "selNonPVPBut.bmp",
+  "offset": 819314,
+  "original_size": 18040,
+  "stored_size": 10497
+ },
+ {
+  "name": "selPVPBut.bmp",
+  "offset": 829811,
+  "original_size": 18040,
+  "stored_size": 10233
+ },
+ {
+  "name": "serverBG.bmp",
+  "offset": 840044,
+  "original_size": 956804,
+  "stored_size": 765942
+ },
+ {
+  "name": "startBut.bmp",
+  "offset": 1605986,
+  "original_size": 25172,
+  "stored_size": 23968
+ },
+ {
+  "name": "temp.bmp",
+  "offset": 1629954,
+  "original_size": 11848,
+  "stored_size": 6586
+ },
+ {
+  "name": "updateBG.bmp",
+  "offset": 1636540,
+  "original_size": 956804,
+  "stored_size": 681783
+ }
+]

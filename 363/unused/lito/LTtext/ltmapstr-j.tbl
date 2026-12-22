@@ -1,0 +1,56 @@
+57
+deathmatch#Candlestand 
+;deathmatch#Red Stairs  
+;deathmatch#3 - Arena
+deathmatch#Garden#minimap#xseg1#yseg1#xPos32831#yPos32768
+deathmatch#Crossroad
+deathmatch#Orc Altar
+deathmatch#Tower
+deathmatch#Fatality(Trap)
+deathmatch#Fatality
+honormatch#The Glory#minimap#xseg1#yseg1#xPos32831#yPos32768
+;questbattle#Gateway
+honormatch#Water Curtain#minimap#xseg1#yseg1#xPos32831#yPos32768
+questbattle#HellGate
+deathmatch#Temple
+;honormatch#Ceremony
+deathmatch#Secret Chamber
+honormatch#Sacred Fire
+questbattle#Quest Race (Lv1)
+questbattle#Quest Race (Lv2)
+questbattle#Quest Race (Lv3)
+questbattle#Quest Race2(Lv4)
+questbattle#Quest Race2(Lv5)
+no exist#no exsist
+honormatch#Sanctuary#minimap#xseg1#yseg1#xPos32831#yPos32768
+deathmatch#Antechamber
+deathmatch#Square
+questbattle#Terrible Quest
+honormatch#enterance#minimap#xseg1#yseg1#xPos32767#yPos32768
+deathmatch#Oriental Manor
+honormatch#Oriental Garden#minimap#xseg1#yseg1#xPos32767#yPos32768
+deathmatch#Inevitability#minimap#xseg1#yseg1#xPos32767#yPos32768
+honormatch#Chaotic Temple#minimap#xseg2#yseg2#xPos32831#yPos32768
+no exist#no exsist
+deathmatch#Lodun City (Death)#minimap#xseg2#yseg2#xPos32831#yPos32768
+honormatch#Lodun City (Honor)#minimap#xseg3#yseg3#xPos32831#yPos32832
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+timeattack#Field of Death (Lv1)
+timeattack#Field of Death (Lv2)
+timeattack#Field of Death (Lv3)
+;timeattack#The Last Judgment
+no exist#no exsist
+;siegewar#The Twin Castle#minimap#xseg2#yseg2#xPos32760#yPos32768
+;deathmatch#X-mas City (Event)
+siegewar#Rainbird#minimap#xseg3#yseg3#xPos32767#yPos32704
+siegewar#Rainbird#minimap#xseg3#yseg3#xPos32831#yPos32768
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist

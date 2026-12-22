@@ -1,0 +1,349 @@
+350
+6
+45 95 209 ; field zone name 0 blue
+10 173 90 ; 1-19 zone 1 green
+174 157 14 ; 20-29 zone 2 yellow
+213 130 23 ; 30-39 zone 3 orange
+222 60 60 ; 40-49 zone 4 red
+133 14 189 ; 50-99 zone 5 purple
+
+; Zone Infomation
+"»¡¸Ü¤§®q" 0 0 0 0 0 0 ;Talking Island
+"«_ÀI¬}¸] 1¼Ó" 1 1 0 0 0 0 ;Talking island dungeon B1
+"«_ÀI¬}¸] 2¼Ó" 1 2 0 0 0 0 ;Talking island dungeon B2
+"¥Ì¯S¤§®a" 0 3 0 0 0 0 ;Gunter's house
+"©¹¥j¾|¤Bªº²î" 0 5 0 0 0 0 ;Ship talking island to aden world
+"©¹»¡¸Ü¤§®qªº²î" 0 6 0 0 0 0 ;Ship aden world to talking island
+"¥j¾|¤B¦aºÊ 1¼Ó" 1 7 0 0 0 0 ;Dungeon in gludio B1
+"¥j¾|¤B¦aºÊ 2¼Ó" 1 8 0 0 0 0 ;Dungeon in gludio B2
+"¥j¾|¤B¦aºÊ 3¼Ó" 1 9 0 0 0 0 ;Dungeon in gludio B3
+"¥j¾|¤B¦aºÊ 4¼Ó" 1 10 0 0 0 0 ;Dungeon in gludio B4
+"¥j¾|¤B¦aºÊ 5¼Ó" 1 11 0 0 0 0 ;Dungeon in gludio B5
+"¥j¾|¤B¦aºÊ 6¼Ó" 1 12 0 0 0 0 ;Dungeon in gludio B6
+"¥j¾|¤B¦aºÊ 7¼Ó" 1 13 0 0 0 0 ;Dungeon in gludio B7
+"®ü©³ÀG¹D" 1 14 0 0 0 0 ;Underworld path
+"ªÖ¯S¤º«°" 0 15 0 0 0 0 ;Kent inner castle
+"«¢¥Å¬ã¨s©Ò" 0 16 0 0 0 0 ;Hardin's lab
+"®R¾|©¬¬}¥Þ" 0 17 0 0 0 0 ;Nerupa's house
+"³£¨Ø³Ç¿Õ¦aºÊ" 0 18 0 0 0 0 ;Dupelgenon dungeon
+"¯vÀs¬}¥Þ 1¼Ó" 1 19 0 0 0 0 ;Dungeon in Elven forest B1
+"¯vÀs¬}¥Þ 2¼Ó" 1 20 0 0 0 0 ;Dungeon in Elven forest B2
+"¯vÀs¬}¥Þ 3¼Ó" 1 21 0 0 0 0 ;Dungeon in Elven forest B3
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 22 0 0 0 0 ;Gerard test dungeon
+"­·¤ì«°¦aºÊ 1¼Ó" 1 23 0 0 0 0 ;Windawood castle dungeon
+"­·¤ì«°¦aºÊ 2¼Ó" 2 24 0 0 0 0 ;Windawood castle dungeon
+"ÃM¤h¬}¥Þ 1¼Ó" 1 25 0 0 0 0 ;Dungeon in windawood B1
+"ÃM¤h¬}¥Þ 2¼Ó" 1 26 0 0 0 0 ;Dungeon in windawood B2
+"ÃM¤h¬}¥Þ 3¼Ó" 1 27 0 0 0 0 ;Dungeon in windawood B3
+"ÃM¤h¬}¥Þ 4¼Ó" 2 28 0 0 0 0 ;Dungeon in windawood B4
+"­·¤ì«°¤º«°" 0 29 0 0 0 0 ;Windawood inner castle
+"Às¤§¨¦¦aºÊ 1¼Ó" 2 30 0 0 0 0 ;Dungeon in dragon valley B1
+"Às¤§¨¦¦aºÊ 2¼Ó" 2 31 0 0 0 0 ;Dungeon in dragon valley B2
+"Às¤§¨¦¦aºÊ 3¼Ó" 2 32 0 0 0 0 ;Dungeon in dragon valley B3
+"Às¤§¨¦¦aºÊ 4¼Ó" 2 33 0 0 0 0 ;Dungeon in dragon valley B4
+"Às¤§¨¦¦aºÊ 5¼Ó" 2 35 0 0 0 0 ;Dungeon in dragon valley B5
+"Às¤§¨¦¦aºÊ 6¼Ó" 2 36 0 0 0 0 ;Dungeon in dragon valley B6
+"¦w¶ð©Ô´µ´Ï®§¦a" 5 37 0 0 0 0 ;Lair of Antharas
+"¥¨ÃÆ¬}¥Þ" 1 43 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 44 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 45 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 46 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 47 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 48 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 49 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¬}¥Þ" 1 50 0 0 0 0 ;Ant cave
+"¥¨ÃÆ¤k¬Ó´Ï®§¦a" 2 51 0 0 0 0 ;Ant cave
+"©_©¥¤º«°" 0 52 0 0 0 0 ;Giran inner castle
+"©_©¥¦aºÊ 1¼Ó" 1 53 0 0 0 0 ;Dungeon in giran B1
+"©_©¥¦aºÊ 2¼Ó" 1 54 0 0 0 0 ;Dungeon in giran B2
+"©_©¥¦aºÊ 3¼Ó" 1 55 0 0 0 0 ;Dungeon in giran B3
+"©_©¥¦aºÊ 4¼Ó" 1 56 0 0 0 0 ;Dungeon in giran B4
+"ºq°Û¤§®q" 0 57 0 0 0 0 ;Singing island
+"ÁôÂÃ¤§¨¦" 0 58 0 0 0 0 ;Hidden valley
+"®ü­µ¦aºÊ 1¼Ó" 1 59 0 0 0 0 ;Dungeon of Eva kingdom B1
+"®ü­µ¦aºÊ 2¼Ó" 1 60 0 0 0 0 ;Dungeon of Eva kingdom B2
+"®ü­µ¦aºÊ 3¼Ó" 2 61 0 0 0 0 ;Dungeon of Eva kingdom B3
+"¥ì«½¯«·µ" 0 62 0 0 0 0 ;Sanctury of Eva
+"®ü­µ¦aºÊ 4¼Ó" 1 63 0 0 0 0 ;Kingdom of Eva
+"®ü­µ¤º«°" 0 64 0 0 0 0 ;Heine inner castle
+"ªk§Q©ù´Ï®§¦a" 5 65 0 0 0 0 ;Lair of Fafurion
+"¨Ü¾§¬}¥Þ" 0 66 0 0 0 0 ;Dwarf cave
+"¤Ú©Ô¥d´µ´Ï®§¦a" 5 67 0 0 0 0 ;Lair of Valakas
+"ºq°Û¤§®q" 1 68 0 0 0 0 ;Singing island
+"ÁôÂÃ¤§¨¦" 1 69 0 0 0 0 ;Hidden valley
+"ªL¼w«ôº¸´Ï®§¦a" 5 4 34065 33053 34017 32948 ;Lair of Lindvior
+"¿ò§Ñ¤§®q" 3 70 0 0 0 0 ;Forgotten island
+"¤ô´¹¬}¥Þ 1¼Ó" 2 72 0 0 0 0 ;Oren ice dungeon B1
+"¤ô´¹¬}¥Þ 2¼Ó" 2 73 0 0 0 0 ;Oren ice dungeon B2
+"¤ô´¹¬}¥Þ 3¼Ó" 2 74 0 0 0 0 ;Oren ice dungeon B3
+"¶H¤ú¶ð 1¼Ó" 1 75 0 0 0 0 ;Oren tower of ivory 1F
+"¶H¤ú¶ð 2¼Ó" 1 76 0 0 0 0 ;Oren tower of ivory 2F
+"¶H¤ú¶ð 3¼Ó" 1 77 0 0 0 0 ;Oren tower of ivory 3F
+"¶H¤ú¶ð 4¼Ó" 1 78 0 0 0 0 ;Oren tower of ivory 4F
+"¶H¤ú¶ð 5¼Ó" 1 79 0 0 0 0 ;Oren tower of ivory 5F
+"¶H¤ú¶ð 6¼Ó" 1 80 0 0 0 0 ;Oren tower of ivory 6F
+"¶H¤ú¶ð 7¼Ó" 1 81 0 0 0 0 ;Oren tower of ivory 7F
+"¶H¤ú¶ð 8¼Ó" 3 82 0 0 0 0 ;Oren tower of ivory 8F
+"©¹¿ò§Ñ¤§®qªº²î" 0 83 0 0 0 0 ;Ship aden world to forgotten island
+"©¹®ü­µªº²î" 0 84 0 0 0 0 ;Ship forgotten island to Aden world
+"ºq°Û¤§®q¦aºÊ" 1 85 0 0 0 0 ;Singing island dungeon
+"ÁôÂÃ¤§¨¦¦aºÊ" 1 86 0 0 0 0 ;Hidden valley dungeon
+"©¬¥j¬}¥Þ" 0 87 0 0 0 0 ;Newbie dungeon
+"©_©¥Äv§Þ³õ" 0 88 0 0 0 0 ;Giran Colosseum
+"©_©¥Äv§Þ³õ" 0 89 0 0 0 0 ;Giran Colosseum
+"©_©¥Äv§Þ³õ" 0 90 0 0 0 0 ;Giran Colosseum
+"»¡¸Ü¤§®qÄv§Þ³õ" 0 91 0 0 0 0 ;Talking island Colosseum
+"¥j¾|¤BÄv§Þ³õ" 0 92 0 0 0 0 ;Gludio Colosseum
+"ªÖ¯SÄv§Þ³õ" 0 93 0 0 0 0 ;Kent Colosseum
+"­·¤ìÄv§Þ³õ" 0 94 0 0 0 0 ;Windawood Colosseum
+"»ÈÃM¤hÄv§Þ³õ" 0 95 0 0 0 0 ;Silver knight Colosseum
+"¤Ú©Ô¥d´µ¤§¸]Äv§Þ³õ" 0 96 0 0 0 0 ;Lair of Valakas Colosseum
+"®ü­µÄv§Þ³õ" 0 97 0 0 0 0 ;Heine Colosseum
+"«Â¹yÄv§Þ³õ" 0 98 0 0 0 0 ;Welldone Colosseum
+"ºÞ²zªÌ©Ð¶¡" 0 99 0 0 0 0 ;Healper's room
+"¶ÆºC¤§¶ð 1¼Ó" 0 101 0 0 0 0 ;Oman tower 1F
+"¶ÆºC¤§¶ð 2¼Ó" 3 102 0 0 0 0 ;Oman tower 2F
+"¶ÆºC¤§¶ð 3¼Ó" 3 103 0 0 0 0 ;Oman tower 3F
+"¶ÆºC¤§¶ð 4¼Ó" 2 104 0 0 0 0 ;Oman tower 4F
+"¶ÆºC¤§¶ð 5¼Ó" 3 105 0 0 0 0 ;Oman tower 5F
+"¶ÆºC¤§¶ð 6¼Ó" 1 106 0 0 0 0 ;Oman tower 6F
+"¶ÆºC¤§¶ð 7¼Ó" 3 107 0 0 0 0 ;Oman tower 7F
+"¶ÆºC¤§¶ð 8¼Ó" 1 108 0 0 0 0 ;Oman tower 8F
+"¶ÆºC¤§¶ð 9¼Ó" 3 109 0 0 0 0 ;Oman tower 9F
+"¶ÆºC¤§¶ð 10¼Ó" 3 110 0 0 0 0 ;Oman tower 10F
+"¶ÆºC¤§¶ð 11¼Ó" 3 111 0 0 0 0 ;Oman tower 11F
+"¶ÆºC¤§¶ð 12¼Ó" 3 112 0 0 0 0 ;Oman tower 12F
+"¶ÆºC¤§¶ð 13¼Ó" 3 113 0 0 0 0 ;Oman tower 13F
+"¶ÆºC¤§¶ð 14¼Ó" 1 114 0 0 0 0 ;Oman tower 14F
+"¶ÆºC¤§¶ð 15¼Ó" 3 115 0 0 0 0 ;Oman tower 15F
+"¶ÆºC¤§¶ð 16¼Ó" 1 116 0 0 0 0 ;Oman tower 16F
+"¶ÆºC¤§¶ð 17¼Ó" 3 117 0 0 0 0 ;Oman tower 17F
+"¶ÆºC¤§¶ð 18¼Ó" 1 118 0 0 0 0 ;Oman tower 18F
+"¶ÆºC¤§¶ð 19¼Ó" 3 119 0 0 0 0 ;Oman tower 19F
+"¶ÆºC¤§¶ð 20¼Ó" 4 120 0 0 0 0 ;Oman tower 20F
+"¶ÆºC¤§¶ð 21¼Ó" 3 121 0 0 0 0 ;Oman tower 21F
+"¶ÆºC¤§¶ð 22¼Ó" 4 122 0 0 0 0 ;Oman tower 22F
+"¶ÆºC¤§¶ð 23¼Ó" 4 123 0 0 0 0 ;Oman tower 23F
+"¶ÆºC¤§¶ð 24¼Ó" 2 124 0 0 0 0 ;Oman tower 24F
+"¶ÆºC¤§¶ð 25¼Ó" 4 125 0 0 0 0 ;Oman tower 25F
+"¶ÆºC¤§¶ð 26¼Ó" 1 126 0 0 0 0 ;Oman tower 26F
+"¶ÆºC¤§¶ð 27¼Ó" 4 127 0 0 0 0 ;Oman tower 27F
+"¶ÆºC¤§¶ð 28¼Ó" 2 128 0 0 0 0 ;Oman tower 28F
+"¶ÆºC¤§¶ð 29¼Ó" 4 129 0 0 0 0 ;Oman tower 29F
+"¶ÆºC¤§¶ð 30¼Ó" 4 130 0 0 0 0 ;Oman tower 30F
+"¶ÆºC¤§¶ð 31¼Ó" 4 131 0 0 0 0 ;Oman tower 31F
+"¶ÆºC¤§¶ð 32¼Ó" 4 132 0 0 0 0 ;Oman tower 32F
+"¶ÆºC¤§¶ð 33¼Ó" 4 133 0 0 0 0 ;Oman tower 33F
+"¶ÆºC¤§¶ð 34¼Ó" 1 134 0 0 0 0 ;Oman tower 34F
+"¶ÆºC¤§¶ð 35¼Ó" 4 135 0 0 0 0 ;Oman tower 35F
+"¶ÆºC¤§¶ð 36¼Ó" 1 136 0 0 0 0 ;Oman tower 36F
+"¶ÆºC¤§¶ð 37¼Ó" 4 137 0 0 0 0 ;Oman tower 37F
+"¶ÆºC¤§¶ð 38¼Ó" 2 138 0 0 0 0 ;Oman tower 38F
+"¶ÆºC¤§¶ð 39¼Ó" 4 139 0 0 0 0 ;Oman tower 39F
+"¶ÆºC¤§¶ð 40¼Ó" 4 140 0 0 0 0 ;Oman tower 40F
+"¶ÆºC¤§¶ð 41¼Ó" 4 141 0 0 0 0 ;Oman tower 41F
+"¶ÆºC¤§¶ð 42¼Ó" 4 142 0 0 0 0 ;Oman tower 42F
+"¶ÆºC¤§¶ð 43¼Ó" 4 143 0 0 0 0 ;Oman tower 43F
+"¶ÆºC¤§¶ð 44¼Ó" 2 144 0 0 0 0 ;Oman tower 44F
+"¶ÆºC¤§¶ð 45¼Ó" 4 145 0 0 0 0 ;Oman tower 45F
+"¶ÆºC¤§¶ð 46¼Ó" 1 146 0 0 0 0 ;Oman tower 46F
+"¶ÆºC¤§¶ð 47¼Ó" 4 147 0 0 0 0 ;Oman tower 47F
+"¶ÆºC¤§¶ð 48¼Ó" 2 148 0 0 0 0 ;Oman tower 48F
+"¶ÆºC¤§¶ð 49¼Ó" 4 149 0 0 0 0 ;Oman tower 49F
+"¶ÆºC¤§¶ð 50¼Ó" 4 150 0 0 0 0 ;Oman tower 50F
+"¶ÆºC¤§¶ð 51¼Ó" 4 151 0 0 0 0 ;Oman tower 51F
+"¶ÆºC¤§¶ð 52¼Ó" 4 152 0 0 0 0 ;Oman tower 52F
+"¶ÆºC¤§¶ð 53¼Ó" 4 153 0 0 0 0 ;Oman tower 53F
+"¶ÆºC¤§¶ð 54¼Ó" 2 154 0 0 0 0 ;Oman tower 54F
+"¶ÆºC¤§¶ð 55¼Ó" 4 155 0 0 0 0 ;Oman tower 55F
+"¶ÆºC¤§¶ð 56¼Ó" 1 156 0 0 0 0 ;Oman tower 56F
+"¶ÆºC¤§¶ð 57¼Ó" 4 157 0 0 0 0 ;Oman tower 57F
+"¶ÆºC¤§¶ð 58¼Ó" 2 158 0 0 0 0 ;Oman tower 58F
+"¶ÆºC¤§¶ð 59¼Ó" 4 159 0 0 0 0 ;Oman tower 59F
+"¶ÆºC¤§¶ð 60¼Ó" 5 160 0 0 0 0 ;Oman tower 60F
+"¶ÆºC¤§¶ð 61¼Ó" 4 161 0 0 0 0 ;Oman tower 61F
+"¶ÆºC¤§¶ð 62¼Ó" 4 162 0 0 0 0 ;Oman tower 62F
+"¶ÆºC¤§¶ð 63¼Ó" 4 163 0 0 0 0 ;Oman tower 63F
+"¶ÆºC¤§¶ð 64¼Ó" 2 164 0 0 0 0 ;Oman tower 64F
+"¶ÆºC¤§¶ð 65¼Ó" 4 165 0 0 0 0 ;Oman tower 65F
+"¶ÆºC¤§¶ð 66¼Ó" 1 166 0 0 0 0 ;Oman tower 66F
+"¶ÆºC¤§¶ð 67¼Ó" 4 167 0 0 0 0 ;Oman tower 67F
+"¶ÆºC¤§¶ð 68¼Ó" 2 168 0 0 0 0 ;Oman tower 68F
+"¶ÆºC¤§¶ð 69¼Ó" 4 169 0 0 0 0 ;Oman tower 69F
+"¶ÆºC¤§¶ð 70¼Ó" 5 170 0 0 0 0 ;Oman tower 70F
+"¶ÆºC¤§¶ð 71¼Ó" 4 171 0 0 0 0 ;Oman tower 71F
+"¶ÆºC¤§¶ð 72¼Ó" 4 172 0 0 0 0 ;Oman tower 72F
+"¶ÆºC¤§¶ð 73¼Ó" 4 173 0 0 0 0 ;Oman tower 73F
+"¶ÆºC¤§¶ð 74¼Ó" 2 174 0 0 0 0 ;Oman tower 74F
+"¶ÆºC¤§¶ð 75¼Ó" 5 175 0 0 0 0 ;Oman tower 75F
+"¶ÆºC¤§¶ð 76¼Ó" 1 176 0 0 0 0 ;Oman tower 76F
+"¶ÆºC¤§¶ð 77¼Ó" 4 177 0 0 0 0 ;Oman tower 77F
+"¶ÆºC¤§¶ð 78¼Ó" 2 178 0 0 0 0 ;Oman tower 78F
+"¶ÆºC¤§¶ð 79¼Ó" 5 179 0 0 0 0 ;Oman tower 79F
+"¶ÆºC¤§¶ð 80¼Ó" 5 180 0 0 0 0 ;Oman tower 80F
+"¶ÆºC¤§¶ð 81¼Ó" 5 181 0 0 0 0 ;Oman tower 81F
+"¶ÆºC¤§¶ð 82¼Ó" 5 182 0 0 0 0 ;Oman tower 82F
+"¶ÆºC¤§¶ð 83¼Ó" 5 183 0 0 0 0 ;Oman tower 83F
+"¶ÆºC¤§¶ð 84¼Ó" 3 184 0 0 0 0 ;Oman tower 84F
+"¶ÆºC¤§¶ð 85¼Ó" 5 185 0 0 0 0 ;Oman tower 85F
+"¶ÆºC¤§¶ð 86¼Ó" 1 186 0 0 0 0 ;Oman tower 86F
+"¶ÆºC¤§¶ð 87¼Ó" 5 187 0 0 0 0 ;Oman tower 87F
+"¶ÆºC¤§¶ð 88¼Ó" 3 188 0 0 0 0 ;Oman tower 88F
+"¶ÆºC¤§¶ð 89¼Ó" 5 189 0 0 0 0 ;Oman tower 89F
+"¶ÆºC¤§¶ð 90¼Ó" 5 190 0 0 0 0 ;Oman tower 90F
+"¶ÆºC¤§¶ð 91¼Ó" 5 191 0 0 0 0 ;Oman tower 91F
+"¶ÆºC¤§¶ð 92¼Ó" 5 192 0 0 0 0 ;Oman tower 92F
+"¶ÆºC¤§¶ð 93¼Ó" 5 193 0 0 0 0 ;Oman tower 93F
+"¶ÆºC¤§¶ð 94¼Ó" 5 194 0 0 0 0 ;Oman tower 94F
+"¶ÆºC¤§¶ð 95¼Ó" 5 195 0 0 0 0 ;Oman tower 95F
+"¶ÆºC¤§¶ð 96¼Ó" 1 196 0 0 0 0 ;Oman tower 96F
+"¶ÆºC¤§¶ð 97¼Ó" 5 197 0 0 0 0 ;Oman tower 97F
+"¶ÆºC¤§¶ð 98¼Ó" 5 198 0 0 0 0 ;Oman tower 98F
+"¶ÆºC¤§¶ð 99¼Ó" 5 199 0 0 0 0 ;Oman tower 99F
+"¶ÆºC¤§¶ð 100¼Ó" 5 200 0 0 0 0 ;Oman tower 100F
+"ªk®v¸Õ·Ò¦aºÊ" 1 201 0 0 0 0 ;Mage quest dungeon
+"ªk®v¸Õ·Ò¦aºÊ" 1 202 0 0 0 0 ;Mage quest dungeon
+"ªk®v¸Õ·Ò¦aºÊ" 1 203 0 0 0 0 ;Mage quest dungeon
+"ªk®v¸Õ·Ò¦aºÊ" 1 204 0 0 0 0 ;Mage quest dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 209 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 210 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 211 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 212 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 3 213 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 214 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 215 0 0 0 0 ;Darkelf dungeon
+"¶Â·t§¯ºë¦aºÊ" 1 216 0 0 0 0 ;Darkelf dungeon
+"ÅÜºØ¥¨ÃÆ¦aºÊ" 1 217 0 0 0 0 ;Mutant ant dungeon
+"ÅÜºØ¥¨ÃÆ¦aºÊ" 1 218 0 0 0 0 ;Mutant ant dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 221 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 222 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 223 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 224 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 225 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 226 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 227 0 0 0 0 ;Gerard test dungeon
+"³Ç·ç¼wªº¸Õ·Ò¦aºÊ" 1 228 0 0 0 0 ;Gerard test dungeon
+"¦N©iªº±K«Ç" 0 237 0 0 0 0 ;Jim dungeon
+"¨È¤B¤º«°" 0 300 0 0 0 0 ;Aden inner castle
+"¶ÆºC¤§¶ð¦a¤U¤ô¸ôÈ" 0 301 0 0 0 0 ;Oman tower underground path
+"ÁÉµá¨È¦aºÊ" 0 302 0 0 0 0 ;Sepia dungeon
+"¹Ú¤Û¤§®q" 3 303 0 0 0 0 ;Island of phantasm
+"¨IÀq¬}¥Þ" 1 304 0 0 0 0 ;Silence cave
+"¥¬¾|­}¥d¬}¥Þ" 1 305 0 0 0 0 ;Elder cave
+"¶Â·t§¯ºë¸Õ·Ò¦aºÊ" 1 306 0 0 0 0 ;Dungeon of evil thoughts
+"©Ô´µ¶ð¤Ú¼w¦a¤U¬}¥Þ 1¼Ó" 1 307 0 0 0 0 ;Diad route B1
+"©Ô´µ¶ð¤Ú¼w¦a¤U¬}¥Þ 2¼Ó" 1 308 0 0 0 0 ;Diad route B2
+"©Ô´µ¶ð¤Ú¼w¦a¤U¬}¥Þ 3¼Ó" 1 309 0 0 0 0 ;Diad route B3
+"¦aº»" 0 666 0 0 0 0 ;The hell
+"¥j¥N¤HªÅ¶¡ 1F" 1 2000 0 0 0 0
+"¥j¥N¤HªÅ¶¡ 2F" 4 2001 0 0 0 0
+"¥j¥N¤HªÅ¶¡ 3F" 4 2002 0 0 0 0
+"¥j¥N¤HªÅ¶¡ 4F" 3 2003 0 0 0 0
+"§¯Å]´ËªL" 0 4 32511 32191 32960 32537 ;Orcish Forest
+"¥j¾|¤B" 0 4 32512 32537 32960 33023 ;Gludio
+"­·¤ì" 0 4 32512 33023 32960 33535 ;Windawood
+"§¯´Ë" 0 4 32960 32191 33216 32511 ;Elven Forest
+"ªÖ¯S" 0 4 32960 32511 33280 33023 ;Kent
+"ªÖ¯S" 0 4 33088 33023 33280 33087 ; Kent2
+"»ÈÃM¤h§ø²ø" 0 4 32960 33023 33088 33087 ;Silver knight Town
+"»ÈÃM¤h§ø²ø" 0 4 32959 33087 33280 33535 ;Silver knight Town2
+"Às¤§¨¦" 0 4 33216 32191 33472 32511 ;Dragon valley
+"¤õÀs¸]" 0 4 33472 32191 33856 32511 ;Lair of Valakas
+"«Â¹y" 0 4 33536 32511 33856 32575 ;Lair of Valakas2
+"©_©¥" 0 4 33280 32511 33536 33023 ;Giran
+"©_©¥" 0 4 33536 32575 33920 33023 ;Giran2
+"®ü­µ" 0 4 33280 33023 33792 33535 ;Heine
+"¼Ú·ç" 0 4 33856 32191 33920 32575 ;Oren
+"¼Ú·ç" 0 4 33920 32127 34304 32739 ;Oren2
+"¨È¤B" 0 4 33920 32739 34304 33023 ;Aden
+"¨È¤B" 0 4 33792 33023 34304 33535 ;Aden2
+"®ÈÀ]" 0 17492 0 0 0 0 ;Auberge
+"¥j¾|¤B°Ó©±§ø" 0 340 0 0 0 0 ;Gludin market
+"©_©¥°Ó©±§ø" 0 350 0 0 0 0 ;Giran market
+"¼Ú·ç°Ó©±§ø" 0 360 0 0 0 0 ;Oren market
+"»ÈÃM¤h°Ó©±§ø" 0 370 0 0 0 0 ;Silver Knight market
+"¼Ú©i¦aºÊ" 0 310 0 0 0 0 ;Oum dungeon
+"¨f¨È±o­n¶ë" 3 320 0 0 0 0 ;Diad Fortress
+"Äqª«¬}¥Þ" 0 330 0 0 0 0 ;Mineral cave
+"ªÖ¯S«°¦aºÊ 1¼Ó" 3 240 0 0 0 0 ;Kent Castle Dungeon 1F
+"ªÖ¯S«°¦aºÊ 2¼Ó" 3 241 0 0 0 0 ;Kent Castle Dungeon 2F
+"ªÖ¯S«°¦aºÊ 3¼Ó" 3 242 0 0 0 0 ;Kent Castle Dungeon 3F
+"ªÖ¯S«°¦aºÊ 4¼Ó" 4 243 0 0 0 0 ;Kent Castle Dungeon 4F
+"¥j¥N¥¨¤H¤§¹Ó" 5 400 32728 32853 32788 33016 ;Ruin of Ancient Giant
+"¥j¥N¥¨¤H¤§¹Ó" 5 400 32787 32905 32860 33014 ;Ruin of Ancient Giant
+"¥j¥N¥¨¤H¤§¹Ó" 5 400 32767 32827 32798 32854 ;Ruin of Ancient Giant
+"¤j¬}¥Þ©è§Ü­x¦a°Ï" 3 400 32566 32865 32574 32867 ; ©è§Ü¦a°Ï¨ä¥L¤G
+"¤j¬}¥Þ©è§Ü­x¦a°Ï" 3 400 32552 32873 32554 32879 ; ©è§Ü¦a°Ï¨ä¥L¤@
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32890 32677 32899 32682 ; Áô¹P¦a°Ï¨ä¥L¤T
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32890 32677 32899 32683 ; Áô¹P¦a°Ï¨ä¥L¥|
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32708 32794 32747 32832 ; Áô¹P¦a°Ï¥|
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32536 32958 32552 32991 ; Áô¹P¦a°Ï¤T
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32552 32865 32583 32991 ; Áô¹P¦a°Ï¤G
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32698 32650 32735 32717 ; ¼Ú©i¦a°Ï
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32622 32811 32636 32816 ; Áô¹P¦a°Ï¨ä¥L¤T
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32837 32590 32890 32629 ; ºëÆF¦a°Ï
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32735 32629 32890 32729 ; ¼Ú©i¦a°Ï¤G
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32583 32816 32727 33004 ; Áô¹PªÌ¦a°Ï¤@
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32817 32852 32863 32871 ; ¦a©³´ò¦a°Ï¤T
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32918 32923 32996 32999 ; ¦a©³´ò¦a°Ï¤G
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 400 32863 32828 32918 32939 ; ¦a©³´ò¦a°Ï¤@
+"¤j¬}¥Þ©è§Ü­x¦a°Ï" 3 400 0 0 0 0 ;Cavern
+"¤j¬}¥Þ©è§Ü­x¦a°Ï" 3 401 32705 32768 32777 32807 ; ©è§Ü¦a ¼Ú©i ³sµ²
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 401 32782 32787 32819 32814 ; Áô¹P¦a¥_¤è¼o¼V
+"¤j¬}¥ÞÁô¹PªÌ¦a°Ï" 3 401 32793 32832 32819 32876 ; Áô¹P¦a¦a©³´ò
+"Å]±Ú¯«·µ" 5 410 0 0 0 0 ;Sanctuary of Evil
+"¦a©³´ò" 3 420 0 0 0 0 ;Abyss Lake
+"ºëÆF¹Ó¥Þ" 4 430 0 0 0 0 ;Elemental Grave
+"®ü¸é®q" 2 440 0 0 0 0 ;Pirate Island
+"®ü¸é®q¦aºÊ 1¼Ó" 2 441 0 0 0 0 ;Pirate Island Dungeon B1
+"®ü¸é®q¦aºÊ 2¼Ó" 2 442 0 0 0 0 ;Pirate Island Dungeon B2
+"®ü¸é®q¦aºÊ 3¼Ó" 3 443 0 0 0 0 ;Pirate Island Dungeon B3
+"®ü¸é®q¦aºÊ 4¼Ó" 3 444 0 0 0 0 ;Pirate Island Dungeon B4
+"ÁôÂÃ¤§´ä" 0 445 0 0 0 0 ;Hidden dock to Pirate island
+"©¹ÁôÂÃ¤§´äªº²î" 0 446 0 0 0 0 ;Ship Pirate island to Hidden dock
+"©¹®ü¸é®qªº²î" 0 447 0 0 0 0 ;Ship Hidden dock to Pirate island
+
+
+
+"©Ô´µ¶ð¤Ú¼w¥¿ªù" 5 450 0 0 0 0 ;lastavard main door
+"1¼h ¶°·|³õ" 5 451 0 0 0 0 ; lastavard 451
+"1¼Ó ¬ðÀ»¶¤°V½m³õ" 5 452 0 0 0 0 ;lastavard 452
+"1¼Ó Å]Ã~­x¤ý¤§«Ç" 5 453 0 0 0 0 ;lastavard 453
+"1¼Ó Å]Ã~½Õ±Ð³õ" 5 454 0 0 0 0 ;lastavard 454
+"1¼Ó Å]Ã~°V½m³õ" 5 455 0 0 0 0 ;lastavard 455
+"1¼Ó Å]Ã~¥l³ê«Ç" 5 456 0 0 0 0 ;lastavard 456
+"1¼Ó ¶Â·tµ²¬É" 5 457 0 0 0 0 ;lastavard 457
+"2¼Ó ¶ÂÅ]ªk­×½m³õ" 5 460 0 0 0 0 ;lastavard 460
+"2¼Ó ¶ÂÅ]ªk¬ã¨s«Ç" 5 461 0 0 0 0 ;lastavard 461
+"2¼Ó ªk¥O­x¤ý¤§«Ç" 5 462 0 0 0 0 ;lastavard 462
+"2¼Ó ªk¥O­x¤ýªº®Ñ©Ð" 5 463 0 0 0 0 ;lastavard 463
+"2¼Ó ·t¶ÂºëÆF¥l³ê«Ç" 5 464 0 0 0 0 ;lastavard 464
+"2¼Ó ·t¶ÂºëÆF´Ï®§¦a" 5 465 0 0 0 0 ;lastavard 465
+"2¼Ó ·t¶ÂºëÆF¬ã¨s«Ç" 5 466 0 0 0 0 ;lastavard 466
+"2¼Ó ¶Â·tµ²¬É" 5 467 0 0 0 0 ;lastavard 467
+"3¼Ó ´cÆF²½¾Â" 5 470 0 0 0 0 ;lastavard 470
+"3¼Ó ´cÆF¤§¥D²½¾Â" 5 471 0 0 0 0 ;lastavard 471
+"3¼Ó ¶Ä§L°V½m³õ" 5 472 0 0 0 0 ;lastavard 472
+"3¼Ó ­ßªk­x°V½m³õ" 5 473 0 0 0 0 ;lastavard 473
+"3¼Ó ¼Ú©i¹êÅç«Ç" 5 474 0 0 0 0 ;lastavard 474
+"3¼Ó ­ßªk­x¤ý¤§«Ç" 5 475 0 0 0 0 ;lastavard 475
+"3¼Ó ¤¤¥¡±±¨î«Ç" 5 476 0 0 0 0 ;lastavard 476
+"3¼Ó ´cÆF¤§¥D¶Ä§L«Ç" 5 477 0 0 0 0 ;lastavard 477
+"3¼Ó ±±¨î«Ç¨«´Y" 5 478 0 0 0 0 ;lastavard 478
+"¦a¤U°V½m³õ" 5 490 0 0 0 0 ;lastavard 490
+"¦a¤U³q¹D" 5 491 0 0 0 0 ;lastavard 491
+"·t±þ­x¤ý¤§«Ç" 5 492 0 0 0 0 ;lastavard 492
+"¦a¤U±±¨î«Ç" 5 493 0 0 0 0 ;lastavard 493
+"¦a¤U³B¦D³õ" 5 494 0 0 0 0 ;lastavard 494
+"¦a¤UÄv§Þ³õ" 5 495 0 0 0 0 ;lastavard 495
+"¦a¤UºÊº»" 5 496 0 0 0 0 ;lastavard 496
+"®ü¸é®q" 3 480 0 0 0 0 ;Pirate Island
+"¥d»e©Ôªº©Ð¶¡" 0 481 0 0 0 0 ;Kamyla's Room 481
+"²V¨Pªº¤j¾Ô" 2 509 0 0 0 0 ;Chaos Battle Colosseum 509
+"ºÖ®Ô§Jªº°g®c" 3 482 0 0 0 0 ;Franco's Labyrinth 482
+"­}­ôªº¼o®ðºÊº»" 3 483 0 0 0 0 ;Closed Jail of Diego
+"»¨¶Õªº¦aºÊ" 4 484 0 0 0 0 ;Underground Jail of Hose
+"·t¼v¯«·µ¥~³ò" 4 521 0 0 0 0 ;Temple of Shadow Outland
+"·t¼v¯«·µ 1¼Ó" 5 522 0 0 0 0 ;Temple of Shadow 1F
+"·t¼v¯«·µ 2¼Ó" 5 523 0 0 0 0 ;Temple of Shadow 2F
+"·t¼v¯«·µ 3¼Ó" 5 524 0 0 0 0 ;Temple of Shadow 3F

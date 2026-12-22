@@ -1,0 +1,43 @@
+42
+deathmatch#烛台竞技场 
+;deathmatch#血染阶梯  
+;deathmatch#圆形竞技场
+deathmatch#欧洲花园#minimap#xseg1#yseg1#xPos32831#yPos32768
+deathmatch#命运十字路
+deathmatch#妖魔祭坛
+deathmatch#保护者之塔
+deathmatch#死亡陷阱
+deathmatch#死亡之地
+honormatch#荣耀竞技场#minimap#xseg1#yseg1#xPos32831#yPos32768
+;questbattle#死亡通道
+honormatch#水之帷幕#minimap#xseg1#yseg1#xPos32831#yPos32768
+questbattle#地狱之门
+deathmatch#圣殿
+;honormatch#死亡仪式
+deathmatch#诡谲之房
+honormatch#神之火
+questbattle#挑战竞技场(Lv1)
+questbattle#挑战竞技场(Lv2)
+questbattle#挑战竞技场(Lv3)
+questbattle#挑战竞技场(Lv4)
+questbattle#挑战竞技场(Lv5)
+no exist#异度空间
+honormatch#圣殿#minimap#xseg1#yseg1#xPos32831#yPos32768
+deathmatch#试验之门
+deathmatch#方形广场
+questbattle#颤栗任务
+honormatch#荣誉之门#minimap#xseg1#yseg1#xPos32767#yPos32768
+deathmatch#福尔摩莎之死斗
+honormatch#福尔摩莎之荣耀#minimap#xseg1#yseg1#xPos32767#yPos32768
+deathmatch#宿命#minimap#xseg1#yseg1#xPos32767#yPos32768
+honormatch#邪恶神殿#minimap#xseg2#yseg2#xPos32831#yPos32768
+no exist#no exsist
+deathmatch#龙迪城市 (死斗模式)#minimap#xseg2#yseg2#xPos32831#yPos32768
+honormatch#龙迪城市 (抢旗模式)#minimap#xseg3#yseg3#xPos32831#yPos32832
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+no exist#no exsist
+timeattack#死亡区域 (Lv1)
+timeattack#死亡区域 (Lv2)
+timeattack#死亡区域 (Lv3)

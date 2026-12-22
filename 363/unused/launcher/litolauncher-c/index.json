@@ -1,0 +1,182 @@
+[
+ {
+  "name": "agreeBut.bmp",
+  "offset": 1324,
+  "original_size": 19860,
+  "stored_size": 17592
+ },
+ {
+  "name": "arrow_down.bmp",
+  "offset": 18916,
+  "original_size": 508,
+  "stored_size": 477
+ },
+ {
+  "name": "arrow_up.bmp",
+  "offset": 19393,
+  "original_size": 508,
+  "stored_size": 408
+ },
+ {
+  "name": "bar1.bmp",
+  "offset": 19801,
+  "original_size": 14460,
+  "stored_size": 1602
+ },
+ {
+  "name": "bar2.bmp",
+  "offset": 21403,
+  "original_size": 14460,
+  "stored_size": 1584
+ },
+ {
+  "name": "bar_span.bmp",
+  "offset": 22987,
+  "original_size": 6836,
+  "stored_size": 2753
+ },
+ {
+  "name": "bar_thumb.bmp",
+  "offset": 25740,
+  "original_size": 164,
+  "stored_size": 168
+ },
+ {
+  "name": "cancelBut.bmp",
+  "offset": 25908,
+  "original_size": 18880,
+  "stored_size": 17582
+ },
+ {
+  "name": "cancelServerBut.bmp",
+  "offset": 43490,
+  "original_size": 19860,
+  "stored_size": 18029
+ },
+ {
+  "name": "config.txt",
+  "offset": 61519,
+  "original_size": 2408,
+  "stored_size": 1513
+ },
+ {
+  "name": "disagreeBut.bmp",
+  "offset": 63032,
+  "original_size": 19860,
+  "stored_size": 19515
+ },
+ {
+  "name": "eula-k.txt",
+  "offset": 82547,
+  "original_size": 1144,
+  "stored_size": 850
+ },
+ {
+  "name": "eulaBG.bmp",
+  "offset": 83397,
+  "original_size": 956804,
+  "stored_size": 381403
+ },
+ {
+  "name": "exitBut.bmp",
+  "offset": 464800,
+  "original_size": 1180,
+  "stored_size": 934
+ },
+ {
+  "name": "hyper1.bmp",
+  "offset": 465734,
+  "original_size": 3904,
+  "stored_size": 1355
+ },
+ {
+  "name": "hyper2.bmp",
+  "offset": 467089,
+  "original_size": 1980,
+  "stored_size": 900
+ },
+ {
+  "name": "hyper3.bmp",
+  "offset": 467989,
+  "original_size": 1980,
+  "stored_size": 925
+ },
+ {
+  "name": "hyper4.bmp",
+  "offset": 468914,
+  "original_size": 1980,
+  "stored_size": 958
+ },
+ {
+  "name": "hyper5.bmp",
+  "offset": 469872,
+  "original_size": 1980,
+  "stored_size": 884
+ },
+ {
+  "name": "lkk000.bmp",
+  "offset": 470756,
+  "original_size": 21844,
+  "stored_size": 12767
+ },
+ {
+  "name": "lkk001.bmp",
+  "offset": 483523,
+  "original_size": 21844,
+  "stored_size": 13011
+ },
+ {
+  "name": "lkk002.bmp",
+  "offset": 496534,
+  "original_size": 21844,
+  "stored_size": 12336
+ },
+ {
+  "name": "page01.bmp",
+  "offset": 508870,
+  "original_size": 2692,
+  "stored_size": 1882
+ },
+ {
+  "name": "page02.bmp",
+  "offset": 510752,
+  "original_size": 2692,
+  "stored_size": 1874
+ },
+ {
+  "name": "page03.bmp",
+  "offset": 512626,
+  "original_size": 2692,
+  "stored_size": 1831
+ },
+ {
+  "name": "recoverBut.bmp",
+  "offset": 514457,
+  "original_size": 19860,
+  "stored_size": 16273
+ },
+ {
+  "name": "serverBG.bmp",
+  "offset": 530730,
+  "original_size": 956804,
+  "stored_size": 825181
+ },
+ {
+  "name": "startBut.bmp",
+  "offset": 1355911,
+  "original_size": 25172,
+  "stored_size": 23968
+ },
+ {
+  "name": "traffic.bmp",
+  "offset": 1379879,
+  "original_size": 13732,
+  "stored_size": 3342
+ },
+ {
+  "name": "updateBG.bmp",
+  "offset": 1383221,
+  "original_size": 956804,
+  "stored_size": 791867
+ }
+]

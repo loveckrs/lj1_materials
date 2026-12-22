@@ -1,0 +1,68 @@
+67
+500#town#town#minimap
+560#town#town2#minimap
+no exist#no exsist
+no exist#no exsist
+565#petRace#Racing City
+566#petRace#Easy Town
+;571#petRace#Ts Castle
+569#petRace#Racing City (R)
+570#petRace#Easy Town (R)
+564#deathmatch#Battle Ground 
+514#deathmatch#Temple
+509#deathmatch#Fatality
+508#deathmatch#Fatality(Trap)
+551#deathmatch#Lenoa Wharf
+504#deathmatch#Garden#minimap#xseg1#yseg1#xPos32831#yPos32768
+505#deathmatch#Crossroad
+552#deathmatch#Sky Gate
+506#deathmatch#Orc Altar
+526#deathmatch#Square
+525#deathmatch#Antechamber
+516#deathmatch#Secret Chamber
+531#deathmatch#Inevitability#minimap#xseg1#yseg1#xPos32767#yPos32768
+534#deathmatch#Lodun City (Death)#minimap#xseg2#yseg2#xPos32831#yPos32768
+529#deathmatch#Oriental Manor
+;deathmatch#X-mas City (Event)
+;deathmatch#Tower
+;deathmatch#Red Stairs  
+;deathmatch#3 - Arena
+;deathmatch#Candlestand 
+no exist#no exsist
+no exist#no exsist
+510#honormatch#The Glory#minimap#xseg1#yseg1#xPos32831#yPos32768
+528#honormatch#Enterance#minimap#xseg1#yseg1#xPos32767#yPos32768
+532#honormatch#Chaotic Temple#minimap#xseg2#yseg2#xPos32831#yPos32768
+512#honormatch#Water Curtain#minimap#xseg1#yseg1#xPos32831#yPos32768
+517#honormatch#Sacred Fire
+524#honormatch#Sanctuary#minimap#xseg1#yseg1#xPos32831#yPos32768
+530#honormatch#Oriental Garden#minimap#xseg1#yseg1#xPos32767#yPos32768
+535#honormatch#Lodun City (Honor)#minimap#xseg3#yseg3#xPos32831#yPos32832
+;honormatch#Ceremony
+no exist#no exsist
+554#questbattle#Tomb of devil
+553#questbattle#Abyss
+513#questbattle#HellGate
+527#questbattle#Terrible Quest
+518#questbattle#Quest Race (Lv1)
+519#questbattle#Quest Race (Lv2)
+520#questbattle#Quest Race (Lv3)
+521#questbattle#Quest Race2(Lv4)
+522#questbattle#Quest Race2(Lv5)
+;questbattle#Gateway
+no exist#no exsist
+no exist#no exsist
+540#timeattack#Field of Hell (R)
+;timeattack#Field of Death (Lv2)
+;timeattack#Field of Death (Lv3)
+;timeattack#The Last Judgment
+573#siegewar#Taiwan Castle#minimap#xseg2#yseg2#xPos32831#yPos32768
+574#siegewar#Taiwan Castle#minimap#xseg2#yseg2#xPos32831#yPos32768
+562#siegewar#Aden Castle#minimap#xseg3#yseg3#xPos32831#yPos32832
+563#siegewar#Aden Castle#minimap#xseg3#yseg3#xPos32831#yPos32832
+549#siegewar#StormWind (Red)#minimap#xseg4#yseg4#xPos32895#yPos32832
+550#siegewar#StormWind (Blue)#minimap#xseg4#yseg4#xPos32895#yPos32832
+547#siegewar#Rainbird (R)#minimap#xseg3#yseg3#xPos32767#yPos32704
+548#siegewar#Rainbird (R)#minimap#xseg3#yseg3#xPos32831#yPos32768
+;siegewar#The Twin Castle#minimap#xseg2#yseg2#xPos32760#yPos32768
+no exist#no exsist

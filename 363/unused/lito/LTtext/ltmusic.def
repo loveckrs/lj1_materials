@@ -1,0 +1,59 @@
+begin
+  map 564 514 509 508 551 504 505 552 506 526 525 516 531 534 529 564
+  music 4 str 112
+  music 5 str 113
+  music 6 str 114
+  music 7 str 115
+end
+
+begin
+  map 565 569
+  music 11 str 283
+end
+
+begin
+  map 566 570
+  music 12 str 284
+end
+
+begin
+  map 540
+  music 9 str 108
+end
+
+begin
+  map 553 554 513 527 518 519 520 521 522 
+  music 15 str 108
+end
+
+begin
+  map 510 528 532 512 517 524 530 535
+  music 16 str 108  
+end
+
+begin
+  map 562 563 549 550 547 548
+  music 17 str 108  
+end
+
+begin 
+  map 500 
+  music 13 str 297
+end
+
+begin 
+  map 560
+  music 14 str 298
+end
+
+begin
+  map 500
+  loc 32736 32718 32809 32771
+  music -1
+end
+
+begin
+  map 560
+  loc 32196 32728 32263 32806
+  music -1
+end

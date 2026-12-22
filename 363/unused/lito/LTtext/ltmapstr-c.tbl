@@ -1,0 +1,68 @@
+67
+500#town#town#minimap
+560#town#town2#minimap
+no exist#no exsist
+no exist#no exsist
+565#petRace#競速城市
+566#petRace#安逸之鎮
+;571#petRace#城堡
+569#petRace#競速城市(R)
+570#petRace#安逸之鎮(R)
+564#deathmatch#死戰之地 
+514#deathmatch#聖殿
+509#deathmatch#死亡之地
+508#deathmatch#死亡陷阱
+551#deathmatch#雷諾雅碼頭
+504#deathmatch#歐洲花園#minimap#xseg1#yseg1#xPos32831#yPos32768
+505#deathmatch#命運十字路
+552#deathmatch#天國之路
+506#deathmatch#妖魔祭壇
+526#deathmatch#方形廣場
+525#deathmatch#試驗之門
+516#deathmatch#詭譎之房
+531#deathmatch#死亡地獄#minimap#xseg1#yseg1#xPos32767#yPos32768
+534#deathmatch#羅登城市#minimap#xseg2#yseg2#xPos32831#yPos32768
+529#deathmatch#福爾摩莎之死鬥
+;deathmatch#X-mas City (Event)
+;deathmatch#Tower
+;deathmatch#Red Stairs  
+;deathmatch#3 - Arena
+;deathmatch#Candlestand 
+no exist#no exsist
+no exist#no exsist
+510#honormatch#榮耀競技場#minimap#xseg1#yseg1#xPos32831#yPos32768
+528#honormatch#榮譽之門#minimap#xseg1#yseg1#xPos32767#yPos32768
+532#honormatch#邪惡神殿#minimap#xseg2#yseg2#xPos32831#yPos32768
+512#honormatch#水之帷幕#minimap#xseg1#yseg1#xPos32831#yPos32768
+517#honormatch#神之火
+524#honormatch#聖殿#minimap#xseg1#yseg1#xPos32831#yPos32768
+530#honormatch#福爾摩莎之榮耀#minimap#xseg1#yseg1#xPos32767#yPos32768
+535#honormatch#羅登城市#minimap#xseg3#yseg3#xPos32831#yPos32832
+;honormatch#Ceremony
+no exist#no exsist
+554#questbattle#惡魔之墓
+553#questbattle#深淵
+513#questbattle#地獄之門
+527#questbattle#顫慄任務
+518#questbattle#挑戰競技場(Lv1)
+519#questbattle#挑戰競技場(Lv2)
+520#questbattle#挑戰競技場(Lv3)
+521#questbattle#挑戰競技場(Lv4)
+522#questbattle#挑戰競技場(Lv5)
+;questbattle#Gateway
+no exist#no exsist
+no exist#no exsist
+540#timeattack#地獄廣場(R)
+;timeattack#Field of Death (Lv2)
+;timeattack#Field of Death (Lv3)
+;timeattack#The Last Judgment
+573#siegewar#台灣特色地圖#minimap#xseg2#yseg2#xPos32831#yPos32768
+574#siegewar#台灣特色地圖#minimap#xseg2#yseg2#xPos32831#yPos32768
+562#siegewar#亞丁城堡#minimap#xseg3#yseg3#xPos32831#yPos32832
+563#siegewar#亞丁城堡#minimap#xseg3#yseg3#xPos32831#yPos32832
+549#siegewar#強襲號角(Red)#minimap#xseg4#yseg4#xPos32895#yPos32832
+550#siegewar#強襲號角(Blue)#minimap#xseg4#yseg4#xPos32895#yPos32832
+547#siegewar#雨鳥(R)#minimap#xseg3#yseg3#xPos32767#yPos32704
+548#siegewar#雨鳥(R)#minimap#xseg3#yseg3#xPos32831#yPos32768
+;siegewar#The Twin Castle#minimap#xseg2#yseg2#xPos32760#yPos32768
+no exist#no exsist
