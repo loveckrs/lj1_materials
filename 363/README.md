@@ -1,23 +1,41 @@
 # 363 素材（分類索引）
 
-只放已抽取、前端會用的素材，不放 363 原檔（2.7GB）。分類照兩大包：地圖包 vs 基本素材包。
+363 客戶端（`363-clean.rar`）**全部抽取**後分類存放，之後更新直接取用。不放原檔 rar 與原始 pak（內容已抽出）；程式檔（exe/dll/sys/bin 等 30 個）不進 git，清單與 SHA256 在 `full-manifest.json` 的 `excluded_program_files`。
 
-## 地圖包
-- `map/`：地圖素材（地形磚／前景房子／regions 通行／overview）。**目前未抽取**，分類規則見 `map/README.md`。
+分類照兩大包：地圖包 vs 基本素材包；目前用不到的另外放 `unused/`，不要混進來。
+
+## 地圖包 `map/`
+- `map/loose/`：`map/` 散檔全集（7,697 檔，s32/seg 等，依 map id 目錄）
+- `map/tile/`：`Tile.pak` 全抽（4,047 檔 .til 地圖磚）
 
 ## 基本素材包 `basic/`
-- `basic/effects/`：特效
-  - `basic/effects/spr/`：特效 gfx 全部 group 原始 .spr（184 檔、58 gfx；玩家 37 招 36 gfx＋怪物 5 gfx＋寫死 4394/5846/5201/5263/3671＋附層 2954/2955/5264/10710＋怪物命中 4162/4674/4580/4697/4656，另含 182 已有圖 3104/3943/2941 對照）
-  - `basic/effects/list-spr-363-需要的gfx.txt`：363 list.spr 對應定義整段（含 `[`／`<` 音效記號，烘焙要保留音效事件）
-- `basic/icons/skill-icons-tbt/`：技能圖示（黑妖 tbt 1097/1100/1103/1106/1109/1112/1115/1118/1121/1124/1127/1130/1574/1575/430＋1577 備選＋363 SpellIcon-363.idx，共 17 檔）
+- `basic/sprites/`：精靈圖 SPR 全集，依來源分開（分片可能覆蓋主包，兩邊都保留、不要混）
+  - `basic/sprites/main/`：`Sprite.pak` 主包 spr
+  - `basic/sprites/shard00/`–`shard15/`：`Sprite00–15.pak` 分片 spr
+  - 各來源 `_other/`：sp/tbl/alp 等非 spr 條目
+- `basic/effects/`：先前挑出的特效子集（58 gfx、184 spr＋list.spr 定義），烘基本素材包第一版用這個；全集在 `basic/sprites/`
+- `basic/icons/`：圖示
+  - `basic/icons/tbt/<來源>/`：Sprite 主包＋分片 tbt 全集
+  - `basic/icons/png/<來源>/`：Sprite 主包＋分片 png 全集
+  - `basic/icons/skill-icons-tbt/`：先前挑出的黑妖技能圖示子集（17 檔）
+- `basic/ui-dialog/`：對話框／HUD／UI
+  - `basic/ui-dialog/img/<來源>/`：Sprite 主包＋分片 img 全集
+  - `basic/ui-dialog/loose/`：根目錄登入/UI 圖（jpg/bmp/ico）
 - `basic/sound/`：音效
-  - `basic/sound/skill/`：技能／特效音效 wav 27 支（list.spr `[` 記號 22 支＋怪物命中 `<1391/<1836/<3016/<3065/<3074` 5 支；`<` 其餘 19 支在 182 Sound，檢查時看基本素材包音效目錄不要誤報缺檔）
-  - `basic/sound/equip/`：穿脫裝音效 wav 61 支（2800–2863，含 2859 矛）＋`equipsound-363.def` 對照表
-- `basic/sprites/`：角色／怪物／NPC／變身精靈圖。**目前未抽取**，分類見該目錄 README。
-- `basic/ui-dialog/`：對話框／HUD／UI 素材。**目前未抽取**，分類見該目錄 README。
+  - `basic/sound/full/`：`Sound/` 全集（4,819 檔 wav/mp3）
+  - `basic/sound/skill/`、`basic/sound/equip/`：先前挑出的技能／穿脫裝音效子集
+- `basic/text/`：`Text.pak` 全抽（36,787 檔，含 `list.spr`；DES 解密）＋`basic/text/loose/` 根目錄 txt/ini/cfg
+- `basic/font/`：`Font/` 字型全集（11 檔）
+
+## 未使用 `unused/`（另外放，不要混進基本素材包）
+- `unused/lito/`：LiTo 整套（LTtile/LTsprite/LTsurf/LTicon/LTtext 五個 pak 全抽＋散檔）
+- `unused/launcher/`：launcher-c／litolauncher-c pak 條目（自訂壓縮未解，存 `.stored` 原始塊＋`index.json` 索引）
+- `unused/banner/`：banner 廣告圖
+- `unused/data/`：根目錄 .dat 資料檔
+- `unused/misc/`：.url 等雜項
 
 ## 其他
-- `docs/`：交辦文＋缺特效／缺圖示清單（內容為抽取當時紀錄，路徑以本索引為準）
-- `manifest.json`：逐 gfx 檔案與大小、圖示、音效編號，及 `layout` 分類路徑
-
-烘法：特效進基本素材包 `game-assets/sprites/magic/<gfx>/` 並更新 sprite_catalog.json，圖示進 `game-assets/skill-icons/<技能id>.png`，音效進基本素材包音效目錄；全部同一 manifest、不另開增量層、地圖包不動。
+- `index/`：各 pak 的 .idx 索引原檔（重新打包/核對用）
+- `full-manifest.json`：全抽取各分類檔案數/大小、未進 git 的程式檔清單與雜湊
+- `manifest.json`：先前特效子集逐 gfx 清單
+- `docs/`：交辦文＋缺特效／缺圖示清單（抽取當時紀錄）

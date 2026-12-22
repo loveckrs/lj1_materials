@@ -1,0 +1,224 @@
+{
+ "source_rar": "363-clean.rar",
+ "categories": {
+  "363/basic/font": {
+   "files": 11,
+   "bytes": 519940
+  },
+  "363/basic/icons": {
+   "files": 5982,
+   "bytes": 100140518
+  },
+  "363/basic/sound": {
+   "files": 4819,
+   "bytes": 635606633
+  },
+  "363/basic/sprites": {
+   "files": 134283,
+   "bytes": 3602627149
+  },
+  "363/basic/text": {
+   "files": 36802,
+   "bytes": 25471400
+  },
+  "363/basic/ui-dialog": {
+   "files": 4963,
+   "bytes": 164282674
+  },
+  "363/map/loose": {
+   "files": 7697,
+   "bytes": 852323943
+  },
+  "363/map/tile": {
+   "files": 4047,
+   "bytes": 437139923
+  },
+  "363/unused/banner": {
+   "files": 7,
+   "bytes": 11255458
+  },
+  "363/unused/data": {
+   "files": 7,
+   "bytes": 307577
+  },
+  "363/unused/lito": {
+   "files": 4453,
+   "bytes": 398477883
+  },
+  "363/unused/misc": {
+   "files": 3,
+   "bytes": 310
+  },
+  "excluded/program": {
+   "files": 30,
+   "bytes": 0
+  },
+  "363/unused/launcher": {
+   "files": 115,
+   "bytes": 4600000
+  },
+  "363/index": {
+   "files": 23,
+   "bytes": 5317968
+  }
+ },
+ "excluded_program_files": [
+  {
+   "name": "chigamec.dll",
+   "size": 57344,
+   "sha256": "fb51c958ffe7071ee038e6c574ebd19154e74832453347b25562b27cbfaddea7"
+  },
+  {
+   "name": "eat.dll",
+   "size": 2233856,
+   "sha256": "339a54c8ecaea6711b7df5b4d4a8fc599177e40ee4d2905775c4203d36604398"
+  },
+  {
+   "name": "eat.exe",
+   "size": 1158104,
+   "sha256": "2b13a8aa6062edcac8e59a694cf108784db9d1575be20038bc1bd29389281d81"
+  },
+  {
+   "name": "FindHack.exe",
+   "size": 266752,
+   "sha256": "27496e217bf6af407b62ccc2540a819808e9a9a6116cc1371df43468c535b87a"
+  },
+  {
+   "name": "GameGuard.des",
+   "size": 281281,
+   "sha256": "f5e30eaadb6f6f4d1dab193bd9074c5723a0e9e87b36c6c4f0010203b28a180b"
+  },
+  {
+   "name": "IJL15.DLL",
+   "size": 372736,
+   "sha256": "334aa12f7dee453d1c6cb1b661a3bb3494d3e4cc9c2ff3f9002064c78404e43a"
+  },
+  {
+   "name": "libpng13.dll",
+   "size": 203264,
+   "sha256": "bcc18faee81a2362b2bebc58208ff23e8a9641dd5843dd6692c19f942e0259bc"
+  },
+  {
+   "name": "Lin.bin",
+   "size": 2575720,
+   "sha256": "714d4216085b7c00f46ae0ee2457f634703e126a919c1051614a8abe2c9b1ac4"
+  },
+  {
+   "name": "lineage.exe",
+   "size": 1158104,
+   "sha256": "6bf10a592d097fcaf0b5200b53082bd5606b9bcb21bc1d956c919d76efeafbe5"
+  },
+  {
+   "name": "LiTo.bin",
+   "size": 1941568,
+   "sha256": "ce6ee68ada8fd37e6c096b1a27e46cb6888f1179f85defb5007ac60287360292"
+  },
+  {
+   "name": "LiTo.exe",
+   "size": 327680,
+   "sha256": "22ff270bd181ec97206678bf7cff5e6648f6ef41f704dc1aa763473bdbd146c3"
+  },
+  {
+   "name": "Mss32.dll",
+   "size": 372736,
+   "sha256": "24ea6b88e5dbcf9488a1d4e4adbf5d13a6f7c90705608e9735ba1d2009e5eee3"
+  },
+  {
+   "name": "mssmp3.asi",
+   "size": 149504,
+   "sha256": "67f8129aac300d1aba5178ef67a184cfa7d88b4b9a261c318a5ee5ffa78b78a8"
+  },
+  {
+   "name": "NPCHK.DLL",
+   "size": 24064,
+   "sha256": "793f5ff6c9b6045fee197157dafa947eb198c00bcae084ced449bdf70e2a1404"
+  },
+  {
+   "name": "npcipher.dll",
+   "size": 55296,
+   "sha256": "f2fbd16f7e62b2279439e6f753917f0605564c1bc9559ef1b31f7ff90cc69259"
+  },
+  {
+   "name": "npkcrypt.dll",
+   "size": 467024,
+   "sha256": "550bacaa89166d4ca93c3b3327d1654cf2b44deb2016a8ffbabc4799e8a52779"
+  },
+  {
+   "name": "npkcrypt.sys",
+   "size": 34978,
+   "sha256": "a29fd3d340407e712e61c02d628b4004f05620307fafdafb21d8ba19b989cb43"
+  },
+  {
+   "name": "npkcrypt.vxd",
+   "size": 18562,
+   "sha256": "c10ca50db899cf40bc6d08a53c95fd2eada02dada3e1d212081d51799a536d7a"
+  },
+  {
+   "name": "npkcusb.sys",
+   "size": 37009,
+   "sha256": "c6b176700ba6983286278bb9f30148dca97f053dedd00e6f16a1e0f9bf29c40f"
+  },
+  {
+   "name": "npkpdb.dll",
+   "size": 53248,
+   "sha256": "47744c95349d59f82ea6fbf2d90d352bd0bdc2fc5c83b00e45a08ae8862cf849"
+  },
+  {
+   "name": "npkycryp.sys",
+   "size": 20419,
+   "sha256": "c66c33ff46107833a6a7bdf25451b1d8d722322a4b1894d8b69d079f363aa593"
+  },
+  {
+   "name": "NPPSK.DLL",
+   "size": 31744,
+   "sha256": "e79107f1c39faebc2f120234d0f7829ab84efbf4fb8586191bcf6ae6eb8cd56f"
+  },
+  {
+   "name": "NPUPDATE0.DLL",
+   "size": 164864,
+   "sha256": "5e2363979229a51fc1dc90fcf920f3422881b6d454acc9f80e520efe7d47a20d"
+  },
+  {
+   "name": "NPX.DLL",
+   "size": 126976,
+   "sha256": "bd61bc618c21ee44178461ef5013a1f45ed7eb4c7ca46bab9a18e8ba028b8e1d"
+  },
+  {
+   "name": "OCPNCSOFT.dll",
+   "size": 40960,
+   "sha256": "ab3589d9e1d60ad1ae02ad7e42ecc70cbb84d8d7f402e19e5fa03d407c161b33"
+  },
+  {
+   "name": "Oreans.sys",
+   "size": 41888,
+   "sha256": "6ca8250df8ae82377835bbbd05c83f5d9f5082c0d8700a159d1025d7a27958be"
+  },
+  {
+   "name": "Oreans.vxd",
+   "size": 14288,
+   "sha256": "f557b0314f7387bf204bd2da70a884ffd6cda62354ff96d8403ee5f96184124d"
+  },
+  {
+   "name": "swap.bin",
+   "size": 24576,
+   "sha256": "079355344f35b0b549262f7106d3ba088f6468ae4db30b2487b55f1f18e31fbb"
+  },
+  {
+   "name": "Xprotector.sys",
+   "size": 40256,
+   "sha256": "e41b2efe9fb5fb2f4b2627741b9bf3a2ec0c81102a752a91cae3444bc7bd3711"
+  },
+  {
+   "name": "zlib1.dll",
+   "size": 55808,
+   "sha256": "f0ee8a37f458ddd6c56640f58e3c1b6c36a8c84cd6c4512036d7eed632093c4d"
+  }
+ ],
+ "notes": [
+  "Sprite main + Sprite00-15 shards extracted separately by source; shard entries may override main at runtime, both kept.",
+  "Text.pak/LTtext.pak DES-ECB decrypted; tail bytes (<8) kept as-is.",
+  "Raw .pak/.idx and program binaries (exe/dll/sys/bin) not in git; program files listed with sha256 in excluded_program_files.",
+  "Curated subsets from earlier (basic/effects, basic/icons/skill-icons-tbt, basic/sound/skill, basic/sound/equip) kept as-is.",
+  "launcher-c/litolauncher-c pak entries stored as .stored chunks (custom compression not decoded) with index.json."
+ ]
+}
