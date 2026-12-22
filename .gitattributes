@@ -1,0 +1,8 @@
+*.spr binary
+*.wav binary
+*.tbt binary
+*.idx binary
+*.def text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.json text eol=lf
