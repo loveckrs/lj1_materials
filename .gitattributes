@@ -1,8 +1,14 @@
+* -text
 *.spr binary
 *.wav binary
+*.mp3 binary
 *.tbt binary
+*.img binary
+*.png binary
+*.jpg binary
+*.bmp binary
+*.s32 binary
+*.seg binary
+*.til binary
+*.fnt binary
 *.idx binary
-*.def text eol=lf
-*.txt text eol=lf
-*.md text eol=lf
-*.json text eol=lf
