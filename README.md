@@ -8,7 +8,7 @@
   - `363/basic/`：基本素材包（sprites 精靈圖全集依主包/分片分開、effects 特效子集、icons 圖示、ui-dialog 對話框/HUD/UI、sound 音效全集、text 文字全抽含 list.spr、font 字型）
   - `363/unused/`：目前用不到的另外放（LiTo 整套、launcher、banner、雜項），不要混進基本素材包
   - `363/index/`：各 pak 的 .idx 索引原檔
-- 之後 182 抽取素材放 `182/`，同樣只放抽取後檔案。
+- `182/`：182 抽取子集（目前船艙海面 `map/tile/47.til`），同樣只放抽取後檔案，見 `182/README.md`。
 
 ## 不放什麼
 - 363 原檔（`363-clean.rar` 約 2.7 GB）、182 客戶端原檔、原始 pak：內容已抽出，不進 git；另外雲端備份。
