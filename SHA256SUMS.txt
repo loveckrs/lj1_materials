@@ -1,11 +1,15 @@
 f4fb4bffac5b3659fd5ea05ff6ffcd54ff4122c7d6cb49fde5b1362db6b37cd5  ./.gitattributes
 6b2013a20d2ea6cafc92d52033a982b4abefca95518837687df7a793265bd561  ./.gitignore
-6852eedae9549858a6fc9bb4f0e4add767bf78513462b8cd96e98ef649be53eb  ./182/README.md
-98b9acbd117ba73bfed5df9cc76730caaba21e0c735e664cafeb1acded37d3fa  ./182/basic/castle-master-crown/README.md
+5717d8dc698db9ae1ee986c9fe1b7804ec01e4452ca1d36c5978876f1e80e22b  ./182/README.md
+8c9f745571ee2cf6d79c03f5ca2f81cb95e93b49d1d9ca503b7ef4c9cb053f82  ./182/basic/castle-master-crown/README.md
 ffaa9915acf760eb5cff8b2afa89cbb7124f44984f6a0e41589d314b4839567f  ./182/basic/castle-master-crown/crown-frames.png
 5f2b30899d02a777a208855f6960fc9d346902dd2ab08401861c181c623a3e89  ./182/basic/castle-master-crown/crown-head-zoom.png
 63ca36b3cbf686faa12bc3b98d460d149c564c6dac8610d9adc8d1b6b0bc40a3  ./182/basic/castle-master-crown/crown-head.gif
 b924d9d0d5d9f1f5eb7d5ec630163f78e09ac22a69e6999b66125cfb91671333  ./182/basic/castle-master-crown/crown-move.png
+fb695c7a5d5ab20f061f949cf62166047d38a208a0d72824d5f3e09736588f28  ./182/basic/castle-master-crown/crown-original-atlas.png
+03584b3f69305d8c080163a4d3302dd61b1fdc4e90b0827ad0f7f5b1f980a8c7  ./182/basic/castle-master-crown/crown-original-preview.png
+bdbb1c4109cdfdbbf127c1bf64e8483254087fdeca388ec4691995a0cea9b803  ./182/basic/castle-master-crown/crown-original.gif
+0e6dc26b1caca1725535c76b44d215df3c850ca42fa5373c54bf7d741014a7db  ./182/basic/castle-master-crown/crown.raw
 d41c9d366388fe4705d4a194c8f41ecefbc26663c257702f4de0ee8856a9a7de  ./363/README.md
 333ae522f7dc12eab3bd2e23aa7702a4fdfe84fd286c202e4cb6167388f8f85b  ./363/basic/effects/list-spr-363-需要的gfx.txt
 75691e4aac923635171434981013d9ef699b0649528847a760d1a42a5b64056c  ./363/basic/effects/spr/10710-0.spr

@@ -12,4 +12,4 @@
   - 其中 661、667、668、669、670、671、672 與 `363/map/tile/` 同號檔位元組不同，火龍窟重烘請用本目錄 182 版，不要拿 363 版替代；其餘同號檔與 363 相同。
 
 ## 基本素材包 `basic/`
-- `basic/castle-master-crown/`：城主頭上銀白旋轉皇冠 182 實機證據（`crown-head.gif`、`crown-head-zoom.png`、`crown-frames.png`、`crown-move.png`），2026-12-27 補。不是 GFX 1482/462 金色王冠，詳見該目錄 README。
+- `basic/castle-master-crown/`：城主頭上銀白旋轉皇冠 182 原版圖資（Sprite.pak `crown.raw`，12 幀 16×12 RGB555，`crown-original-atlas.png` 透明圖集），2026-12-27 抽出。不是 GFX 1482/462，詳見該目錄 README。
