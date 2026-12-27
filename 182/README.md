@@ -13,3 +13,4 @@
 
 ## 基本素材包 `basic/`
 - `basic/castle-master-crown/`：城主頭上銀白旋轉皇冠 182 原版圖資（Sprite.pak `crown.raw`，12 幀 16×12 RGB555，`crown-original-atlas.png` 透明圖集），2026-12-27 抽出。不是 GFX 1482/462，詳見該目錄 README。
+- `basic/map-embedded-spr/`：地圖 s32 chunk 內嵌場景 SPR 182 原圖，173 GFX（3189 筆物件、34 地圖，排除 tempseg）+ 14 附屬層，`spr/` 原始 .spr + `manifest.json` + `list-spr-definitions.txt` + `objects-summary.json`，2026-12-27 抽出。水面僅噴泉 3 種、冰內嵌 0 筆、9 GFX 182 無圖（`x` 占位與 fish play），詳見該目錄 README。
