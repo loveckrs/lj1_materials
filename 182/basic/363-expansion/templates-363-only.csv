@@ -1,0 +1,627 @@
+template_id,name_363,impl,category,gfx_363,assigned_gfx,status
+45953,螞蟻卵,L1Monster,怪物,6345,6345,363_original_number
+45954,螞蟻卵,L1Monster,怪物,6348,6348,363_original_number
+46015,歐姆民兵,L1Monster,怪物,3644,3644,363_original_number
+46016,歐姆裝甲兵,L1Monster,怪物,3596,3596,363_original_number
+46017,金屬蜈蚣,L1Monster,怪物,3654,3654,363_original_number
+46018,黑法師,L1Monster,怪物,3698,3698,363_original_number
+46019,貪慾的杜賓狗,L1Monster,怪物,4740,4740,363_original_number
+46020,貪慾的士兵,L1Monster,怪物,4519,4519,363_original_number
+46021,貪慾的法師,L1Monster,怪物,4517,4517,363_original_number
+46022,貪慾的戰士,L1Monster,怪物,4559,4559,363_original_number
+46023,貪慾的弓箭手,L1Monster,怪物,4531,4531,363_original_number
+46024,伯爵的親衛隊,L1Monster,怪物,4561,4561,363_original_number
+46025,塔洛斯伯爵,L1Monster,怪物,4851,4851,363_original_number
+46026,曼孟,L1Monster,怪物,4790,4790,363_original_number
+46027,腐爛的 人形殭屍,L1Monster,怪物,5110,5110,363_original_number
+46028,腐爛的 人形殭屍,L1Monster,怪物,5112,5112,363_original_number
+46029,腐爛的 骷髏弓箭手,L1Monster,怪物,5127,5127,363_original_number
+46030,腐爛的 骷髏斧手,L1Monster,怪物,5014,5014,363_original_number
+46031,腐爛的 骷髏槍兵,L1Monster,怪物,5033,5033,363_original_number
+46032,腐爛的 殭屍槍兵,L1Monster,怪物,4930,4930,363_original_number
+46033,腐爛的 殭屍法師,L1Monster,怪物,4937,4937,363_original_number
+46034,腐爛的 殭屍將軍,L1Monster,怪物,4935,4935,363_original_number
+46035,腐爛的 殭屍王,L1Monster,怪物,2803,18095,conflict_remap
+46036,腐爛的 骷髏騎士,L1Monster,怪物,5677,5677,363_original_number
+46037,瑪雅,L1Monster,怪物,5212,5212,363_original_number
+46038,瑪雅的召喚物,L1Monster,怪物,5677,5677,363_original_number
+46039,瑪雅的召喚物,L1Monster,怪物,5112,5112,363_original_number
+46040,瑪雅的召喚物,L1Monster,怪物,5014,5014,363_original_number
+46041,靈魂的獵食者,L1Monster,怪物,3365,3365,363_original_number
+46042,袋鼠,L1Monster,怪物,6325,6325,363_original_number
+46043,高等袋鼠,L1Monster,怪物,6322,6322,363_original_number
+46044,熊貓,L1Monster,怪物,6310,6310,363_original_number
+46045,高等熊貓,L1Monster,怪物,6314,6314,363_original_number
+46046,黃金龍,L1Monster,怪物,6396,6396,363_original_number
+46047,黑暗妖精將軍,L1Monster,怪物,3366,3366,363_original_number
+46048,魚,L1Monster,怪物,1634,1634,182_already_have
+46049,魚,L1Monster,怪物,1640,1640,182_already_have
+46050,魚,L1Monster,怪物,1653,1653,182_already_have
+46051,魚,L1Monster,怪物,1655,1655,182_already_have
+46052,魚,L1Monster,怪物,1657,1657,182_already_have
+46053,惡靈,L1Monster,怪物,3365,3365,363_original_number
+46054,深海蟹人,L1Monster,怪物,1610,1610,182_already_have
+46055,船舶之墓殭屍,L1Monster,怪物,5484,5484,363_original_number
+46056,海賊骷髏,L1Monster,怪物,4186,4186,363_original_number
+46057,海賊骷髏士兵,L1Monster,怪物,4190,4190,363_original_number
+46058,海賊骷髏首領,L1Monster,怪物,4188,4188,363_original_number
+46059,海賊骷髏刀手,L1Monster,怪物,4796,4796,363_original_number
+46068,火炎蛋,L1Monster,怪物,1820,1820,182_already_have
+46069,被拋棄的魔族,L1Monster,怪物,5574,5574,363_original_number
+46070,被拋棄的魔族,L1Monster,怪物,5655,5655,363_original_number
+46071,被拋棄的魔族,L1Monster,怪物,5657,5657,363_original_number
+46072,被拋棄的魔族,L1Monster,怪物,5461,5461,363_original_number
+46073,被拋棄的魔族,L1Monster,怪物,5463,5463,363_original_number
+46074,被拋棄的魔族,L1Monster,怪物,5338,5338,363_original_number
+46075,被拋棄的魔族,L1Monster,怪物,5317,5317,363_original_number
+46076,被拋棄的魔族,L1Monster,怪物,5331,5331,363_original_number
+46077,被拋棄的魔族,L1Monster,怪物,5324,5324,363_original_number
+46078,被拋棄的魔族,L1Monster,怪物,5269,5269,363_original_number
+46079,被拋棄的魔族,L1Monster,怪物,5265,5265,363_original_number
+46080,被拋棄的魔族,L1Monster,怪物,5353,5353,363_original_number
+46081,被拋棄的魔族,L1Monster,怪物,5351,5351,363_original_number
+46082,巡邏兵 1,L1Monster,怪物,2524,2524,182_already_have
+46083,巡邏兵 2,L1Monster,怪物,2524,2524,182_already_have
+46084,巡邏兵 3,L1Monster,怪物,2524,2524,182_already_have
+46085,巡邏兵 4,L1Monster,怪物,2524,2524,182_already_have
+46086,巡邏兵 5,L1Monster,怪物,2524,2524,182_already_have
+46087,巡邏兵 6,L1Monster,怪物,2524,2524,182_already_have
+46088,巡邏兵 7,L1Monster,怪物,2524,2524,182_already_have
+46089,巡邏兵 8,L1Monster,怪物,2524,2524,182_already_have
+46090,巡邏兵 9,L1Monster,怪物,2524,2524,182_already_have
+46091,哨兵,L1Monster,怪物,2524,2524,182_already_have
+46092,被拋棄的魔族,L1Monster,怪物,4574,4574,363_original_number
+46093,被拋棄的魔族,L1Monster,怪物,4576,4576,363_original_number
+46094,被拋棄的魔族,L1Monster,怪物,4563,4563,363_original_number
+46095,被拋棄的魔族,L1Monster,怪物,4652,4652,363_original_number
+46096,被拋棄的魔族,L1Monster,怪物,4693,4693,363_original_number
+46097,巡邏兵 1,L1Monster,怪物,4550,4550,363_original_number
+46098,巡邏兵 2,L1Monster,怪物,4550,4550,363_original_number
+46099,巡邏兵 3,L1Monster,怪物,4550,4550,363_original_number
+46100,巡邏兵 4,L1Monster,怪物,4550,4550,363_original_number
+46101,巡邏兵 5,L1Monster,怪物,4550,4550,363_original_number
+46102,巡邏兵 6,L1Monster,怪物,4550,4550,363_original_number
+46103,巡邏兵 7,L1Monster,怪物,4550,4550,363_original_number
+46104,巡邏兵 8,L1Monster,怪物,4550,4550,363_original_number
+46105,巡邏兵 9,L1Monster,怪物,4550,4550,363_original_number
+46106,哨兵,L1Monster,怪物,4550,4550,363_original_number
+46107,底比斯 曼陀羅草,L1Monster,怪物,6555,6555,363_original_number
+46108,底比斯 曼陀羅草,L1Monster,怪物,6557,6557,363_original_number
+46109,底比斯 聖甲蟲,L1Monster,怪物,6592,6592,363_original_number
+46110,底比斯 聖甲蟲,L1Monster,怪物,6593,6593,363_original_number
+46111,底比斯 凱比斯,L1Monster,怪物,6601,6601,182_already_have
+46112,底比斯 凱比斯,L1Monster,怪物,6603,6603,182_already_have
+46113,底比斯 尖碑石奴,L1Monster,怪物,6645,6645,182_partial_keep
+46114,底比斯 尖碑石奴,L1Monster,怪物,6649,6649,182_partial_keep
+46115,底比斯 斯芬克斯,L1Monster,怪物,6699,6699,363_original_number
+46116,底比斯 斯芬克斯,L1Monster,怪物,6704,6704,363_original_number
+46117,底比斯 尼荷斯,L1Monster,怪物,6664,6664,363_original_number
+46118,底比斯 尼荷斯,L1Monster,怪物,6665,6665,363_original_number
+46119,底比斯 阿努斯,L1Monster,怪物,6653,6653,182_partial_keep
+46120,底比斯 阿努斯,L1Monster,怪物,6654,6654,182_partial_keep
+46121,底比斯 巴斯,L1Monster,怪物,6562,6562,363_original_number
+46122,底比斯 巴斯,L1Monster,怪物,6563,6563,363_original_number
+46123,底比斯 賀洛斯,L1Monster,怪物,6569,6569,363_original_number
+46124,底比斯 阿努比斯,L1Monster,怪物,6595,6595,363_original_number
+46125,鋼鐵高崙,L1Monster,怪物,6638,6638,182_already_have
+46126,萊肯,L1Monster,怪物,6636,6636,182_already_have
+46127,歐熊,L1Monster,怪物,6634,6634,182_already_have
+46128,冰原老虎,L1Monster,怪物,6632,6632,182_already_have
+46129,雪人,L1Monster,怪物,2064,2064,182_already_have
+46130,雪怪,L1Monster,怪物,2134,2134,182_already_have
+46131,鬼魂,L1Monster,怪物,1321,1321,182_already_have
+46132,鬼魂,L1Monster,怪物,1318,1318,182_already_have
+46133,冰石高崙,L1Monster,怪物,1525,1525,182_already_have
+46134,冰人,L1Monster,怪物,4915,4915,182_already_have
+46135,冰之女王禁衛兵,L1Monster,怪物,6560,6560,363_original_number
+46136,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46137,冰之女王禁衛兵,L1Monster,怪物,6560,6560,363_original_number
+46138,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46139,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46140,冰之女王侍女,L1Monster,怪物,2118,2118,182_already_have
+46141,冰之女王,L1Monster,怪物,6581,6581,363_original_number
+46142,冰魔,L1Monster,怪物,6566,6566,363_original_number
+46143,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46144,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46145,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46146,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46147,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46148,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46149,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46150,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46151,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46152,冰之女王禁衛兵,L1Monster,怪物,6558,6558,363_original_number
+46153,雪怪,L1Monster,怪物,2134,2134,182_already_have
+46154,雪怪,L1Monster,怪物,2134,2134,182_already_have
+46155,冰人,L1Monster,怪物,4915,4915,182_already_have
+46156,思克巴女皇,L1Monster,怪物,1116,1116,182_already_have
+46157,妖魔密使,L1Monster,怪物,788,788,182_already_have
+46158,妖魔密使,L1Monster,怪物,788,788,182_already_have
+46159,妖魔密使,L1Monster,怪物,788,788,182_already_have
+46160,妖魔密使護衛兵,L1Monster,怪物,3864,3864,alias_only
+46161,妖魔密使首領,L1Monster,怪物,5938,5938,alias_only
+46162,艾爾摩大將軍殭屍,L1Monster,怪物,6776,6776,363_original_number
+46163,艾爾摩索夏依卡將軍的冤魂,L1Monster,怪物,6778,6778,363_original_number
+50079,丹尼爾,L1Teleporter,傳送NPC,6377,6377,182_already_have
+50085,丹尼爾,L1Teleporter,傳送NPC,940,940,182_already_have
+50626,米雪,L1Housekeeper,管家,1256,1256,182_already_have
+50627,波比,L1Housekeeper,管家,1256,1256,182_already_have
+50628,艾利沙,L1Housekeeper,管家,1256,1256,182_already_have
+50629,圖羅希,L1Housekeeper,管家,1256,1256,182_already_have
+50630,拿塔夏,L1Housekeeper,管家,1256,1256,182_already_have
+50631,美諾亞,L1Housekeeper,管家,1256,1256,182_already_have
+71183,肯特城堡 警衛,L1Guard,守衛,335,335,182_already_have
+71184,藍色鯊魚,L1Merchant,商人,148,148,alias_only
+71185,警衛,L1Guard,守衛,148,148,alias_only
+71186,警衛,L1Guard,守衛,335,335,182_already_have
+71187,傭兵團,L1Merchant,商人,148,148,alias_only
+71188,傭兵團,L1Merchant,商人,3447,3447,alias_only
+71189,傭兵團,L1Merchant,商人,2978,2978,alias_only
+71190,傑利可,L1Merchant,商人,696,696,alias_only
+71191,貝奇,L1Merchant,商人,991,991,alias_only
+71192,卡蒙,L1Merchant,商人,792,792,alias_only
+71193,齊司,L1Merchant,商人,705,705,alias_only
+71194,歐若拉,L1Merchant,商人,1528,1528,alias_only
+71195,溫斯頓,L1Merchant,商人,2811,2811,363_original_number
+71196,艾佛烈得,L1Merchant,商人,984,984,alias_only
+71197,安戴,L1Merchant,商人,1513,1513,alias_only
+71198,傭兵團長 多文,L1Merchant,商人,1659,1659,182_already_have
+71199,騎士團長 帝倫,L1Merchant,商人,1254,1254,182_partial_keep
+71200,白魔法師皮爾塔,L1Merchant,商人,1307,1307,182_already_have
+71201,H Fountain_B_n,L1FieldObject,場景物件,1719,1719,182_already_have
+71202,H Fountain_B_n,L1FieldObject,場景物件,1720,1720,182_already_have
+71203,H Fountain_B_n,L1FieldObject,場景物件,1722,1722,182_already_have
+71204,H Fountain_B_n,L1FieldObject,場景物件,1721,1721,182_already_have
+71205,H Fountain_B_n,L1FieldObject,場景物件,1702,1702,182_already_have
+71206,H Fountain_B_n,L1FieldObject,場景物件,1723,1723,182_already_have
+71207,H Fountain_B_n,L1FieldObject,場景物件,1724,1724,182_already_have
+71208,伊娃神殿的火1,L1FieldObject,場景物件,1648,1648,182_already_have
+71209,伊娃神殿的地板,L1FieldObject,場景物件,1684,1684,182_already_have
+71210,伊娃神殿的排水溝,L1FieldObject,場景物件,1759,1759,182_already_have
+71211,伊娃神殿的火2,L1FieldObject,場景物件,1630,1630,182_already_have
+71212,海音村莊的風車,L1FieldObject,場景物件,1705,1705,182_already_have
+71213,海音村莊的風車,L1FieldObject,場景物件,1707,1707,182_already_have
+71214,海音村莊的風車,L1FieldObject,場景物件,1710,1710,182_already_have
+71215,沉默洞穴的水晶微光,L1FieldObject,場景物件,2842,2842,363_original_number
+71216,沉默洞穴的微光,L1FieldObject,場景物件,2822,2822,363_original_number
+71217,沉默洞穴的微光,L1FieldObject,場景物件,2823,2823,363_original_number
+71218,沉默洞穴的微光,L1FieldObject,場景物件,2824,2824,363_original_number
+71219,沉默洞穴的微光,L1FieldObject,場景物件,2840,2840,363_original_number
+71220,沉默洞穴的微光,L1FieldObject,場景物件,2839,2839,363_original_number
+71221,沉默洞穴的微光,L1FieldObject,場景物件,2841,2841,363_original_number
+71222,沉默洞穴的微光,L1FieldObject,場景物件,2854,2854,363_original_number
+71223,沉默洞穴的微光,L1FieldObject,場景物件,2855,2855,363_original_number
+71224,沉默洞穴的微光,L1FieldObject,場景物件,2856,2856,363_original_number
+71225,沉默洞穴的微光,L1FieldObject,場景物件,2857,2857,363_original_number
+71226,沉默洞穴的微光,L1FieldObject,場景物件,2837,2837,363_original_number
+71227,沉默洞穴的微光,L1FieldObject,場景物件,2835,2835,363_original_number
+71228,沉默洞穴的微光,L1FieldObject,場景物件,2836,2836,363_original_number
+71229,沉默洞穴的微光,L1FieldObject,場景物件,2852,2852,363_original_number
+71230,沉默洞穴的微光,L1FieldObject,場景物件,2853,2853,363_original_number
+71231,沉默洞穴的微光,L1FieldObject,場景物件,2865,2865,363_original_number
+71232,沉默洞穴的微光,L1FieldObject,場景物件,2863,2863,363_original_number
+71233,沉默洞穴的微光,L1FieldObject,場景物件,2864,2864,363_original_number
+71234,沉默洞穴的微光,L1FieldObject,場景物件,2826,2826,363_original_number
+71235,沉默洞穴的微光,L1FieldObject,場景物件,2825,2825,363_original_number
+71236,沉默洞穴的微光,L1FieldObject,場景物件,2847,2847,363_original_number
+71237,沉默洞穴的微光,L1FieldObject,場景物件,2846,2846,363_original_number
+71238,沉默洞穴的微光,L1FieldObject,場景物件,2862,2862,363_original_number
+71239,沉默洞穴的微光,L1FieldObject,場景物件,2832,2832,182_already_have
+71240,沉默洞穴的微光,L1FieldObject,場景物件,2833,2833,182_already_have
+71241,沉默洞穴的微光,L1FieldObject,場景物件,2834,2834,182_already_have
+71242,沉默洞穴的微光,L1FieldObject,場景物件,2831,2831,182_already_have
+71243,沉默洞穴的微光,L1FieldObject,場景物件,2848,2848,363_original_number
+71244,沉默洞穴的微光,L1FieldObject,場景物件,2827,2827,363_original_number
+71245,沉默洞穴的微光,L1FieldObject,場景物件,2828,2828,363_original_number
+71246,沉默洞穴的微光,L1FieldObject,場景物件,2510,2510,alias_only
+71247,奇岩的旗幟,L1FieldObject,場景物件,1449,1449,182_already_have
+71248,奇岩的旗幟,L1FieldObject,場景物件,1450,1450,182_already_have
+71249,炎(小),L1FieldObject,場景物件,86,86,182_already_have
+71250,炎(小),L1FieldObject,場景物件,87,87,182_already_have
+71251,回想之蠟燭看門者露露,L1Merchant,商人,6768,6768,363_original_number
+71252,宙斯之石頭高崙,L1Merchant,商人,6685,6685,alias_only
+71253,宙斯之石頭高崙,L1Merchant,商人,6685,6685,alias_only
+71254,時空裂痕,L1FieldObject,場景物件,6919,6919,363_original_number
+71255,底比斯 歐西里斯祭壇守門人,L1Merchant,商人,6992,6992,363_original_number
+71256,羅賓孫,L1Merchant,商人,916,916,182_already_have
+71257,神官知布烈,L1Merchant,商人,1621,1621,182_already_have
+71258,瑪勒巴,L1Merchant,商人,1621,1621,182_already_have
+71259,阿拉斯,L1Merchant,商人,834,834,182_already_have
+71260,魔法の壁,L1FieldObject,場景物件,1758,1758,182_already_have
+71261,蝴蝶,L1Monster,怪物,2887,2887,363_original_number
+71262,蝴蝶,L1Monster,怪物,2889,2889,363_original_number
+71263,蝴蝶,L1Monster,怪物,2891,2891,363_original_number
+71264,夏依藍,L1Merchant,商人,2090,2090,182_already_have
+71265,聖殿武士,L1Merchant,商人,1659,1659,182_already_have
+71266,海音 傭兵團,L1Merchant,商人,1659,1659,182_already_have
+71267,光,L1FieldObject,場景物件,874,874,182_already_have
+71268,武器袋,L1FieldObject,場景物件,120,120,182_already_have
+71269,水池,L1FieldObject,場景物件,1055,1055,182_already_have
+71270,rune wall,L1FieldObject,場景物件,136,136,182_partial_keep
+71271,rune wall,L1FieldObject,場景物件,134,134,182_already_have
+71272,rune wall,L1FieldObject,場景物件,264,264,182_already_have
+80090,拉庫其,L1Merchant,商人,1290,1290,182_already_have
+80091,拉龐斯,L1Merchant,商人,5957,5957,363_original_number
+80129,長老,L1Doll,娃娃,6443,6443,182_already_have
+80130,奎斯坦修,L1Doll,娃娃,6449,6449,182_already_have
+80131,石頭高崙,L1Doll,娃娃,6452,6452,182_already_have
+80132,蒂卡菲兒,L1Teleporter,傳送NPC,6899,6899,363_original_number
+80133,鐵匠 皮爾,L1Merchant,商人,6986,6986,363_original_number
+80134,塔爾立昂,L1Merchant,商人,7010,7010,363_original_number
+80135,愛爾菈絲,L1Merchant,商人,6793,6793,363_original_number
+80136,長老 普洛凱爾,L1Merchant,商人,6781,6781,363_original_number
+80137,森帕爾,L1Merchant,商人,6989,6989,363_original_number
+80138,警衛,L1Guard,守衛,7008,7008,alias_only
+80139,警衛,L1Guard,守衛,7017,7017,alias_only
+80141,史菲爾,L1Merchant,商人,6690,6690,363_original_number
+80142,鐵匠 巴特爾,L1Merchant,商人,6757,6757,363_original_number
+80143,亞希兒,L1Merchant,商人,6977,6977,363_original_number
+80144,瑞爾克,L1Merchant,商人,6968,6968,363_original_number
+80145,長老 希蓮恩,L1Merchant,商人,7001,7001,363_original_number
+80146,賽莉恩,L1Teleporter,傳送NPC,6804,6804,363_original_number
+80147,警衛,L1Guard,守衛,7019,7019,alias_only
+80148,警衛,L1Guard,守衛,7019,7019,alias_only
+80149,,L1Effect,特效物件,6706,6706,363_original_number
+80150,,L1Effect,特效物件,6712,6712,363_original_number
+80151,,L1Effect,特效物件,6718,6718,363_original_number
+80152,,L1Effect,特效物件,6724,6724,363_original_number
+80153,,L1Effect,特效物件,149,149,182_already_have
+80154,噴水池,L1Furniture,家具,6618,6618,182_already_have
+80155,花園柱子,L1Furniture,家具,6605,6605,182_already_have
+80156,花園柱子,L1Furniture,家具,6607,6607,182_already_have
+80157,屏風,L1Furniture,家具,6611,6611,182_already_have
+80158,屏風,L1Furniture,家具,6609,6609,182_already_have
+80159,花瓶架,L1Furniture,家具,6616,6616,182_already_have
+80160,派對蛋糕,L1Furniture,家具,6613,6613,182_already_have
+80161,惡魔標本,L1Furniture,家具,6620,6620,182_already_have
+80162,飛龍標本,L1Furniture,家具,6622,6622,182_already_have
+80163,黑豹標本,L1Furniture,家具,6628,6628,182_already_have
+80164,艾莉絲標本,L1Furniture,家具,6626,6626,182_already_have
+80165,巨大牛人標本,L1Furniture,家具,6624,6624,182_already_have
+81170,,L1Effect,特效物件,5943,5943,363_original_number
+81172,81172,L1FieldObject,場景物件,6339,6339,363_original_number
+81173,亞力安,L1Monster,怪物,1052,1052,182_already_have
+81174,重裝蜥蜴人,L1Monster,怪物,4151,4151,363_original_number
+81175,通緝犯庫傑,L1Monster,怪物,5912,5912,363_original_number
+81176,黑長者,L1Monster,怪物,183,183,182_partial_keep
+81177,81177,L1FieldObject,場景物件,85,85,182_already_have
+81178,81178,L1FieldObject,場景物件,1648,1648,182_already_have
+81179,81179,L1FieldObject,場景物件,1522,1522,182_already_have
+81180,81180,L1FieldObject,場景物件,764,764,182_already_have
+81181,81181,L1FieldObject,場景物件,2394,2394,182_already_have
+81182,,L1Effect,特效物件,4185,4185,363_original_number
+81183,人形殭屍,L1Monster,怪物,52,52,182_already_have
+81184,人形殭屍,L1Monster,怪物,52,52,182_already_have
+81185,人形殭屍,L1Monster,怪物,52,52,182_already_have
+81186,人形殭屍,L1Monster,怪物,52,52,182_already_have
+81187,人形殭屍,L1Monster,怪物,52,52,182_already_have
+81188,人形殭屍,L1Monster,怪物,52,52,182_already_have
+81189,守護者之塔,L1Tower,守護塔,2674,2674,182_already_have
+81190,守護塔:伊娃,L1Tower,守護塔,2669,2669,182_already_have
+81191,守護塔:帕格里奧,L1Tower,守護塔,2665,2665,182_already_have
+81192,守護塔:馬普勒,L1Tower,守護塔,2667,2667,182_already_have
+81193,守護塔:沙哈,L1Tower,守護塔,2671,2671,182_already_have
+81194,古代物品商店′幸運之家′,L1Signboard,告示牌,843,843,182_already_have
+81195,武器商店『奇跡之屋』,L1Signboard,告示牌,843,843,182_already_have
+81196,道具商店『富有之夢』,L1Signboard,告示牌,841,841,182_already_have
+81197,神秘商店′占星術師之家′,L1Signboard,告示牌,841,841,182_already_have
+81198,家飾商店′美麗之家′,L1Signboard,告示牌,843,843,182_already_have
+81199,花店′香氣之店′,L1Signboard,告示牌,841,841,182_already_have
+81200,慶典道具管理人,L1Merchant,商人,1768,1768,182_already_have
+81201,結婚 佈告欄,L1Board,佈告欄,1546,1546,182_already_have
+81202,情報員,L1Merchant,商人,4873,4873,alias_only
+81203,被拋棄的魔族,L1Merchant,商人,4876,4876,alias_only
+81204,被拋棄的魔族,L1Merchant,商人,4877,4877,alias_only
+81205,被拋棄的魔族,L1Merchant,商人,4874,4874,alias_only
+81206,被拋棄的魔族,L1Merchant,商人,4881,4881,alias_only
+81207,被拋棄的魔族,L1Merchant,商人,4882,4882,alias_only
+81208,污濁布拉伯,L1Merchant,商人,6120,6120,alias_only
+81209,羅伊,L1Quest,任務NPC,144,144,alias_only
+81210,哈柏哥布林,L1Monster,怪物,1206,1206,182_already_have
+81211,艾多倫,L1Monster,怪物,1150,1150,182_already_have
+81212,安普,L1Monster,怪物,1152,1152,182_already_have
+81213,甘地妖魔,L1Monster,怪物,784,784,182_already_have
+81214,都達瑪拉妖魔,L1Monster,怪物,788,788,182_already_have
+81215,妖魔巡守,L1Monster,怪物,790,790,182_already_have
+81216,狂野毒牙,L1Monster,怪物,4207,4207,363_original_number
+81217,狂野之毒,L1Monster,怪物,4205,4205,363_original_number
+81218,狂野之魔,L1Monster,怪物,4203,4203,363_original_number
+81219,食人妖精,L1Monster,怪物,152,152,182_already_have
+81220,食人妖精王,L1Monster,怪物,894,894,182_already_have
+81221,冰人,L1Monster,怪物,2158,2158,182_already_have
+81222,狂暴蜥蜴人,L1Monster,怪物,4149,4149,363_original_number
+81223,重裝蜥蜴人,L1Monster,怪物,4151,4151,363_original_number
+81224,高等蜥蜴人,L1Monster,怪物,4192,4192,363_original_number
+81225,火蜥蜴,L1Monster,怪物,1666,1666,182_already_have
+81226,火焰戰士,L1Monster,怪物,1770,1770,182_already_have
+81227,火焰弓箭手,L1Monster,怪物,1832,1832,182_already_have
+81228,魔熊,L1Monster,怪物,3357,3357,182_already_have
+81229,魔狼,L1Monster,怪物,2392,2392,182_already_have
+81230,魔蝙蝠,L1Monster,怪物,3415,3415,363_original_number
+81231,巨大守護螞蟻,L1Monster,怪物,6290,6290,363_original_number
+81232,強化白螞蟻群,L1Monster,怪物,6161,6161,363_original_number
+81233,巨大強化白螞蟻,L1Monster,怪物,6302,6302,363_original_number
+81234,地獄奴隸,L1Monster,怪物,4622,4622,363_original_number
+81235,闇精靈王,L1Monster,怪物,3365,3365,363_original_number
+81236,食腐獸,L1Monster,怪物,5442,5442,363_original_number
+81237,地獄束縛犬,L1Monster,怪物,4643,4643,363_original_number
+81238,變形怪首領,L1Monster,怪物,2389,2389,182_already_have
+81239,巨大牛人,L1Monster,怪物,2402,2402,182_already_have
+81240,黑豹,L1Monster,怪物,3049,3049,182_already_have
+81241,古代鎖鏈劍商人,L1Merchant,商人,98,98,182_already_have
+81242,古代奇古獸商人,L1Merchant,商人,98,98,182_already_have
+81243,古代龍騎士書板商人,L1Merchant,商人,98,98,182_already_have
+81244,古代記憶水晶商人,L1Merchant,商人,98,98,182_already_have
+81245,妖魔密使,L1Merchant,商人,5816,5816,alias_only
+81246,夏依藍,L1Merchant,商人,2090,2090,182_already_have
+81247,白蟻的屍體,L1Merchant,商人,6901,6901,363_original_number
+81248,白蟻的屍體,L1Merchant,商人,6901,6901,363_original_number
+81249,白蟻的屍體,L1Merchant,商人,6901,6901,363_original_number
+81250,白蟻的痕跡(土壤),L1Merchant,商人,6918,6918,363_original_number
+81251,白蟻的痕跡(酸性液),L1Merchant,商人,6909,6909,363_original_number
+81252,白蟻的痕跡(蛋殼),L1Merchant,商人,6910,6910,363_original_number
+81253,時空裂痕,L1Monster,怪物,6920,6920,363_original_number
+81254,時空裂痕,L1Monster,怪物,6920,6920,363_original_number
+81255,新手導師,L1Merchant,商人,5913,5913,182_already_have
+81256,修練場管理員,L1Merchant,商人,7868,7868,182_partial_keep
+81257,旅人諮詢員,L1Merchant,商人,7868,7868,182_partial_keep
+81258,幻術士 艾希雅,L1Teleporter,傳送NPC,6977,6977,363_original_number
+81259,龍騎士 費艾娜,L1Teleporter,傳送NPC,6793,6793,363_original_number
+81260,村莊福利員,L1Merchant,商人,460,460,182_already_have
+81261,大衛,L1Merchant,商人,1216,1216,182_partial_keep
+81262,巴查路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81263,巴達路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81264,巴高路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81265,巴沙路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81266,巴馬路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81267,巴諾路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81268,巴奧路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81269,巴豪路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81270,巴卡路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81271,巴託路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81272,巴哲路,L1Dwarf,矮人NPC,7762,7762,363_original_number
+81273,龍之門扉,L1DragonPortal,龍傳送門,7554,7554,182_already_have
+81274,龍之門扉,L1DragonPortal,龍傳送門,7548,7548,363_original_number
+81275,龍之門扉,L1DragonPortal,龍傳送門,7552,7552,363_original_number
+81276,龍之門扉,L1DragonPortal,龍傳送門,7550,7550,363_original_number
+81277,隱匿的巨龍谷入口,L1DragonPortal,龍傳送門,7585,7585,363_original_number
+81278,多魯嘉貝爾,L1Merchant,商人,7618,7618,363_original_number
+81279,卡瑞,L1Merchant,商人,1049,1049,182_already_have
+81280,帕利特,L1Dwarf,矮人NPC,1997,1997,alias_only
+81281,伊帕奇,L1Merchant,商人,1997,1997,alias_only
+81282,強韌的海斯,L1Merchant,商人,2255,2255,182_already_have
+81283,細心的修樂,L1Merchant,商人,1621,1621,182_already_have
+81284,頑強的歐浩,L1Merchant,商人,782,782,182_already_have
+81285,燦爛的艾咪,L1Merchant,商人,2820,2820,363_original_number
+81286,米米,L1Merchant,商人,914,914,182_already_have
+81287,魔法師 梅琳,L1Teleporter,傳送NPC,2400,2400,182_already_have
+81288,韓酷,L1Merchant,商人,7657,7657,alias_only
+81289,萬酷,L1Merchant,商人,7656,7656,alias_only
+81290,班酷,L1Merchant,商人,7658,7658,alias_only
+81291,威頓 傭兵團團長,L1Merchant,商人,7655,7655,alias_only
+81292,受詛咒的巫女莎爾,L1Merchant,商人,7904,7904,182_already_have
+81293,巴杰休,L1Dwarf,矮人NPC,1619,1619,182_already_have
+81294,巴仕休,L1Merchant,商人,1619,1619,182_already_have
+81295,屠龍佈告欄,L1Board,佈告欄,1544,1544,182_already_have
+81296,優莉絲,L1Merchant,商人,2141,2141,182_already_have
+81297,瑪雅的影子,L1Merchant,商人,5937,5937,alias_only
+81298,普若亞,L1Teleporter,傳送NPC,2141,2141,182_already_have
+81299,卡拉,L1Merchant,商人,2141,2141,182_already_have
+81300,退休的侍從長-曼孟,L1Teleporter,傳送NPC,5900,5900,363_original_number
+81301,安塔瑞斯,L1DragonPortal,龍傳送門,7597,7597,363_original_number
+81302,安塔瑞斯,L1DragonPortal,龍傳送門,7597,7597,363_original_number
+81303,法利昂,L1DragonPortal,龍傳送門,7597,7597,363_original_number
+81304,法利昂,L1DragonPortal,龍傳送門,7597,7597,363_original_number
+81305,,L1DragonPortal,龍傳送門,7597,7597,363_original_number
+81306,,L1DragonPortal,龍傳送門,7597,7597,363_original_number
+81307,派報少年,L1Merchant,商人,8162,8162,363_original_number
+81308,,L1Fish,魚,6407,6407,363_original_number
+81309,,L1Fish,魚,6408,6408,363_original_number
+81310,紅色靈魂之火,L1Merchant,商人,6786,6786,363_original_number
+81311,藍色靈魂之火,L1Merchant,商人,7009,7009,alias_only
+81312,路西爾斯,L1Monster,怪物,1773,1773,182_already_have
+81313,塞維斯,L1Monster,怪物,6788,6788,363_original_number
+81314,食腐獸,L1Monster,怪物,5442,5442,363_original_number
+81315,翼龍,L1Monster,怪物,5282,5282,363_original_number
+81316,迷路的 冰原狼人,L1Monster,怪物,1477,1477,182_already_have
+81317,迷路的 巨蟻,L1Monster,怪物,1037,1037,182_already_have
+81318,迷路的 蜥蜴人,L1Monster,怪物,1173,1173,182_already_have
+81319,狩獵 黑騎士,L1Monster,怪物,4003,4003,alias_only
+81320,精銳 黑騎士,L1Monster,怪物,4003,4003,alias_only
+81321,精銳 黑騎士隊長,L1Monster,怪物,3101,3101,alias_only
+81322,黑騎士副隊長,L1Merchant,商人,7024,7024,alias_only
+81323,神官奇諾,L1Monster,怪物,2495,2495,182_already_have
+81324,神官奇諾,L1Monster,怪物,2495,2495,182_already_have
+81325,神官奇諾,L1Monster,怪物,2495,2495,182_already_have
+81326,神官奇諾,L1Monster,怪物,2495,2495,182_already_have
+81327,奇諾之戰士,L1Monster,怪物,1578,1578,182_already_have
+81328,奇諾之鬥士,L1Monster,怪物,2308,2308,182_already_have
+81329,奇諾之賢者,L1Monster,怪物,1576,1576,182_already_have
+81330,奇諾之守護者,L1Monster,怪物,2501,2501,alias_only
+81331,奇諾之監視者,L1Monster,怪物,1123,1123,182_already_have
+81332,被遺棄的肉身,L1Monster,怪物,6769,6769,alias_only
+81333,被遺棄的肉身,L1Monster,怪物,6770,6770,alias_only
+81334,被遺棄的肉身,L1Merchant,商人,6771,6771,alias_only
+81335,被遺棄的肉身,L1Merchant,商人,6771,6771,alias_only
+81336,高潔的意志戰士,L1Monster,怪物,4664,4664,363_original_number
+81337,高潔的意志鬥士,L1Monster,怪物,4034,4034,363_original_number
+81338,高潔的意志鬥士,L1Monster,怪物,4034,4034,363_original_number
+81339,高潔的意志鬥士,L1Monster,怪物,4034,4034,363_original_number
+81340,高潔的意志鬥士,L1Monster,怪物,4034,4034,363_original_number
+81341,再生之祭壇,L1Monster,怪物,6892,6892,363_original_number
+81342,高潔意志的守護者,L1Monster,怪物,2513,2513,182_already_have
+81343,高潔意志的守護者,L1Monster,怪物,4615,4615,363_original_number
+81344,高潔意志的守護者,L1Monster,怪物,1571,1571,182_already_have
+81345,往聖殿的入口,L1Merchant,商人,155,155,182_already_have
+81346,往聖殿的入口,L1Merchant,商人,155,155,182_already_have
+81347,往聖殿的入口,L1Merchant,商人,155,155,182_already_have
+81348,往聖殿的入口,L1Merchant,商人,155,155,182_already_have
+81349,行政官奇浩,L1Merchant,商人,4265,4265,alias_only
+81350,迪嘉勒廷的女間諜,L1Quest,任務NPC,3097,3097,363_original_number
+81351,魔族暗殺團,L1Monster,怪物,3989,3989,363_original_number
+81352,歐姆民兵,L1Merchant,商人,3644,3644,363_original_number
+81353,梅貝勒,L1Merchant,商人,2143,2143,182_already_have
+81354,辛德勒,L1Merchant,商人,2143,2143,182_already_have
+81355,雷德羅,L1Merchant,商人,2143,2143,182_already_have
+81356,倫德羅,L1Merchant,商人,2143,2143,182_already_have
+81357,傑德勒,L1Merchant,商人,2143,2143,182_already_have
+81358,馬伊貝勒,L1Merchant,商人,2143,2143,182_already_have
+81359,泰爾魯爾,L1Merchant,商人,2143,2143,182_already_have
+81360,丁爾,L1Merchant,商人,2143,2143,182_already_have
+81361,納尼艾爾,L1Merchant,商人,2143,2143,182_already_have
+81362,納貝勒,L1Merchant,商人,2143,2143,182_already_have
+81363,泰勒,L1Merchant,商人,2143,2143,182_already_have
+81364,基頓,L1Merchant,商人,1254,1254,182_partial_keep
+81365,梅玲,L1Merchant,商人,1298,1298,182_partial_keep
+81366,阿霖,L1Merchant,商人,723,723,182_already_have
+81367,生日妖精,L1Merchant,商人,8321,8321,alias_only
+81368,生日蛋糕怪物,L1Monster,怪物,8224,8224,363_original_number
+81369,莫波,L1Merchant,商人,1768,1768,182_already_have
+81370,庫菲溫巴,L1Merchant,商人,1282,1282,182_already_have
+81371,尤麗婭,L1Merchant,商人,6804,6804,363_original_number
+81372,尤基,L1Merchant,商人,7372,7372,363_original_number
+81373,紙人,L1Merchant,商人,2240,2240,alias_only
+81374,輔助研究員,L1Merchant,商人,6804,6804,363_original_number
+81375,休格琳特,L1Merchant,商人,1307,1307,182_already_have
+91002,寵物競速管理人杜波,L1Merchant,商人,118,118,182_already_have
+91350,食人妖精寶寶,L1Npc,NPC,3497,3497,alias_only
+91351,食人妖精寶寶,L1Npc,NPC,3498,3498,alias_only
+91352,食人妖精寶寶,L1Npc,NPC,3499,3499,alias_only
+91353,食人妖精寶寶,L1Npc,NPC,3500,3500,alias_only
+91354,食人妖精寶寶,L1Npc,NPC,3501,3501,alias_only
+91355,食人妖精寶寶,L1Npc,NPC,3502,3502,alias_only
+91356,食人妖精寶寶,L1Npc,NPC,3503,3503,alias_only
+91357,食人妖精寶寶,L1Npc,NPC,3504,3504,alias_only
+91358,食人妖精寶寶,L1Npc,NPC,3505,3505,alias_only
+91359,食人妖精寶寶,L1Npc,NPC,3506,3506,alias_only
+91360,食人妖精寶寶,L1Npc,NPC,3507,3507,alias_only
+91361,食人妖精寶寶,L1Npc,NPC,3508,3508,alias_only
+91362,食人妖精寶寶,L1Npc,NPC,3509,3509,alias_only
+91363,食人妖精寶寶,L1Npc,NPC,3510,3510,alias_only
+91364,食人妖精寶寶,L1Npc,NPC,3511,3511,alias_only
+91365,食人妖精寶寶,L1Npc,NPC,3512,3512,alias_only
+91366,食人妖精寶寶,L1Npc,NPC,3497,3497,alias_only
+91367,食人妖精寶寶,L1Npc,NPC,3498,3498,alias_only
+91368,食人妖精寶寶,L1Npc,NPC,3499,3499,alias_only
+91369,食人妖精寶寶,L1Npc,NPC,3500,3500,alias_only
+92101,公主,L1Doll,娃娃,5933,5933,182_already_have
+92102,雪怪,L1Doll,娃娃,6480,6480,363_original_number
+92103,蛇女,L1Doll,娃娃,6483,6483,363_original_number
+92104,亞力安,L1Doll,娃娃,7047,7047,363_original_number
+92105,稻草人,L1Doll,娃娃,7050,7050,363_original_number
+92106,史巴托,L1Doll,娃娃,7257,7257,363_original_number
+92107,巫妖,L1Doll,娃娃,7053,7053,363_original_number
+92108,雪怪,L1Doll,娃娃,6480,6480,363_original_number
+92109,希爾黛斯,L1Doll,娃娃,6477,6477,363_original_number
+92110,幼龍,L1Doll,娃娃,7662,7662,alias_only
+92111,幼龍,L1Doll,娃娃,7661,7661,alias_only
+92112,高等幼龍,L1Doll,娃娃,7659,7659,alias_only
+92113,高等幼龍,L1Doll,娃娃,7660,7660,alias_only
+93001,,L1Effect,特效物件,6552,6552,363_original_number
+93002,,L1Effect,特效物件,1263,1263,182_already_have
+95000,猴子,L1Monster,怪物,7220,7220,363_original_number
+95001,蛇,L1Monster,怪物,7197,7197,363_original_number
+95002,提卡爾 艾庫阿茲特,L1Monster,怪物,7081,7081,363_original_number
+95003,提卡爾 艾庫阿茲特,L1Monster,怪物,7078,7078,363_original_number
+95004,提卡爾 艾庫尤卡,L1Monster,怪物,7097,7097,363_original_number
+95005,提卡爾 艾庫尤卡,L1Monster,怪物,7091,7091,363_original_number
+95006,提卡爾 艾庫卡伊拉,L1Monster,怪物,7098,7098,363_original_number
+95007,提卡爾 艾庫卡伊拉,L1Monster,怪物,7099,7099,363_original_number
+95008,提卡爾 艾庫巴拉,L1Monster,怪物,7111,7111,363_original_number
+95009,提卡爾 艾庫巴拉,L1Monster,怪物,7113,7113,363_original_number
+95010,提卡爾 艾庫艾托,L1Monster,怪物,7170,7170,363_original_number
+95011,提卡爾 艾庫艾托,L1Monster,怪物,7167,7167,363_original_number
+95012,提卡爾 薩德泥偶,L1Monster,怪物,7173,7173,363_original_number
+95013,提卡爾 薩德泥偶,L1Monster,怪物,7176,7176,363_original_number
+95014,提卡爾 薩德司卡,L1Monster,怪物,7186,7186,363_original_number
+95015,提卡爾 薩德司卡,L1Monster,怪物,7184,7184,363_original_number
+95016,提卡爾 薩德提歐,L1Monster,怪物,7196,7196,363_original_number
+95017,提卡爾 薩德提歐,L1Monster,怪物,7193,7193,363_original_number
+95018,提卡爾 杰弗雷庫,L1Monster,怪物,7234,7234,363_original_number
+95019,提卡爾 杰弗雷庫,L1Monster,怪物,7236,7236,363_original_number
+95020,提卡爾 庫庫爾坎祭壇守門人,L1Teleporter,傳送NPC,7263,7263,363_original_number
+95021,提卡爾 庫庫爾坎宙斯之石頭高崙,L1Merchant,商人,6685,6685,alias_only
+96001,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96002,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96003,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96004,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96005,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96006,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96007,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+96008,時空裂痕,L1Npc,NPC,6920,6920,363_original_number
+97000,哥布林,L1Monster,怪物,1022,1022,182_already_have
+97001,妖魔,L1Monster,怪物,56,56,182_already_have
+97002,地靈,L1Monster,怪物,1059,1059,182_already_have
+97003,妖魔弓箭手,L1Monster,怪物,3860,3860,alias_only
+97004,狼人,L1Monster,怪物,1110,1110,182_already_have
+97005,妖魔鬥士,L1Monster,怪物,3864,3864,alias_only
+97006,安塔瑞斯,L1Monster,怪物,7539,7539,363_original_number
+97007,安塔瑞,L1Monster,怪物,7557,7557,alias_only
+97008,安塔瑞斯,L1Monster,怪物,7558,7558,alias_only
+97009,喀瑪焰,L1Monster,怪物,7481,7481,363_original_number
+97010,喀瑪南,L1Monster,怪物,7489,7489,363_original_number
+97011,喀瑪王,L1Monster,怪物,7503,7503,363_original_number
+97012,喀瑪王,L1Monster,怪物,7496,7496,363_original_number
+97013,喀瑪王,L1Monster,怪物,7509,7509,363_original_number
+97014,泥龍,L1Monster,怪物,7591,7591,alias_only
+97015,泥龍,L1Monster,怪物,7587,7587,363_original_number
+97016,泥龍,L1Monster,怪物,7596,7596,363_original_number
+97017,泥龍,L1Monster,怪物,7593,7593,363_original_number
+97018,荒龍,L1Monster,怪物,7566,7566,363_original_number
+97019,荒龍,L1Monster,怪物,7559,7559,363_original_number
+97020,荒龍,L1Monster,怪物,7580,7580,363_original_number
+97021,荒龍,L1Monster,怪物,7573,7573,363_original_number
+97022,頑皮龍,L1Monster,怪物,7365,7365,182_already_have
+97023,淘氣龍,L1Monster,怪物,7369,7369,182_already_have
+97024,高等頑皮龍,L1Monster,怪物,7609,7609,182_already_have
+97025,高等淘氣龍,L1Monster,怪物,7604,7604,182_already_have
+97026,龍蛋,L1FieldObject,場景物件,7522,7522,363_original_number
+97027,龍蛋,L1FieldObject,場景物件,7531,7531,363_original_number
+97028,幼龍,L1Monster,怪物,7365,7365,182_already_have
+97029,幼龍,L1Monster,怪物,7369,7369,182_already_have
+97030,骸龍,L1Monster,怪物,2409,2409,182_already_have
+97031,侏儒族工人,L1Monster,怪物,54,54,182_already_have
+97032,侏儒族哨兵,L1Monster,怪物,1184,1184,182_already_have
+97033,侏儒族將軍,L1Monster,怪物,7335,7335,363_original_number
+97034,侏儒族魔法師,L1Monster,怪物,7362,7362,363_original_number
+97035,狂暴的 骨鰻魚,L1Monster,怪物,5405,5405,363_original_number
+97036,五色珍珠,L1Monster,怪物,7684,7684,363_original_number
+97037,神秘的五色珍珠,L1Monster,怪物,7805,7805,363_original_number
+97038,托爾卡里,L1Monster,怪物,7719,7719,363_original_number
+97039,阿爾波斯 麥嘉,L1Monster,怪物,7745,7745,363_original_number
+97040,阿爾波斯 菲斯,L1Monster,怪物,7764,7764,363_original_number
+97041,阿爾波斯 耐爾,L1Monster,怪物,7784,7784,363_original_number
+97042,阿爾波斯 耐爾,L1Monster,怪物,7786,7786,363_original_number
+97043,阿爾波斯 耐爾,L1Monster,怪物,7788,7788,363_original_number
+97044,法利昂,L1Monster,怪物,7864,7864,182_partial_keep
+97045,法利昂,L1Monster,怪物,7869,7869,182_partial_keep
+97046,法利昂,L1Monster,怪物,7870,7870,182_partial_keep
+97047,巨大貝殼,L1Monster,怪物,7684,7684,363_original_number
+97048,貝殼,L1Monster,怪物,7684,7684,363_original_number
+97049,奇岩盜賊,L1Monster,怪物,2443,2443,182_already_have
+97050,奇岩盜賊,L1Monster,怪物,2516,2516,182_already_have
+97051,奇岩盜賊,L1Monster,怪物,2489,2489,182_already_have
+97052,浮士德惡靈,L1Monster,怪物,5972,5972,363_original_number
+97053,浮士德惡靈,L1Monster,怪物,5969,5969,363_original_number
+97054,浮士德惡靈,L1Monster,怪物,5977,5977,363_original_number
+97055,奇岩盜賊,L1Monster,怪物,2443,2443,182_already_have
+97056,奇岩盜賊,L1Monster,怪物,2516,2516,182_already_have
+97057,奇岩盜賊,L1Monster,怪物,2489,2489,182_already_have
+97058,浮士德惡靈,L1Monster,怪物,5972,5972,363_original_number
+97059,浮士德惡靈,L1Monster,怪物,5969,5969,363_original_number
+97060,浮士德惡靈,L1Monster,怪物,5977,5977,363_original_number
+97061,奇岩盜賊,L1Monster,怪物,2443,2443,182_already_have
+97062,奇岩盜賊,L1Monster,怪物,2489,2489,182_already_have
+97063,浮士德惡靈,L1Monster,怪物,5972,5972,363_original_number
+97064,浮士德惡靈,L1Monster,怪物,5977,5977,363_original_number
+97065,奇岩盜賊,L1Monster,怪物,2533,2533,182_already_have
+97066,浮士德惡靈,L1Monster,怪物,5972,5972,363_original_number
+97067,強盜首領克萊恩,L1Monster,怪物,2417,2417,182_already_have
+97068,浮士德,L1Monster,怪物,7515,7515,alias_only
+97069,強盜首領克萊恩,L1Monster,怪物,2417,2417,182_already_have
+97070,浮士德,L1Monster,怪物,7515,7515,alias_only
+97071,飢餓的囚犯,L1Monster,怪物,5110,5110,363_original_number
+97072,飢餓的囚犯,L1Monster,怪物,5112,5112,363_original_number
+97073,飢餓的盜賊囉嘍,L1Monster,怪物,4531,4531,363_original_number
+97074,飢餓的盜賊囉嘍,L1Monster,怪物,4519,4519,363_original_number
+97075,飢餓的盜賊囉嘍,L1Monster,怪物,4930,4930,363_original_number

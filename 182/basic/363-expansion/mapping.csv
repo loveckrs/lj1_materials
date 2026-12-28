@@ -1,0 +1,1379 @@
+gfx_363,assigned_gfx,status,name_363,categories,template_ids,alias_target,parts_182,parts_363_def,source_file_count,source_bytes
+10,10,182_already_have,lightning,特效,,,1,1,1,116460
+52,52,182_already_have,zombie,怪物,81183 81184 81185 81186 81187 81188,,40,40,40,217070
+54,54,182_already_have,dwarf,怪物,97031,,41,40,40,191012
+56,56,182_already_have,orc,怪物,97001,,40,40,40,277722
+85,85,182_already_have,torch,場景物件,81177,,1,1,1,2544
+86,86,182_already_have,torch north,場景物件,71249,,1,1,1,2262
+87,87,182_already_have,torch east,場景物件,71250,,1,1,1,2188
+98,98,182_already_have,pandora,商人,81241 81242 81243 81244,,32,32,32,129300
+118,118,182_already_have,orc merchant,商人,91002,,16,16,16,74569
+120,120,182_already_have,orc load,場景物件,71268,,2,2,2,14738
+129,129,182_already_have,crust,特效,,,4,4,4,90384
+134,134,182_already_have,sealed door,場景物件,71271,,1,1,1,2722
+136,136,182_partial_keep,rune wall,場景物件,71270,,2,8,2,2822
+144,144,alias_only,ghoul,任務NPC,81209,52,0,40,0,0
+148,148,alias_only,kent castle guard,商人/守衛,71184 71185 71187,51,0,48,0,0
+149,149,182_already_have,speaker,特效物件,80153,,1,1,2,64
+152,152,182_already_have,bug,怪物,81219,,56,56,56,711994
+155,155,182_already_have,chaotic temple c,商人,81345 81346 81347 81348,,1,1,1,5594
+167,167,182_already_have,energy bolt,特效,,,4,4,4,24601
+168,168,182_already_have,fire wall,特效,,,1,1,1,67468
+169,169,182_already_have,teleport,特效,,,1,1,1,78980
+170,170,182_already_have,lightning bolt,特效,,,8,8,8,940721
+171,171,182_already_have,fireball,特效,,,8,8,8,114550
+172,172,182_already_have,weapon break,特效,,,1,1,1,149032
+174,174,182_partial_keep,necromancer shadow,附屬層,,,33,40,33,77344
+180,180,182_partial_keep,smoke,附屬層,,,1,8,1,16130
+183,183,182_partial_keep,necromancer a,怪物,81176,,33,40,33,300933
+184,184,182_partial_keep,necromancer a light,附屬層,,,33,40,33,57118
+189,189,182_already_have,red potion,特效,,,1,1,1,69956
+221,221,182_already_have,shield,特效,,,1,1,1,7956
+226,226,182_already_have,lfs dblue c zombie,特效,,,1,1,1,99141
+227,227,182_already_have,lfs bgrn r curse,特效,,,1,1,1,99141
+228,228,182_already_have,lfs green t mon,特效,,,1,1,1,99139
+230,230,182_already_have,lfs orange,特效,,,1,1,1,99113
+236,236,182_already_have,vampiric touch,特效,,,8,8,8,140744
+252,252,182_already_have,chill touch,特效,,,8,8,8,140705
+264,264,182_already_have,sign wall,場景物件,71272,,1,1,1,20080
+335,335,182_already_have,guard archer,守衛,71183 71186,,32,32,32,186370
+460,460,182_already_have,ishmael,商人,81260,,48,48,48,358871
+696,696,alias_only,ashton,商人,71190,463,0,32,0,0
+705,705,alias_only,fiin,商人,71193,463,0,32,0,0
+723,723,182_already_have,citizen boy b,商人,81366,,32,32,32,97304
+744,744,182_already_have,heal,特效,,,1,1,1,7259
+745,745,182_already_have,curse poison,特效,,,1,1,1,7963
+746,746,182_already_have,curse blind,特效,,,1,1,1,7963
+747,747,182_already_have,enchant weapon,特效,,,1,1,1,45008
+748,748,182_already_have,blessed armor,特效,,,1,1,1,50666
+749,749,182_already_have,detection,特效,,,1,1,1,172385
+750,750,182_already_have,strength,特效,,,1,1,1,29415
+752,752,182_already_have,slow,特效,,,1,1,1,36873
+754,754,182_already_have,turn undead,特效,,,1,1,1,194595
+755,755,182_already_have,haste,特效,,,1,1,1,17762
+756,756,182_already_have,Ice Lance,特效,,,8,8,8,81694
+757,757,182_already_have,Blizzard,特效,,,1,1,1,147124
+758,758,182_already_have,Tornado,特效,,,1,1,1,375105
+759,759,182_already_have,Force Field,特效,,,1,1,1,105570
+760,760,182_already_have,fog of sleeping,特效,,,1,1,1,485556
+762,762,182_already_have,strike,特效,,,1,1,1,469730
+763,763,182_already_have,create m weapon,特效,,,1,1,1,122682
+764,764,182_already_have,orc bonfire,場景物件,81180,,1,1,1,73241
+782,782,182_already_have,seghem,商人,81284,,50,40,50,577291
+784,784,182_already_have,ofd,怪物,81213,,50,40,50,348251
+788,788,182_already_have,ofsp,怪物,46157 46158 46159 81214,,32,32,32,257254
+790,790,182_already_have,ofb,怪物,81215,,33,32,32,210748
+792,792,alias_only,Ofo,商人,71192,877,0,32,0,0
+829,829,alias_only,extra heal,特效,,744,0,1,0,0
+830,830,alias_only,greater heal,特效,,744,0,1,0,0
+832,832,alias_only,heal all,特效,,744,0,1,0,0
+834,834,182_already_have,children b,商人,71259,,16,16,16,88357
+841,841,182_already_have,n sign a,告示牌,81196 81197 81199,,1,1,1,819
+843,843,182_already_have,n sign b,告示牌,81194 81195 81198,,1,1,1,717
+870,870,182_already_have,cancellation,特效,,232,1,1,1,1438
+871,871,alias_only,cure poison,特效,,192,0,1,0,0
+874,874,182_already_have,house fbglow,場景物件,71267,,1,1,1,20342
+894,894,182_already_have,king bugbear,怪物,81220,,56,56,56,622158
+914,914,182_already_have,narhen,商人,81286,,32,32,32,178735
+916,916,182_already_have,doett,商人,71256,,32,32,32,141794
+940,940,182_already_have,Teleporter,傳送NPC,50085,,32,32,32,190101
+984,984,alias_only,glen,商人,71196,877,0,32,0,0
+991,991,alias_only,miranda,商人,71191,200,0,32,0,0
+1022,1022,182_already_have,goblin,怪物,97000,,48,48,48,214723
+1037,1037,182_already_have,giant ant,怪物,81317,,40,40,40,176702
+1049,1049,182_already_have,cray,商人,81279,,24,24,24,175874
+1052,1052,182_already_have,cockatrice,怪物,81173,,49,48,48,932172
+1055,1055,182_already_have,fountain,場景物件,71269,,1,1,1,77261
+1059,1059,182_already_have,Kobolds,怪物,97002,,40,40,40,194220
+1110,1110,182_already_have,warewolf two,怪物,97004,,49,48,48,498799
+1116,1116,182_already_have,succubus green,怪物,46156,,48,48,48,504483
+1123,1123,182_already_have,beholder,怪物,81331,,48,48,48,413170
+1150,1150,182_already_have,eidlon,怪物,81211,,40,40,40,136007
+1152,1152,182_already_have,imp,怪物,81212,,40,40,40,128814
+1173,1173,182_already_have,lizardman,怪物,81318,,48,48,48,442161
+1184,1184,182_already_have,dwarf worrior,怪物,97032,,40,40,40,289816
+1206,1206,182_already_have,hobgoblin,怪物,81210,,48,48,48,255445
+1216,1216,182_partial_keep,jeweler,商人,81261,,18,24,18,146150
+1254,1254,182_partial_keep,hunter,商人,71199 81364,,26,32,26,300329
+1256,1256,182_already_have,maid,管家,50626 50627 50628 50629 50630 50631,,24,24,24,230674
+1263,1263,182_already_have,antharas gasr,特效物件,93002,,1,1,2,245435
+1282,1282,182_already_have,npc packman,商人,81370,,32,32,32,309608
+1290,1290,182_already_have,npc fatman,商人,80090,,32,32,32,263574
+1298,1298,182_partial_keep,npc grocer,商人,81365,,20,32,20,193920
+1307,1307,182_already_have,npc alchemist,商人,71200 81375,,24,24,24,405352
+1318,1318,182_already_have,ghost red,怪物,46132,,48,48,48,1755280
+1321,1321,182_already_have,ghost blue,怪物,46131,,48,48,48,1821725
+1449,1449,182_already_have,foh falg_ae,場景物件,71247,,1,1,1,13419
+1450,1450,182_already_have,foh falg_cg,場景物件,71248,,1,1,1,13366
+1477,1477,182_already_have,gnoll,怪物,81316,,48,48,48,593677
+1513,1513,alias_only,neil,商人,71197,463,0,32,0,0
+1522,1522,182_already_have,street fire,場景物件,81179,,1,1,1,4774
+1525,1525,182_already_have,ice golem,怪物,46133,,48,48,48,1011311
+1528,1528,alias_only,alice,商人,71194,200,0,32,0,0
+1544,1544,182_already_have,board a,佈告欄,81295,,1,1,1,2482
+1546,1546,182_already_have,board b,佈告欄,81201,,1,1,1,2478
+1571,1571,182_already_have,silhouette,怪物,81344,,48,48,48,578104
+1576,1576,182_already_have,death,怪物,81329,,48,48,48,1011652
+1578,1578,182_already_have,living armor,怪物,81327,,40,40,40,373500
+1583,1583,182_already_have,fire bolt,特效,,,4,4,4,24177
+1610,1610,182_already_have,crabman,怪物,46054,,48,48,48,601403
+1619,1619,182_already_have,Npc Buakheu,商人/矮人NPC,81293 81294,,16,16,16,478831
+1621,1621,182_already_have,Npc eveurol,商人,71257 71258 81283,,16,16,16,240150
+1630,1630,182_already_have,Streetligh_fire,場景物件,71211,,1,1,1,5530
+1634,1634,182_already_have,linefishs,怪物,46048,,16,16,16,184811
+1640,1640,182_already_have,forcifiger a,怪物,46049,,16,16,16,191638
+1648,1648,182_already_have,fire pot,場景物件,71208 81178,,1,1,1,14162
+1653,1653,182_already_have,forcifiger b,怪物,46050,,16,16,16,173633
+1655,1655,182_already_have,Wolffish a,怪物,46051,,16,16,16,276510
+1657,1657,182_already_have,Wolffish b,怪物,46052,,16,16,16,186173
+1659,1659,182_already_have,sinwarrior,商人,71198 71265 71266,,57,56,57,1183984
+1666,1666,182_already_have,salamender,怪物,81225,,64,64,64,544246
+1684,1684,182_already_have,magic circle e,場景物件,71209,,1,1,1,294035
+1702,1702,182_already_have,H fountain_w,場景物件,71205,,1,1,1,158945
+1705,1705,182_already_have,H windmil_bg,場景物件,71212,,1,1,1,470835
+1707,1707,182_already_have,H windmil_sm A,場景物件,71213,,1,1,1,47657
+1710,1710,182_already_have,H windmil_sm B,場景物件,71214,,1,1,1,46793
+1719,1719,182_already_have,H Fountain_rec_A,場景物件,71201,,1,1,1,59184
+1720,1720,182_already_have,H Fountain_rec_B,場景物件,71202,,1,1,1,59184
+1721,1721,182_already_have,H Fountain_A_n,場景物件,71204,,1,1,1,44655
+1722,1722,182_already_have,H Fountain_A_e,場景物件,71203,,1,1,1,44448
+1723,1723,182_already_have,H Fountain_A_s,場景物件,71206,,1,1,1,45253
+1724,1724,182_already_have,H Fountain_A_w,場景物件,71207,,1,1,1,46139
+1758,1758,182_already_have,fafurion m circle,場景物件,71260,,1,1,1,372746
+1759,1759,182_already_have,sang eva water,場景物件,71210,,1,1,1,28046
+1768,1768,182_already_have,dwarf master,商人,81200 81369,,16,16,16,171412
+1770,1770,182_already_have,fire warrior,怪物,81226,,48,48,48,805625
+1773,1773,182_already_have,ifrit,怪物,81312,,48,48,48,1089107
+1797,1797,182_already_have,icedagger shooting,特效,,,8,8,8,18814
+1799,1799,182_partial_keep,windcutter shooting,特效,,,1,4,1,4963
+1801,1801,182_already_have,stalac,特效,,,1,1,1,4742
+1804,1804,182_already_have,frozen cloud,特效,,,1,1,1,216230
+1805,1805,182_already_have,earthjail,特效,,,1,1,1,29959
+1809,1809,182_already_have,coneofcold shooting,特效,,,8,8,8,59578
+1811,1811,182_already_have,sunburst,特效,,,1,1,1,769070
+1812,1812,182_already_have,earthquake,特效,,,1,1,1,103227
+1815,1815,182_already_have,disintegrate spear,特效,,,1,1,1,15139
+1819,1819,182_already_have,firestorm,特效,,,1,1,1,203281
+1820,1820,182_already_have,fire egg,怪物,46068,,40,40,40,1599950
+1832,1832,182_already_have,fire bowman,怪物,81227,,48,48,48,737202
+1997,1997,alias_only,dwarf guard master,商人/矮人NPC,81280 81281,1839,0,48,0,0
+2059,2059,182_already_have,heart ani,特效,,,1,1,1,3034
+2064,2064,182_already_have,snow man,怪物,46129,,48,48,48,342034
+2090,2090,182_already_have,varyeth,商人,71264 81246,,24,24,24,226678
+2118,2118,182_already_have,queen of ice,怪物,46140,,64,64,128,3226007
+2134,2134,182_already_have,yeti,怪物,46130 46153 46154,,48,48,48,1076684
+2141,2141,182_already_have,shaman,傳送NPC/商人,81296 81298 81299,,16,16,16,120095
+2143,2143,182_already_have,kreister,商人,81353 81354 81355 81356 81357 81358 81359 81360 81361 81362 81363,,24,24,24,296090
+2158,2158,182_already_have,iceman,怪物,81221,,56,56,56,1180890
+2165,2165,182_already_have,holy weapon e,特效,,,1,1,1,14227
+2170,2170,182_already_have,decrease weight e,特效,,,1,1,1,23632
+2171,2171,182_already_have,mana drain take e,特效,,,1,1,1,26475
+2173,2173,182_already_have,meditation e,特效,,,1,1,1,70389
+2174,2174,182_already_have,counter magic e,特效,,,1,1,2,192348
+2175,2175,182_already_have,darkness m,特效,,,1,1,1,24826
+2176,2176,182_already_have,bless weapon e,特效,,,1,1,1,76615
+2177,2177,182_already_have,silence e,特效,,,1,1,1,72761
+2178,2178,182_already_have,blood to soul e,特效,,,1,1,1,28243
+2179,2179,182_already_have,body to mind e,特效,,,1,1,1,16960
+2180,2180,182_already_have,clear mind e,特效,,,1,1,1,39243
+2181,2181,182_already_have,erase magic e,特效,,,1,1,1,24848
+2182,2182,182_already_have,fire weapon e,特效,,,1,1,1,53855
+2184,2184,182_already_have,resist element e,特效,,,1,1,1,23643
+2186,2186,182_already_have,resist magic e,特效,,,1,1,1,9366
+2228,2228,182_already_have,weakness m,特效,,,1,1,1,30060
+2230,2230,182_already_have,disease m,特效,,,1,1,1,75918
+2231,2231,182_already_have,life stream e,特效,,,1,1,1,153674
+2232,2232,182_already_have,decay potion e,特效,,,1,1,1,101624
+2234,2234,182_already_have,absolute barrier e,特效,,,1,1,1,419338
+2236,2236,182_already_have,ad mass teleport e,特效,,,1,1,1,252994
+2240,2240,alias_only,paperman(npc),商人,81373,1538,0,48,0,0
+2241,2241,182_already_have,area of silence e,特效,,,1,1,2,120037
+2242,2242,182_already_have,burning weapon e,特效,,,1,1,1,121149
+2243,2243,182_already_have,natures touch e,特效,,,1,1,1,66082
+2244,2244,182_already_have,natures blessing e,特效,,,1,1,1,17694
+2245,2245,182_already_have,call of nature e,特效,,,1,1,1,113531
+2246,2246,182_already_have,wind shot e,特效,,,1,1,1,20203
+2247,2247,182_already_have,wind walk e,特效,,,1,1,1,6486
+2248,2248,182_already_have,storm shot e,特效,,,1,1,1,63279
+2249,2249,182_already_have,earth skin e,特效,,,1,1,1,32271
+2250,2250,182_already_have,entangle e,特效,,,1,1,1,31305
+2251,2251,182_already_have,earth bind e,特效,,,1,1,1,157993
+2252,2252,182_already_have,iron skin e,特效,,,1,1,1,56053
+2255,2255,182_already_have,dog merchant,商人,81282,,24,24,24,295043
+2277,2277,182_already_have,glowing aura,特效,,,1,1,1,21775
+2280,2280,182_already_have,avatar,特效,,,1,1,1,140231
+2285,2285,182_already_have,protect from element,特效,,,1,1,1,23643
+2286,2286,182_already_have,breath of fire,特效,,,1,1,1,53855
+2287,2287,182_already_have,bless of earth,特效,,,1,1,1,32271
+2288,2288,182_already_have,eye of storm,特效,,,1,1,1,20203
+2308,2308,182_already_have,gargoyle,怪物,81328,,48,48,48,1504007
+2389,2389,182_already_have,dofleganger boss,怪物,81238,,48,48,96,1227108
+2392,2392,182_already_have,diawolf,怪物,81229,,48,48,48,1117896
+2394,2394,182_already_have,mini colosseum fire type a,場景物件,81181,,1,1,1,5651
+2400,2400,182_already_have,gypsy one,傳送NPC,81287,,32,32,32,301189
+2402,2402,182_already_have,minotaur boss,怪物,81239,,48,48,48,1447073
+2409,2409,182_already_have,bone dragon,怪物,97030,,48,48,48,1618512
+2417,2417,182_already_have,bandit boss,怪物,97067 97069,,48,48,48,698997
+2443,2443,182_already_have,bandit one,怪物,97049 97055 97061,,48,48,48,609975
+2489,2489,182_already_have,bandit two,怪物,97051 97057 97062,,48,48,48,637857
+2495,2495,182_already_have,lich,怪物,81323 81324 81325 81326,,56,56,56,2843380
+2501,2501,alias_only,pumpkin zero,怪物,81330,2412,0,48,0,0
+2502,2502,alias_only,pumpkin zero e,附屬層,,2414,0,48,0,0
+2510,2510,alias_only,maigc light no sound,場景物件/特效,71246,149,0,1,0,0
+2513,2513,182_already_have,dancing sword,怪物,81342,,48,48,48,212076
+2516,2516,182_already_have,bandit three,怪物,97050 97056,,48,48,48,825287
+2524,2524,182_already_have,lesser demon,怪物,46082 46083 46084 46085 46086 46087 46088 46089 46090 46091,,56,56,56,985789
+2533,2533,182_already_have,bandit four,怪物,97065,,48,48,48,646887
+2546,2546,182_already_have,lich e two,特效,,,24,8,24,6196499
+2559,2559,182_already_have,gelatincube e one,特效,,,8,8,8,25511
+2665,2665,182_already_have,small obelisk red,守護塔,81191,,1,1,1,110527
+2667,2667,182_already_have,small obelisk green,守護塔,81192,,1,1,1,110527
+2669,2669,182_already_have,small obelisk blue,守護塔,81190,,1,1,1,110527
+2671,2671,182_already_have,small obelisk white,守護塔,81193,,1,1,1,110527
+2674,2674,182_already_have,big obelisk,守護塔,81189,,1,1,1,311085
+2710,2710,182_already_have,giant stone,特效,,,8,8,8,7528
+2739,2739,182_already_have,spirit of water boss spout,特效,,,1,1,1,33138
+2740,2740,182_already_have,spirit of water boss spear,特效,,,8,8,8,45100
+2748,2748,182_already_have,spirit of fire boss fireball,特效,,,1,1,1,9980
+2750,2750,182_already_have,spirit of earth boss rockdown,特效,,,1,1,1,23752
+2753,2753,363_original_number,spirit of fire boss boom,特效,,,0,1,1,93280
+2754,2754,363_original_number,spirit of earth boss rockdown s,附屬層,,,0,1,1,11877
+2803,18095,conflict_remap,zombie king,怪物,46035,,1,48,48,1722746
+2804,18096,conflict_remap,zombie king s,附屬層,,,1,48,48,1585060
+2805,18097,conflict_remap,zombie king e screen,附屬層,,,1,1,1,10826
+2806,18098,conflict_remap,zombie king e multi first,附屬層,,,1,1,1,43357
+2811,2811,363_original_number,darkelf mand,商人,71195,,0,24,24,215163
+2812,2812,363_original_number,darkelf mand s,附屬層,,,0,24,24,51240
+2818,2818,363_original_number,zombie king e multi second,附屬層,,,0,8,8,118363
+2820,2820,363_original_number,darkelf mage,商人,81285,,0,48,48,807381
+2821,2821,363_original_number,darkelf mage s,附屬層,,,0,48,48,315805
+2822,2822,363_original_number,darkelf holy zone A,場景物件,71216,,0,1,1,12513
+2823,2823,363_original_number,darkelf holy zone B,場景物件,71217,,0,1,1,32212
+2824,2824,363_original_number,darkelf holy zone C,場景物件,71218,,0,1,1,32518
+2825,2825,363_original_number,darkelf house light ani left,場景物件,71235,,0,1,1,2985
+2826,2826,363_original_number,darkelf house light ani right,場景物件,71234,,0,1,1,2965
+2827,2827,363_original_number,darkelf house light window left,場景物件,71244,,0,1,1,527
+2828,2828,363_original_number,darkelf house light window right,場景物件,71245,,0,1,1,876
+2831,2831,182_already_have,darkelf house d light right,場景物件,71242,,3,1,1,487
+2832,2832,182_already_have,darkelf house d light small left,場景物件,71239,,3,1,1,6332
+2833,2833,182_already_have,darkelf house d light small right,場景物件,71240,,3,1,1,5634
+2834,2834,182_already_have,darkelf house d light up,場景物件,71241,,3,1,1,1839
+2835,2835,363_original_number,darkelf crystal ball typeA light,場景物件,71227,,0,1,1,23940
+2836,2836,363_original_number,darkelf crystal ball typeA dark,場景物件,71228,,0,1,1,23881
+2837,2837,363_original_number,darkelf crystal ball typeB light,場景物件,71226,,0,1,1,23263
+2839,2839,363_original_number,darkelf street lightA,場景物件,71220,,0,1,1,26257
+2840,2840,363_original_number,darkelf street lightB,場景物件,71219,,0,1,1,17665
+2841,2841,363_original_number,darkelf street lightC,場景物件,71221,,0,1,1,19284
+2842,2842,363_original_number,darkelf gem of magic tree,場景物件,71215,,0,1,1,43093
+2846,2846,363_original_number,darkelf houseB light l,場景物件,71237,,0,1,1,3074
+2847,2847,363_original_number,darkelf houseB light r,場景物件,71236,,0,1,1,2967
+2848,2848,363_original_number,darkelf houseB light window l,場景物件,71243,,0,1,1,1543
+2850,2850,363_original_number,darkelf ranger,附屬層,,,0,48,48,562044
+2851,2851,363_original_number,darkelf ranger s,附屬層,,,0,48,48,190220
+2852,2852,363_original_number,darkelf pink house l light,場景物件,71229,,0,1,1,5558
+2853,2853,363_original_number,darkelf pink house r light,場景物件,71230,,0,1,1,5962
+2854,2854,363_original_number,darkelf bridge l,場景物件,71222,,0,1,1,35380
+2855,2855,363_original_number,darkelf bridge r,場景物件,71223,,0,1,1,33897
+2856,2856,363_original_number,darkelf bridge join l,場景物件,71224,,0,1,1,32452
+2857,2857,363_original_number,darkelf bridge join r,場景物件,71225,,0,1,1,32138
+2862,2862,363_original_number,darkelf houseB l lamp,場景物件,71238,,0,1,1,4160
+2863,2863,363_original_number,darkelf houseB r lamp,場景物件,71232,,0,1,1,4720
+2864,2864,363_original_number,darkelf houseC l lamp,場景物件,71233,,0,1,1,3781
+2865,2865,363_original_number,darkelf houseC r lamp,場景物件,71231,,0,1,1,4471
+2887,2887,363_original_number,phantasm butterfly solo,怪物,71261,,0,16,16,16717
+2888,2888,363_original_number,phantasm butterfly solo s,附屬層,,,0,16,16,18110
+2889,2889,363_original_number,phantasm butterfly group first,怪物,71262,,0,16,16,41297
+2890,2890,363_original_number,phantasm butterfly group first s,附屬層,,,0,16,16,46218
+2891,2891,363_original_number,phantasm butterfly group second,怪物,71263,,0,16,16,42303
+2892,2892,363_original_number,phantasm butterfly group second s,附屬層,,,0,16,16,47460
+2941,2941,182_already_have,earth cloak,特效,,,1,1,1,865
+2942,2942,363_original_number,enchant venom,特效,,,0,1,1,10474
+2943,2943,363_original_number,shadow armor,特效,,,0,1,1,21345
+2944,2944,363_original_number,bring stone,特效,,,0,1,1,8981
+2945,2945,363_original_number,moving acceleratic,特效,,,0,1,1,18170
+2946,2946,363_original_number,burning spirit,特效,,,0,1,1,20036
+2947,2947,363_original_number,dark blind,特效,,,0,1,1,27296
+2948,2948,363_original_number,venom resist,特效,,,0,1,1,11741
+2949,2949,363_original_number,armor break,特效,,,0,1,1,58679
+2950,2950,363_original_number,uncanny dodge,特效,,,0,1,1,33769
+2951,2951,363_original_number,shadow fang,特效,,,0,1,1,19197
+2952,2952,363_original_number,final burn,特效,,,0,1,1,46266
+2953,2953,363_original_number,final burn target,特效,,,0,1,1,207877
+2954,2954,363_original_number,shadow armor multi,附屬層,,,0,1,1,8244
+2955,2955,363_original_number,shadow fang multi,附屬層,,,0,1,1,13468
+2978,2978,alias_only,darkelf ranger,商人,71189,2850,0,48,0,0
+2989,2989,363_original_number,sting knife,特效,,,0,8,8,3674
+3049,3049,182_already_have,cougar,怪物,81240,,48,48,48,2496607
+3097,3097,363_original_number,endia,任務NPC,81350,,0,32,32,354248
+3098,3098,363_original_number,endia s,附屬層,,,0,32,32,94993
+3101,3101,alias_only,dark night chief,怪物,81321,111,0,48,0,0
+3104,3104,182_already_have,greater haste,特效,,,1,1,1,18170
+3195,3195,363_original_number,priest of corruption,附屬層,,,0,48,48,823399
+3196,3196,363_original_number,priest of corruption e,附屬層,,,0,48,48,80607
+3197,3197,363_original_number,priest of corruption s,附屬層,,,0,48,48,517685
+3357,3357,182_already_have,dire bear,怪物,81228,,56,56,56,2640897
+3365,3365,363_original_number,greater dark elemental,怪物,46041 46053 81235,,0,48,48,3245563
+3366,3366,363_original_number,darkelf general,怪物,46047,,0,48,48,1013519
+3367,3367,363_original_number,darkelf general s,附屬層,,,0,48,48,326322
+3396,3396,363_original_number,super grimreaper sickle e screen,特效,,,0,1,1,23552
+3397,3397,363_original_number,super grimreaper hit e screen,特效,,,0,1,1,143277
+3399,3399,363_original_number,darkelf final burn l e screen,特效,,,0,8,8,65506
+3400,3400,363_original_number,darkelf final burn ll e screen,特效,,,0,8,8,1859096
+3415,3415,363_original_number,dire bat,怪物,81230,,0,48,49,660736
+3416,3416,363_original_number,dire bat s,附屬層,,,0,48,49,333917
+3417,3417,363_original_number,dire bat l e screen,特效,,,0,8,8,96094
+3447,3447,alias_only,guard archer,商人,71188,335,0,32,0,0
+3490,3490,363_original_number,bug bear baby num ii,附屬層,,,0,56,56,195041
+3491,3491,363_original_number,bug bear baby num iii,附屬層,,,0,56,56,194080
+3492,3492,363_original_number,bug bear baby num iv,附屬層,,,0,56,56,198646
+3493,3493,363_original_number,bug bear baby num v,附屬層,,,0,56,56,195949
+3497,3497,alias_only,bug bear baby a_ii,NPC,91350 91366,3478,0,56,0,0
+3498,3498,alias_only,bug bear baby a_iii,NPC,91351 91367,3478,0,56,0,0
+3499,3499,alias_only,bug bear baby a_iv,NPC,91352 91368,3478,0,56,0,0
+3500,3500,alias_only,bug bear baby a_v,NPC,91353 91369,3478,0,56,0,0
+3501,3501,alias_only,bug bear baby b_ii,NPC,91354,3479,0,56,0,0
+3502,3502,alias_only,bug bear baby b_iii,NPC,91355,3479,0,56,0,0
+3503,3503,alias_only,bug bear baby b_iv,NPC,91356,3479,0,56,0,0
+3504,3504,alias_only,bug bear baby b_v,NPC,91357,3479,0,56,0,0
+3505,3505,alias_only,bug bear baby c_ii,NPC,91358,3480,0,56,0,0
+3506,3506,alias_only,bug bear baby c_iii,NPC,91359,3480,0,56,0,0
+3507,3507,alias_only,bug bear baby c_iv,NPC,91360,3480,0,56,0,0
+3508,3508,alias_only,bug bear baby c_v,NPC,91361,3480,0,56,0,0
+3509,3509,alias_only,bug bear baby d_ii,NPC,91362,3481,0,56,0,0
+3510,3510,alias_only,bug bear baby d_iii,NPC,91363,3481,0,56,0,0
+3511,3511,alias_only,bug bear baby d_iv,NPC,91364,3481,0,56,0,0
+3512,3512,alias_only,bug bear baby d_v,NPC,91365,3481,0,56,0,0
+3514,3514,363_original_number,bugbear baby l e multi,附屬層,,,0,8,8,74464
+3515,3515,363_original_number,bugbear baby ll e multi,附屬層,,,0,8,8,74464
+3572,3572,363_original_number,deep flower attack,特效,,,0,1,2,13454
+3573,3573,363_original_number,deep flower attack s,附屬層,,,0,1,2,2022
+3577,3577,363_original_number,dark forester attack,特效,,,0,1,1,3909
+3578,3578,363_original_number,dark forester attack s,附屬層,,,0,1,1,1221
+3579,3579,363_original_number,dark forester attack e multi,附屬層,,,0,1,1,3913
+3584,3584,363_original_number,mole rock,特效,,,0,1,8,5892
+3595,3595,363_original_number,mole rock s,附屬層,,,0,1,1,165
+3596,3596,363_original_number,heavy oum,怪物,46016,,0,48,48,2001318
+3597,3597,363_original_number,heavy oum s,附屬層,,,0,48,48,616420
+3644,3644,363_original_number,middle oum,商人/怪物,46015 81352,,0,48,48,428390
+3645,3645,363_original_number,middle oum s,附屬層,,,0,48,48,127309
+3654,3654,363_original_number,plate worm,怪物,46017,,0,56,56,2048246
+3655,3655,363_original_number,plate worm back,附屬層,,,0,56,56,471345
+3656,3656,363_original_number,plate worm s,附屬層,,,0,56,56,1179865
+3658,3658,363_original_number,plate worm venom e,附屬層,,,0,8,8,65932
+3685,3685,363_original_number,ice eruption,特效,,,0,8,8,228702
+3686,3686,363_original_number,ice eruption s,附屬層,,,0,8,8,59151
+3687,3687,363_original_number,ice and eruption,特效,,,0,1,1,47170
+3688,3688,363_original_number,ice and eruption s,附屬層,,,0,1,1,10802
+3692,3692,363_original_number,fire arrow,特效,,,0,8,8,2273
+3693,3693,363_original_number,fire arrow e,附屬層,,,0,8,8,8320
+3698,3698,363_original_number,black wizard,怪物,46018,,0,64,64,882864
+3699,3699,363_original_number,black wizard s,附屬層,,,0,64,64,333493
+3700,3700,363_original_number,black wizard attack e,特效,,,0,1,1,10661
+3701,3701,363_original_number,black wizard glow,附屬層,,,0,64,64,170847
+3704,3704,363_original_number,cone of cold ii bomb,特效,,,0,1,1,61872
+3705,3705,363_original_number,cone of cold ii shooting,特效,,,0,8,8,61812
+3740,3740,363_original_number,stone fire,特效,,,0,1,1,55511
+3741,3741,363_original_number,fire stone broken piece,附屬層,,,0,1,1,8519
+3742,3742,363_original_number,fire stone,附屬層,,,0,1,1,620
+3743,3743,363_original_number,fire splinter land,附屬層,,,0,1,1,1144
+3754,3754,363_original_number,stone fire small,特效,,,0,1,1,20561
+3755,3755,363_original_number,fire stone broken piece small,附屬層,,,0,1,1,2498
+3756,3756,363_original_number,fire splinter land small,附屬層,,,0,1,1,572
+3762,3762,363_original_number,darkelf forester ii attack,特效,,,0,1,1,2285
+3763,3763,363_original_number,darkelf forester attack s,附屬層,,,0,1,1,1019
+3764,3764,363_original_number,darkelf forester attack e,附屬層,,,0,1,1,5699
+3778,3778,alias_only,ice eruption wall,特效,,3687,0,1,0,0
+3860,3860,alias_only,orc bow morph,怪物,97003,57,0,48,0,0
+3864,3864,alias_only,orc fighter morph,怪物,46160 97005,94,0,48,0,0
+3909,3909,363_original_number,dark elf dress mighty,特效,,,0,8,8,860088
+3910,3910,363_original_number,dark elf dress dexterity,特效,,,0,8,8,874360
+3911,3911,363_original_number,dark elf dress evasion,特效,,,0,8,8,862432
+3924,3924,363_original_number,lightning storm,特效,,,0,1,1,511450
+3932,3932,363_original_number,mass slow,特效,,,0,1,1,54464
+3933,3933,363_original_number,freezing blizzard,特效,,,0,1,1,3661734
+3934,3934,363_original_number,counter detect,特效,,,0,1,1,1168552
+3935,3935,363_original_number,advance holiness,特效,,,0,1,1,133848
+3936,3936,182_already_have,holly walk,特效,,,1,1,1,92615
+3939,3939,363_original_number,blaze shock,特效,,,0,1,1,64032
+3940,3940,363_original_number,electric shock,特效,,,0,1,1,48254
+3941,3941,363_original_number,shining aura,特效,,,0,8,8,605552
+3942,3942,363_original_number,brave aura,特效,,,0,8,8,611632
+3943,3943,182_already_have,berserks,特效,,,8,8,8,1232112
+3944,3944,363_original_number,ressuction,特效,,,0,8,16,3857424
+3989,3989,363_original_number,priest of corruption iv,怪物,81351,,0,64,64,1339040
+3991,3991,363_original_number,priest of corruption iv e,附屬層,,,0,8,8,84910
+3992,3992,363_original_number,priest of corruption iv appear effect,附屬層,,,0,8,8,382536
+3993,3993,363_original_number,priest of corruption iv appear effect s,附屬層,,,0,8,8,89157
+4003,4003,alias_only,black knight morph,怪物,81319 81320,110,0,48,0,0
+4026,4026,363_original_number,abyss flame attack e,特效,,,0,1,1,9633
+4031,4031,363_original_number,abyss ground rockdown,特效,,,0,1,1,23752
+4032,4032,363_original_number,abyss ground rockdown effect,附屬層,,,0,1,1,124666
+4034,4034,363_original_number,abyss lord,怪物,81337 81338 81339 81340,,0,56,56,1634095
+4036,4036,363_original_number,abyss lord e,附屬層,,,0,56,56,766790
+4037,4037,363_original_number,abyss lord magic,附屬層,,,0,1,1,374713
+4081,4081,363_original_number,blue tale laser fly,特效,,,0,8,8,18771
+4082,4082,363_original_number,blue tale laser hit,特效,,,0,8,8,73742
+4149,4149,363_original_number,mad lizardman,怪物,81222,,0,48,48,1300576
+4150,4150,363_original_number,mad lizardman s,附屬層,,,0,48,48,485791
+4151,4151,363_original_number,heavy lizardman,怪物,81174 81223,,0,48,48,1325166
+4152,4152,363_original_number,heavy lizardman s,附屬層,,,0,48,48,472262
+4155,4155,363_original_number,lindvior effect start,特效,,,0,8,17,2227635
+4156,4156,363_original_number,antaras effect fly,特效,,,0,8,8,109258
+4157,4157,363_original_number,antaras effect fly,附屬層,,,0,8,8,345777
+4158,4158,363_original_number,antaras effect start,特效,,,0,8,8,1628862
+4160,4160,363_original_number,valakas effect fly,特效,,,0,8,8,347109
+4163,4163,363_original_number,fafurion effect fly,特效,,,0,8,8,189818
+4164,4164,363_original_number,fafurion effect start,特效,,,0,8,8,973039
+4166,4166,363_original_number,lindvior effect fly,特效,,,0,8,8,322260
+4184,4184,182_already_have,character freeze,特效,,,1,1,1,59924
+4185,4185,363_original_number,character freeze,特效物件,81182,,0,1,1,21851
+4186,4186,363_original_number,robber bone,怪物,46056,,0,48,48,717602
+4187,4187,363_original_number,robber bone s,附屬層,,,0,48,48,294193
+4188,4188,363_original_number,robber bone head,怪物,46058,,0,48,48,872731
+4189,4189,363_original_number,robber bone head s,附屬層,,,0,48,48,376335
+4190,4190,363_original_number,robber bone soldier,怪物,46057,,0,48,48,724442
+4191,4191,363_original_number,robber bone soldier s,附屬層,,,0,48,48,293334
+4192,4192,363_original_number,high lizardman,怪物,81224,,0,48,48,1232144
+4193,4193,363_original_number,high lizardman s,附屬層,,,0,48,48,416384
+4194,4194,363_original_number,high lizardman e,附屬層,,,0,8,8,185683
+4203,4203,363_original_number,wild magic,怪物,81218,,0,48,48,952500
+4204,4204,363_original_number,wild magic s,附屬層,,,0,48,48,343064
+4205,4205,363_original_number,wild venom,怪物,81217,,0,48,48,891254
+4206,4206,363_original_number,wild venom s,附屬層,,,0,48,48,350821
+4207,4207,363_original_number,wild fang,怪物,81216,,0,48,48,899090
+4208,4208,363_original_number,wild fang s,附屬層,,,0,48,48,332056
+4238,4238,363_original_number,high lizardman fly,特效,,,0,8,8,34704
+4265,4265,alias_only,priest of corruption five,商人,81349,3195,0,48,0,0
+4394,4394,363_original_number,triple arrow,特效,,,0,1,1,30193
+4395,4395,363_original_number,counter mirror,特效,,,0,1,1,27415
+4396,4396,363_original_number,falldown fire,特效,,,0,1,1,287895
+4397,4397,363_original_number,falldown water,特效,,,0,1,1,251907
+4398,4398,363_original_number,falldown air,特效,,,0,1,1,288229
+4399,4399,363_original_number,falldown earth,特效,,,0,1,1,253115
+4400,4400,363_original_number,exotic vitalize,特效,,,0,1,1,95029
+4401,4401,363_original_number,water life,特效,,,0,1,1,77445
+4402,4402,363_original_number,elemental fire,特效,,,0,1,1,74409
+4406,4406,363_original_number,great spirit of fire fireball retouch,特效,,,0,1,1,8950
+4409,4409,363_original_number,abyss ground rockdown effect,特效,,,0,1,1,130713
+4432,4432,363_original_number,ariorc fire,特效,,,0,8,8,271107
+4434,4434,363_original_number,shock sturn,特效,,,0,1,1,23167
+4470,4470,363_original_number,ariorc second ball magic fly,特效,,,0,8,8,272266
+4496,4496,363_original_number,spirid magic fly,特效,,,0,8,8,27307
+4497,4497,363_original_number,spirid magic fly e,附屬層,,,0,8,8,24388
+4498,4498,363_original_number,spirid magic fly ee,附屬層,,,0,8,8,99421
+4505,4505,363_original_number,spirid quarter magic fly,特效,,,0,8,8,10831
+4506,4506,363_original_number,spirid quarter magic fly e,附屬層,,,0,8,8,8266
+4507,4507,363_original_number,spirid quarter magic fly ee,附屬層,,,0,8,8,21826
+4517,4517,363_original_number,avariciopus wizzard,怪物,46021,,0,48,48,852171
+4518,4518,363_original_number,avariciopus wizzard s,附屬層,,,0,48,48,217230
+4519,4519,363_original_number,avariciopus mercenary,怪物,46020 97074,,0,48,48,902941
+4520,4520,363_original_number,avariciopus mercenary s,附屬層,,,0,48,48,338823
+4523,4523,363_original_number,priest of chaos two flying spear,特效,,,0,8,8,17511
+4524,4524,363_original_number,priest of chaos two flying spear s,附屬層,,,0,8,8,11245
+4530,4530,363_original_number,slave spell dir e,特效,,,0,8,8,18567
+4531,4531,363_original_number,avariciopus bow,怪物,46023 97073,,0,48,96,1483279
+4532,4532,363_original_number,avariciopus bow s,附屬層,,,0,48,96,556087
+4536,4536,363_original_number,helvine undedly fire fly,特效,,,0,8,8,80618
+4539,4539,363_original_number,helvine deadfall,特效,,,0,1,1,1550949
+4547,4547,363_original_number,priest of chaos three magic fly,特效,,,0,1,8,322651
+4550,4550,363_original_number,priest of chaos one,怪物,46097 46098 46099 46100 46101 46102 46103 46104 46105 46106,,0,48,48,1281132
+4551,4551,363_original_number,priest of chaos one s,附屬層,,,0,48,48,575156
+4552,4552,363_original_number,priest of chaos one fly spear,特效,,,0,8,8,17590
+4553,4553,363_original_number,priest of chaos one fly spear s,附屬層,,,0,8,8,11937
+4559,4559,363_original_number,greedy guard,怪物,46022,,0,48,48,934176
+4560,4560,363_original_number,greedy guard s,附屬層,,,0,48,48,301298
+4561,4561,363_original_number,count guard,怪物,46024,,0,48,48,1083270
+4562,4562,363_original_number,count guard s,附屬層,,,0,48,48,381056
+4563,4563,363_original_number,baphomet,怪物,46094,,0,56,56,1490892
+4564,4564,363_original_number,baphomet s,附屬層,,,0,56,56,445427
+4565,4565,363_original_number,baphomet two e,附屬層,,,0,8,8,32051
+4566,4566,363_original_number,baphomet attack three e,附屬層,,,0,8,8,30037
+4567,4567,363_original_number,baphomet die e,附屬層,,,0,8,8,32813
+4574,4574,363_original_number,priest of death three,怪物,46092,,0,56,56,1224660
+4575,4575,363_original_number,priest of death three s,附屬層,,,0,56,56,430977
+4576,4576,363_original_number,priest of death two,怪物,46093,,0,56,56,2392750
+4577,4577,363_original_number,priest of death two s,附屬層,,,0,56,56,1017289
+4578,4578,363_original_number,priest of death two attack one e,附屬層,,,0,8,8,108457
+4579,4579,363_original_number,priest of death two attack one fly,特效,,,0,8,8,147913
+4581,4581,363_original_number,priest of death two attack two,附屬層,,,0,8,8,1046927
+4584,4584,363_original_number,white dog magic e,特效,,,0,1,1,58773
+4592,4592,363_original_number,death attack three fly,特效,,,0,8,8,59746
+4599,4599,363_original_number,chaos attack three fly,特效,,,0,8,8,71389
+4615,4615,363_original_number,blood knight,怪物,81343,,0,56,56,1131518
+4616,4616,363_original_number,blood knight s,附屬層,,,0,56,56,417664
+4617,4617,363_original_number,blood knight e,附屬層,,,0,56,56,2497206
+4621,4621,363_original_number,attack two blade fly,特效,,,0,8,8,25488
+4622,4622,363_original_number,hell creature,怪物,81234,,0,48,48,873630
+4623,4623,363_original_number,hell creature s,附屬層,,,0,48,48,262801
+4624,4624,363_original_number,hell creature attack one e,附屬層,,,0,8,8,26105
+4629,4629,363_original_number,Cripers attack two fly e,特效,,,0,8,8,128917
+4631,4631,363_original_number,blood knight e,附屬層,,,0,8,8,828561
+4641,4641,alias_only,great spirit of earth rockdown,特效,,4031,0,1,0,0
+4643,4643,363_original_number,hellbound,怪物,81237,,0,56,56,1025454
+4644,4644,363_original_number,hellbound s,附屬層,,,0,56,56,415157
+4645,4645,363_original_number,hellbound e,附屬層,,,0,56,56,1344758
+4646,4646,363_original_number,hellbound attack e,附屬層,,,0,8,8,462395
+4647,4647,363_original_number,hellbound die e,附屬層,,,0,8,8,455692
+4648,4648,363_original_number,knight bounce attack effect,特效,,,0,1,1,17479
+4652,4652,363_original_number,beleth,怪物,46095,,0,56,56,1444299
+4653,4653,363_original_number,beleth s,附屬層,,,0,56,56,461094
+4654,4654,363_original_number,beleth attack three e,附屬層,,,0,8,8,229781
+4655,4655,363_original_number,beleth attack three fly,特效,,,0,8,8,25853
+4660,4660,363_original_number,dark_overlord attack one hell explosion,特效,,,0,8,8,71177
+4664,4664,363_original_number,phatom knight,怪物,81336,,0,56,56,1127367
+4665,4665,363_original_number,phatom knight s,附屬層,,,0,56,56,434358
+4666,4666,363_original_number,phatom knight e,附屬層,,,0,56,56,280211
+4673,4673,363_original_number,bleeed necromancer attack one explosion,特效,,,0,8,8,71177
+4693,4693,363_original_number,Undead Succubus,怪物,46096,,0,48,48,1128324
+4694,4694,363_original_number,Undead Succubus s,附屬層,,,0,48,48,393304
+4695,4695,363_original_number,Undead Succubus attack two e,附屬層,,,0,8,8,39341
+4696,4696,363_original_number,Undead succubus attack two fly e,特效,,,0,8,8,18601
+4706,4706,363_original_number,kait attack two fly,特效,,,0,8,8,21378
+4728,4728,no_source,guardian eruption,特效,,,0,8,0,0
+4729,4729,no_source,guardian eruption  s,附屬層,,,0,8,0,0
+4740,4740,363_original_number,dobermann,怪物,46019,,0,48,48,624681
+4741,4741,363_original_number,dobermann s,附屬層,,,0,48,48,264550
+4749,4749,363_original_number,cargo attack two fly e,特效,,,0,8,8,89950
+4790,4790,363_original_number,mammon,怪物,46026,,0,56,56,2395309
+4791,4791,363_original_number,mammon s,附屬層,,,0,56,56,615908
+4792,4792,363_original_number,mammon attack two e,附屬層,,,0,8,8,556111
+4793,4793,363_original_number,mammon attack three e,附屬層,,,0,8,8,97442
+4794,4794,363_original_number,mammon attack three fly e,特效,,,0,8,8,110517
+4796,4796,363_original_number,robberbone knife,怪物,46059,,0,48,48,580861
+4797,4797,363_original_number,robberbone knife s,附屬層,,,0,48,48,178110
+4798,4798,363_original_number,robberbone knife attack two e,附屬層,,,0,8,8,41942
+4799,4799,363_original_number,robberbone knife attack two fly e,特效,,,0,8,8,10113
+4824,4824,363_original_number,knight reduction armor effect,特效,,,0,1,1,23729
+4834,4834,363_original_number,xinclair spell one fly e,特效,,,0,8,8,107218
+4836,4836,363_original_number,xinclair spell two e,特效,,,0,1,8,473224
+4837,4837,363_original_number,xinclair spell two bomb one,附屬層,,,0,1,8,4211208
+4838,4838,363_original_number,xinclair spell two bomb two,附屬層,,,0,1,8,1221400
+4840,4840,363_original_number,baunti spell one fly e,特效,,,0,8,8,107316
+4842,4842,363_original_number,baunti spell two e,特效,,,0,1,8,707208
+4843,4843,363_original_number,baunti spell two bomb one,附屬層,,,0,1,8,1382232
+4844,4844,363_original_number,baunti spell two bomb two,附屬層,,,0,1,8,420256
+4846,4846,363_original_number,karmiel spell one fly e,特效,,,0,8,8,50138
+4848,4848,363_original_number,karmiel spell two e,特效,,,0,1,8,430144
+4849,4849,363_original_number,karmiel spell two bomb one,附屬層,,,0,1,8,3568968
+4850,4850,363_original_number,karmiel spell two bomb two,附屬層,,,0,1,8,1094064
+4851,4851,363_original_number,taros count,怪物,46025,,0,56,56,2722718
+4852,4852,363_original_number,taros count s,附屬層,,,0,56,48,547366
+4853,4853,363_original_number,taros count spell e,附屬層,,,0,8,8,383965
+4857,4857,363_original_number,taros count spell fly e,特效,,,0,1,8,132955
+4873,4873,alias_only,priest of chaos one,商人,81202,4550,0,48,0,0
+4874,4874,alias_only,baphomet,商人,81205,4563,0,56,0,0
+4876,4876,alias_only,priest of death three,商人,81203,4574,0,56,0,0
+4877,4877,alias_only,priest of death two,商人,81204,4576,0,56,0,0
+4881,4881,alias_only,beleth,商人,81206,4652,0,56,0,0
+4882,4882,alias_only,Undead Succubus,商人,81207,4693,0,48,0,0
+4890,4890,363_original_number,seeds guardian blue fly,特效,,,0,8,8,233580
+4892,4892,363_original_number,seeds guardian blue fly screen,附屬層,,,0,8,8,855944
+4894,4894,363_original_number,seeds guardian red fly,特效,,,0,8,8,233580
+4896,4896,363_original_number,seeds guardian red fly screen,附屬層,,,0,8,8,859429
+4898,4898,363_original_number,seeds guardian white fly,特效,,,0,8,8,233580
+4900,4900,363_original_number,seeds guardian white fly screen,附屬層,,,0,8,8,586656
+4902,4902,363_original_number,seeds guardian yellow fly,特效,,,0,8,8,233564
+4904,4904,363_original_number,seeds guardian yellow fly screen,附屬層,,,0,8,8,855955
+4906,4906,363_original_number,seeds guardian dark fly,特效,,,0,8,8,230645
+4908,4908,363_original_number,seeds guardian dark fly screen,附屬層,,,0,8,8,596649
+4914,4914,363_original_number,knight rage cry effect,特效,,,0,1,2,204574
+4915,4915,182_already_have,iceman,怪物,46134 46155,,56,56,56,1656268
+4930,4930,363_original_number,spear zombi,怪物,46032 97075,,0,56,56,876630
+4931,4931,363_original_number,spear zombi s,附屬層,,,0,56,56,341672
+4935,4935,363_original_number,general zombi,怪物,46034,,0,56,56,1412038
+4936,4936,363_original_number,general zombi s,附屬層,,,0,56,56,453944
+4937,4937,363_original_number,zombi wizard,怪物,46033,,0,64,64,1776405
+4938,4938,363_original_number,zombi wizard s,附屬層,,,0,64,64,470245
+5012,5012,363_original_number,attack three fly e,特效,,,0,8,16,101091
+5014,5014,363_original_number,soldier skeleton axe,怪物,46030 46040,,0,56,56,728766
+5015,5015,363_original_number,soldier skeleton axe s,附屬層,,,0,56,112,634215
+5033,5033,363_original_number,soldier skeleton spear,怪物,46031,,0,56,56,785717
+5034,5034,363_original_number,soldier skeleton spear s,附屬層,,,0,56,56,389197
+5083,5083,363_original_number,sword of dwarf,附屬層,,,0,48,96,1291426
+5084,5084,363_original_number,sword of dwarf s,附屬層,,,0,48,96,615988
+5087,5087,363_original_number,bow of dwarf,附屬層,,,0,48,48,575099
+5088,5088,363_original_number,bow of dwarf s,附屬層,,,0,48,48,196574
+5091,5091,363_original_number,axe of dwarf,附屬層,,,0,48,48,717441
+5092,5092,363_original_number,axe of dwarf s,附屬層,,,0,48,48,251566
+5110,5110,363_original_number,ghoul one,怪物,46027 97071,,0,48,48,556474
+5111,5111,363_original_number,ghoul one s,附屬層,,,0,48,48,172947
+5112,5112,363_original_number,ghoul two,怪物,46028 46039 97072,,0,48,48,568337
+5113,5113,363_original_number,ghoul two s,附屬層,,,0,48,48,170931
+5127,5127,363_original_number,soldier skeleton bow,怪物,46029,,0,56,56,675436
+5128,5128,363_original_number,soldier skeleton bow s,附屬層,,,0,56,56,293362
+5129,5129,363_original_number,spear of dwarf,附屬層,,,0,48,96,1435392
+5130,5130,363_original_number,spear of dwarf s,附屬層,,,0,48,96,614146
+5131,5131,363_original_number,high tiger attack three bomb e,特效,,,0,1,1,70981
+5132,5132,363_original_number,high tiger attack three bomb e,附屬層,,,0,1,1,208363
+5189,5189,363_original_number,crazy cow third attack e,特效,,,0,8,8,274382
+5190,5190,363_original_number,crazy cow third attack bomb e,特效,,,0,8,8,2034357
+5192,5192,363_original_number,crazy cow second attack e,特效,,,0,8,8,216638
+5200,5200,363_original_number,magician attack three fly e,特效,,,0,8,8,41948
+5212,5212,363_original_number,maya,怪物,46037,,0,56,56,1229664
+5213,5213,363_original_number,maya s,附屬層,,,0,56,56,271743
+5214,5214,363_original_number,maya second attack fly e,特效,,,0,8,8,64573
+5216,5216,363_original_number,maya third attack e,附屬層,,,0,8,8,53002
+5265,5265,363_original_number,mushussu,怪物,46079,,0,56,56,2263177
+5266,5266,363_original_number,mushussu s,附屬層,,,0,56,56,803566
+5268,5268,363_original_number,mushussu third attack e,附屬層,,,0,8,8,212672
+5269,5269,363_original_number,small mushussu,怪物,46078,,0,56,56,1280140
+5270,5270,363_original_number,small mushussu,附屬層,,,0,56,56,466990
+5272,5272,363_original_number,small mushussu third attack e,附屬層,,,0,8,8,123193
+5281,5281,363_original_number,tiames first attack fly e,特效,,,0,8,8,49052
+5282,5282,363_original_number,wyvern,怪物,81315,,0,56,56,2277842
+5283,5283,363_original_number,wyvern s,附屬層,,,0,56,56,1107100
+5301,5301,363_original_number,edea attack three fly e,特效,,,0,8,8,26687
+5306,5306,363_original_number,curse of body e,附屬層,,,0,1,1,239501
+5307,5307,363_original_number,curse of body ee,附屬層,,,0,1,1,146521
+5317,5317,363_original_number,silvasous air,怪物,46075,,0,56,56,1855975
+5318,5318,363_original_number,silvasous air s,附屬層,,,0,56,56,621946
+5319,5319,363_original_number,silvasous air attack three e,附屬層,,,0,8,8,24343
+5320,5320,363_original_number,silvasous air attack one spear fly,特效,,,0,8,8,15185
+5321,5321,363_original_number,silvasous air attack one spear fly s,附屬層,,,0,8,8,7852
+5324,5324,363_original_number,silvasous water,怪物,46077,,0,56,56,1923680
+5325,5325,363_original_number,silvasous water s,附屬層,,,0,56,56,686496
+5326,5326,363_original_number,silvasous water attack three e,附屬層,,,0,8,8,31121
+5327,5327,363_original_number,silvasous water attack one spear fly,特效,,,0,8,8,13789
+5328,5328,363_original_number,silvasous water attack one spear fly s,附屬層,,,0,8,8,8217
+5331,5331,363_original_number,silvasous fire,怪物,46076,,0,56,56,1969904
+5332,5332,363_original_number,silvasous fire s,附屬層,,,0,56,56,699252
+5333,5333,363_original_number,silvasous fire attack three e,附屬層,,,0,8,8,31795
+5334,5334,363_original_number,silvasous fire attack one spear fly,特效,,,0,8,8,15808
+5335,5335,363_original_number,silvasous fire attack one spear fly s,附屬層,,,0,8,8,8644
+5338,5338,363_original_number,silvasous earth,怪物,46074,,0,56,56,1881939
+5339,5339,363_original_number,silvasous earth s,附屬層,,,0,56,56,652139
+5340,5340,363_original_number,silvasous earth attack three e,附屬層,,,0,8,8,31827
+5341,5341,363_original_number,silvasous earth attack one spear fly,特效,,,0,8,8,14872
+5342,5342,363_original_number,silvasous earth attack one spear fly s,附屬層,,,0,8,8,7559
+5351,5351,363_original_number,dagon,怪物,46081,,0,56,56,1423958
+5352,5352,363_original_number,dagon s,附屬層,,,0,56,56,718434
+5353,5353,363_original_number,dagon small,怪物,46080,,0,56,56,941330
+5354,5354,363_original_number,dagon small s,附屬層,,,0,56,56,479162
+5368,5368,363_original_number,viatas attack three e,特效,,,0,8,8,48504
+5405,5405,363_original_number,asheous eel,怪物,97035,,0,48,48,1718649
+5406,5406,363_original_number,asheous eel s,附屬層,,,0,48,48,898406
+5408,5408,363_original_number,asheous eel attack two fly,特效,,,0,8,8,18297
+5409,5409,363_original_number,asheous eel attack two fly s,附屬層,,,0,8,8,13559
+5412,5412,363_original_number,drowned woman,附屬層,,,0,56,56,429515
+5413,5413,363_original_number,drowned woman s,附屬層,,,0,56,56,190652
+5414,5414,363_original_number,drowned woman die e,附屬層,,,0,8,8,146375
+5415,5415,363_original_number,drowned woman attack three fly e,特效,,,0,8,8,5156
+5430,5430,363_original_number,dagon eruption start,特效,,,0,1,1,16658
+5432,5432,363_original_number,dagon eruption start s,附屬層,,,0,1,1,7301
+5433,5433,363_original_number,dagon small eruption start,特效,,,0,1,1,10358
+5435,5435,363_original_number,dagon small eruption start s,附屬層,,,0,1,1,4952
+5442,5442,363_original_number,otu,怪物,81236 81314,,0,56,56,537958
+5443,5443,363_original_number,otu s,附屬層,,,0,56,56,307609
+5444,5444,363_original_number,otu attack three e,附屬層,,,0,8,8,14540
+5445,5445,363_original_number,otu attack three fly e,特效,,,0,8,8,11187
+5449,5449,363_original_number,sael attack three e,特效,,,0,1,1,39645
+5451,5451,363_original_number,sael attack four fly e,特效,,,0,8,8,38116
+5461,5461,363_original_number,pazuzu,怪物,46072,,0,40,40,1045063
+5462,5462,363_original_number,pazuzu s,附屬層,,,0,40,40,520911
+5463,5463,363_original_number,pazuzu after,怪物,46073,,0,56,56,1617616
+5464,5464,363_original_number,pazuzu after s,附屬層,,,0,56,56,715164
+5465,5465,363_original_number,pazuzu after attack one e,附屬層,,,0,8,8,136833
+5466,5466,363_original_number,pazuzu after attack one fly e,特效,,,0,8,8,124084
+5468,5468,363_original_number,pazuzu after attack two e,附屬層,,,0,8,8,20606
+5469,5469,363_original_number,pazuzu after attack two fly e,特效,,,0,8,8,39640
+5474,5474,363_original_number,barod attack three fly e,特效,,,0,8,8,35589
+5484,5484,363_original_number,drowned man,怪物,46055,,0,48,48,450548
+5485,5485,363_original_number,drowned man s,附屬層,,,0,48,48,122174
+5486,5486,363_original_number,drowned man die e,附屬層,,,0,8,8,169207
+5487,5487,363_original_number,drowned man attack two e,附屬層,,,0,8,8,24273
+5488,5488,363_original_number,drowned man attack two e shadow,附屬層,,,0,8,8,10189
+5489,5489,363_original_number,drowned man attack two ee,附屬層,,,0,8,8,18590
+5490,5490,363_original_number,drowned man attack two eee,附屬層,,,0,8,8,87212
+5516,5516,363_original_number,darkelf wizard change to cursed wizard,附屬層,,,0,65,65,1207764
+5517,5517,363_original_number,darkelf wizard change to cursed wizard s,附屬層,,,0,65,65,326114
+5519,5519,363_original_number,cursed wizard attack one e,附屬層,,,0,8,8,11803
+5520,5520,363_original_number,cursed wizard attack two e,附屬層,,,0,8,8,28604
+5521,5521,363_original_number,cursed wizard attack two fly e,特效,,,0,8,8,52122
+5523,5523,363_original_number,cursed wizard attack three e,附屬層,,,0,8,8,46883
+5524,5524,363_original_number,cursed wizard attack three bomb e,特效,,,0,1,1,51183
+5525,5525,363_original_number,cursed wizard attack four e,附屬層,,,0,8,16,24726
+5526,5526,363_original_number,cursed wizard attack four fly e,特效,,,0,8,8,30075
+5527,5527,363_original_number,cursed wizard die e,附屬層,,,0,8,8,350644
+5528,5528,363_original_number,pazuzu attack one e,附屬層,,,0,1,1,251719
+5551,5551,363_original_number,great king squid attack four e,特效,,,0,8,8,32324
+5552,5552,363_original_number,great king squid attack four s,附屬層,,,0,8,8,9263
+5561,5561,363_original_number,cursed fighter attack four fly e,特效,,,0,8,8,460046
+5570,5570,363_original_number,attendant attack one fly e,特效,,,0,8,8,84960
+5574,5574,363_original_number,noname,怪物,46069,,0,48,48,229243
+5575,5575,363_original_number,noname s,附屬層,,,0,48,48,96555
+5576,5576,363_original_number,noname attack one damage,附屬層,,,0,8,8,25298
+5577,5577,363_original_number,noname attack one damage s,附屬層,,,0,8,8,9225
+5578,5578,363_original_number,noname attack two front damage,附屬層,,,0,1,1,3126
+5579,5579,363_original_number,noname attack two front damage s,附屬層,,,0,1,1,945
+5631,5631,363_original_number,cursed knight attack three e,特效,,,0,1,1,35619
+5632,5632,363_original_number,cursed knight attack three e s,附屬層,,,0,1,1,9156
+5637,5637,363_original_number,cursed knight attack four e two,特效,,,0,8,8,401511
+5643,5643,363_original_number,cursed knight attack four ground e,附屬層,,,0,8,8,193698
+5653,5653,363_original_number,noname bomb,附屬層,,,0,1,1,81629
+5655,5655,363_original_number,pazuzu small,怪物,46070,,0,40,40,642288
+5656,5656,363_original_number,pazuzu small s,附屬層,,,0,40,40,307804
+5657,5657,363_original_number,pazuzu small after,怪物,46071,,0,56,56,991940
+5658,5658,363_original_number,pazuzu small after s,附屬層,,,0,56,56,435946
+5659,5659,363_original_number,pazuzu small after attack one e,附屬層,,,0,8,8,85218
+5660,5660,363_original_number,pazuzu small after attack one fly e,特效,,,0,8,8,82506
+5662,5662,363_original_number,pazuzu small after attack two e,附屬層,,,0,8,8,13404
+5663,5663,363_original_number,pazuzu small after attack two fly e,特效,,,0,8,8,30639
+5665,5665,363_original_number,pazuzu small attack one e,附屬層,,,0,1,1,95898
+5667,5667,363_original_number,noname bomb s,附屬層,,,0,1,1,10270
+5677,5677,363_original_number,skeleton knight,怪物,46036 46038,,0,64,64,5148209
+5678,5678,363_original_number,skeleton knight s,附屬層,,,0,64,64,2358363
+5679,5679,363_original_number,skeleton knight attack one sword e,附屬層,,,0,8,8,64259
+5680,5680,363_original_number,skeleton knight attack three sword e,附屬層,,,0,8,8,67686
+5681,5681,363_original_number,skeleton knight attack three sword fly e,特效,,,0,8,8,79409
+5711,5711,363_original_number,orc hunter,附屬層,,,0,48,48,1181385
+5712,5712,363_original_number,orc hunter s,附屬層,,,0,48,48,381247
+5771,5771,363_original_number,shellman attack four fly e,特效,,,0,8,8,35250
+5773,5773,363_original_number,shellman attack one and two fly spear,特效,,,0,8,8,5893
+5774,5774,363_original_number,shellman attack one and two fly spear s,附屬層,,,0,8,8,6537
+5789,5789,363_original_number,giant warm attack three e,特效,,,0,1,1,420014
+5790,5790,363_original_number,giant warm attack three e s,附屬層,,,0,1,1,205311
+5806,5806,363_original_number,hydra attack two fly e,特效,,,0,8,8,32673
+5807,5807,363_original_number,hydra attack three fly e,特效,,,0,8,8,10626
+5816,5816,alias_only,ofd npc,商人,81245,784,0,40,0,0
+5821,5821,363_original_number,cafu attack three fly e,特效,,,0,8,8,5286
+5822,5822,363_original_number,cafu attack three fly e s,附屬層,,,0,8,8,3923
+5825,5825,363_original_number,additional fire,特效,,,0,1,1,102409
+5826,5826,363_original_number,striker gale,特效,,,0,1,1,18918
+5829,5829,363_original_number,aqua protect,特效,,,0,1,1,146949
+5830,5830,363_original_number,pollute water,特效,,,0,1,1,30894
+5831,5831,363_original_number,solid carriage,特效,,,0,1,1,22658
+5832,5832,363_original_number,counter barrier,特效,,,0,1,2,73738
+5833,5833,363_original_number,soul of flame,特效,,,0,1,1,138976
+5847,5847,363_original_number,cafu eruption start,特效,,,0,1,1,16974
+5851,5851,363_original_number,cafu eruption start s,附屬層,,,0,1,1,7325
+5889,5889,363_original_number,green lightning storm,特效,,,0,1,1,163442
+5890,5890,363_original_number,green stone bomb,特效,,,0,1,1,84940
+5891,5891,363_original_number,green stone bomb s,附屬層,,,0,1,1,36696
+5900,5900,363_original_number,kiran manager mamon,傳送NPC,81300,,0,16,16,459969
+5901,5901,363_original_number,kiran manager mamon s,附屬層,,,0,16,16,97251
+5902,5902,363_original_number,taros count attack two effect,附屬層,,,0,8,8,1999189
+5903,5903,alias_only,spirit of earth boss rockdown,特效,,2750,0,1,0,0
+5906,5906,no_source,dummy,特效,,,0,1,0,0
+5907,5907,no_source,dummy,特效,,,0,1,0,0
+5908,5908,alias_only,shield,特效,,221,0,1,0,0
+5909,5909,no_source,dummy,特效,,,0,1,0,0
+5910,5910,no_source,dummy,特效,,,0,1,0,0
+5912,5912,363_original_number,red orc,怪物,81175,,0,40,40,412556
+5913,5913,182_already_have,MY,商人,81255,,16,16,16,302402
+5933,5933,182_already_have,toy princess,娃娃,92101,,18,18,18,125542
+5937,5937,alias_only,darkelf wizard change to cursed wizard,商人,81297,5516,0,65,0,0
+5938,5938,alias_only,orc hunter,怪物,46161,5711,0,48,0,0
+5943,5943,363_original_number,bonfire,特效物件,81170,,0,1,1,17840
+5944,5944,363_original_number,bonfire s,附屬層,,,0,1,1,1208
+5957,5957,363_original_number,gludio cook,商人,80091,,0,32,32,310822
+5958,5958,363_original_number,gludio cook s,附屬層,,,0,32,32,123348
+5969,5969,363_original_number,ghost man,怪物,97053 97059,,0,64,64,1016394
+5970,5970,363_original_number,ghost man s,附屬層,,,0,64,64,239781
+5971,5971,363_original_number,ghost man and woman attack three e,附屬層,,,0,1,1,63434
+5972,5972,363_original_number,ghost army,怪物,97052 97058 97063 97066,,0,64,64,1180238
+5973,5973,363_original_number,ghost army s,附屬層,,,0,64,64,230920
+5974,5974,363_original_number,ghost army eruption s,特效,,,0,1,1,13036
+5977,5977,363_original_number,ghost woman,怪物,97054 97060 97064,,0,64,64,1156379
+5978,5978,363_original_number,ghost woman s,附屬層,,,0,64,64,208786
+5979,5979,363_original_number,ghost hamel general,附屬層,,,0,64,64,2852076
+5980,5980,363_original_number,ghost hamel general s,附屬層,,,0,64,64,692844
+6012,6012,363_original_number,frozen cloud,特效,,,0,1,1,315799
+6120,6120,alias_only,talking brob,商人,81208,31,0,19,0,0
+6161,6161,363_original_number,acid ant group,怪物,81232,,0,40,40,188275
+6162,6162,363_original_number,acid ant group s,附屬層,,,0,40,40,134297
+6251,6251,363_original_number,the horror attack one e,特效,,,0,1,1,77954
+6288,6288,363_original_number,elvenbow of moon attack e start,特效,,,0,1,1,25971
+6290,6290,363_original_number,giant ant protecter,怪物,81231,,0,72,72,3113469
+6291,6291,363_original_number,giant ant protecter s,附屬層,,,0,72,72,1311488
+6295,6295,363_original_number,giant ant attack four front damage,特效,,,0,1,1,2305
+6297,6297,363_original_number,giant ant attack four damage s,附屬層,,,0,1,1,1264
+6302,6302,363_original_number,giant acid ant,怪物,81233,,0,48,48,692092
+6303,6303,363_original_number,giant acid ant s,附屬層,,,0,48,48,277244
+6306,6306,363_original_number,giant acid ant attack one effect one,特效,,,0,8,8,18056
+6310,6310,363_original_number,baby panda,怪物,46044,,0,48,48,291677
+6311,6311,363_original_number,baby panda s,附屬層,,,0,48,48,145207
+6314,6314,363_original_number,terrible panda,怪物,46045,,0,56,56,1088796
+6315,6315,363_original_number,terrible panda s,附屬層,,,0,56,56,565238
+6322,6322,363_original_number,boxer kangaroo,怪物,46043,,0,56,56,609687
+6323,6323,363_original_number,boxer kangaroo s,附屬層,,,0,56,56,201966
+6324,6324,363_original_number,boxer kangaroo attack three e,特效,,,0,8,8,20056
+6325,6325,363_original_number,baby kangaroo,怪物,46042,,0,48,48,306276
+6326,6326,363_original_number,baby kangaroo s,附屬層,,,0,48,48,107662
+6327,6327,363_original_number,baby kangaroo attack two e,特效,,,0,8,8,20906
+6331,6331,363_original_number,soul of fire,附屬層,,,0,2,2,206788
+6339,6339,363_original_number,teleport gate,場景物件,81172,,0,1,1,50581
+6340,6340,363_original_number,teleport gate s,附屬層,,,0,1,1,32227
+6342,6342,182_already_have,new cats grace,特效,,751,1,1,1,49664
+6345,6345,363_original_number,giant ant storage one,怪物,45953,,0,1,1,5416
+6346,6346,363_original_number,giant ant storage one s,附屬層,,,0,1,1,1407
+6348,6348,363_original_number,giant ant storage two,怪物,45954,,0,1,1,11416
+6349,6349,363_original_number,giant ant storage two s,附屬層,,,0,1,1,2506
+6377,6377,182_already_have,telepoter,傳送NPC,50079,,16,16,16,185741
+6387,6387,363_original_number,ghost hamel general attack three fly e,特效,,,0,8,8,95573
+6396,6396,363_original_number,gold dragon,怪物,46046,,0,48,48,1965804
+6397,6397,363_original_number,gold dragon s,附屬層,,,0,48,48,797133
+6398,6398,363_original_number,gold dragon attack two e,附屬層,,,0,8,8,414215
+6407,6407,363_original_number,yellow fish jump action,魚,81308,,0,9,10,13340
+6408,6408,363_original_number,blue fish jump action,魚,81309,,0,9,10,14236
+6409,6409,363_original_number,fish jump action effect,附屬層,,,0,8,9,76872
+6443,6443,182_already_have,toy presbyter,娃娃,80129,,34,18,18,163340
+6449,6449,182_already_have,toy hermit crab,娃娃,80130,,18,18,18,131750
+6452,6452,182_already_have,toy stone golem,娃娃,80131,,18,18,18,162930
+6477,6477,363_original_number,magictoy seadancer,娃娃,92109,,0,18,18,95049
+6478,6478,363_original_number,magictoy seadancer sh,附屬層,,,0,18,18,112256
+6480,6480,363_original_number,magictoy yeti,娃娃,92102 92108,,0,18,18,147429
+6481,6481,363_original_number,magictoy yeti sh,附屬層,,,0,18,18,46332
+6483,6483,363_original_number,magictoy ramia,娃娃,92103,,0,18,18,168505
+6484,6484,363_original_number,magictoy ramia sh,附屬層,,,0,18,18,44364
+6485,6485,363_original_number,magictoy ramia eff one,附屬層,,,0,1,1,2385
+6486,6486,363_original_number,magictoy ramia eff two,附屬層,,,0,1,1,6103
+6505,6505,182_already_have,insight,特效,,,1,1,1,205897
+6506,6506,182_already_have,panic,特效,,,1,1,1,88160
+6507,6507,182_already_have,patience,特效,,,1,1,1,77911
+6508,6508,182_already_have,guard brake,特效,,,1,1,1,36233
+6512,6512,363_original_number,thunder grab object,特效,,,0,1,1,13479
+6516,6516,363_original_number,magma breath fly s,特效,,,0,8,8,17252
+6519,6519,363_original_number,mortal body,特效,,,0,1,1,24365
+6523,6523,363_original_number,bloodlust multi,特效,,,0,1,1,50977
+6525,6525,363_original_number,confusion,特效,,,0,1,1,18558
+6526,6526,363_original_number,smash,特效,,,0,1,1,16175
+6527,6527,363_original_number,concentration,特效,,,0,1,1,37099
+6528,6528,363_original_number,joy of pain,特效,,,0,1,1,136090
+6530,6530,363_original_number,phantasm,特效,,,0,1,1,77796
+6531,6531,182_already_have,dragon skin,特效,,,1,1,1,71749
+6532,6532,363_original_number,shock skin,特效,,,0,1,1,101827
+6551,6551,363_original_number,arm break,特效,,,0,1,1,15367
+6552,6552,363_original_number,bone break,特效物件,93001,,0,1,1,14641
+6553,6553,363_original_number,mind break,特效,,,0,1,1,29415
+6555,6555,363_original_number,tebe mandragora white,怪物,46107,,0,64,64,1126711
+6556,6556,363_original_number,tebe mandragora s,附屬層,,,0,64,64,346998
+6557,6557,363_original_number,tebe mandragora black,怪物,46108,,0,64,64,1126130
+6558,6558,363_original_number,guard of ice queen bow,怪物,46136 46138 46139 46143 46144 46145 46146 46147 46148 46149 46150 46151 46152,,0,64,64,3383952
+6559,6559,363_original_number,guard of ice queen bow s,附屬層,,,0,64,64,1256986
+6560,6560,363_original_number,guard of ice queen spear,怪物,46135 46137,,0,64,64,3404005
+6561,6561,363_original_number,guard of ice queen spear s,附屬層,,,0,64,64,1280304
+6562,6562,363_original_number,tebe ni bas yellow,怪物,46121,,0,56,56,1632374
+6563,6563,363_original_number,tebe ni bas blue,怪物,46122,,0,56,56,1623788
+6564,6564,363_original_number,tebe ni bas s,附屬層,,,0,56,56,435065
+6565,6565,363_original_number,tebe ni bas att two effect,附屬層,,,0,8,8,10962
+6566,6566,363_original_number,ice demon,怪物,46142,,0,64,64,2767693
+6567,6567,363_original_number,ice demon s,附屬層,,,0,64,64,1248917
+6569,6569,363_original_number,tebe horus,怪物,46123,,0,64,64,2564340
+6570,6570,363_original_number,tebe horus s,附屬層,,,0,64,64,768219
+6571,6571,363_original_number,tebe horus e,附屬層,,,0,64,64,4042299
+6574,6574,363_original_number,Tebe horus pillar of fire att four,附屬層,,,0,8,8,4704989
+6575,6575,363_original_number,illusion avatar,特效,,,0,1,1,52342
+6576,6576,363_original_number,illusion dia golem,特效,,,0,1,1,61544
+6577,6577,363_original_number,illusion lich,特效,,,0,1,1,42853
+6578,6578,363_original_number,illusion ogre,特效,,,0,1,1,51346
+6581,6581,363_original_number,real ice queen,怪物,46141,,0,57,57,4110621
+6582,6582,363_original_number,real ice queen s,附屬層,,,0,57,57,670750
+6584,6584,363_original_number,attackthree effect,附屬層,,,0,8,8,24271
+6585,6585,363_original_number,Dead effect,附屬層,,,0,8,8,359115
+6586,6586,363_original_number,resist fear,特效,,,0,1,1,110379
+6588,6588,363_original_number,horror of death front,特效,,,0,1,1,151337
+6590,6590,182_already_have,burning slash,特效,,,1,1,1,24724
+6592,6592,363_original_number,tebe scarab yellow,怪物,46109,,0,40,40,357226
+6593,6593,363_original_number,tebe scarab blue,怪物,46110,,0,40,40,356792
+6594,6594,363_original_number,tebe scarab blue s,附屬層,,,0,40,40,159706
+6595,6595,363_original_number,tebe anubis,怪物,46124,,0,64,64,2211737
+6596,6596,363_original_number,tebe anubis s,附屬層,,,0,64,64,680445
+6597,6597,363_original_number,tebe anubis e,附屬層,,,0,64,64,1083125
+6598,6598,363_original_number,tebe anubis att eff lightning,特效,,,0,1,1,98944
+6599,6599,363_original_number,tebe anubis att eff rockup front,附屬層,,,0,1,1,38182
+6601,6601,182_already_have,tebe kalbis black,怪物,46111,,72,48,48,1499948
+6603,6603,182_already_have,tebe kalbis red,怪物,46112,,72,48,48,1500412
+6605,6605,182_already_have,flower decoration R,家具,80155,,72,1,1,9580
+6607,6607,182_already_have,flower decoration L,家具,80156,,72,1,1,8603
+6609,6609,182_already_have,party partitions L,家具,80158,,72,1,1,2497
+6611,6611,182_already_have,party partitions R,家具,80157,,72,1,1,2634
+6613,6613,182_already_have,party table,家具,80160,,72,1,1,10969
+6616,6616,182_already_have,vase,家具,80159,,72,1,1,2770
+6618,6618,182_already_have,fountain,家具,80154,,72,1,1,103870
+6620,6620,182_already_have,past demon,家具,80161,,72,1,1,9261
+6622,6622,182_already_have,forgotten drake,家具,80162,,72,1,1,10157
+6624,6624,182_already_have,minotaur boss,家具,80165,,8,1,1,9077
+6626,6626,182_already_have,iris,家具,80164,,8,1,1,2827
+6628,6628,182_already_have,oman cougar,家具,80163,,72,1,1,11425
+6632,6632,182_already_have,ice sabre tiger,怪物,46128,,72,64,64,1887312
+6634,6634,182_already_have,ice owlbear,怪物,46127,,328,56,56,917668
+6636,6636,182_already_have,ice lycanthrope,怪物,46126,,328,64,64,1196450
+6638,6638,182_already_have,ice iron golem,怪物,46125,,64,64,64,2764326
+6645,6645,182_partial_keep,Tebe obelick,怪物,46113,,8,48,48,3858986
+6646,6646,182_partial_keep,Tebe obelick shadow,附屬層,,,8,48,48,1030800
+6648,6648,182_partial_keep,Tebe obelick e,附屬層,,,8,48,48,1018528
+6649,6649,182_partial_keep,dark Tebe obelick,怪物,46114,,8,48,48,3862485
+6653,6653,182_partial_keep,tebe ni anus yellow,怪物,46119,,8,48,48,702581
+6654,6654,182_partial_keep,tebe ni anus red,怪物,46120,,3,48,48,702495
+6655,6655,182_partial_keep,tebe ni anus yellow eff,附屬層,,,3,48,48,438429
+6656,6656,363_original_number,tebe ni anus red eff,附屬層,,,0,48,48,444099
+6657,6657,363_original_number,tebe ni anus shadow,附屬層,,,0,48,48,256773
+6664,6664,363_original_number,tebe ni hos y,怪物,46117,,0,48,48,1074569
+6665,6665,363_original_number,tebe ni hos b,怪物,46118,,0,48,48,1074424
+6666,6666,363_original_number,tebe ni hos shadow,附屬層,,,0,48,48,689300
+6667,6667,363_original_number,tebe ni hos att eff sc,附屬層,,,0,8,8,257944
+6668,6668,363_original_number,tebe ni hos att eff fly sc,特效,,,0,8,8,91196
+6670,6670,363_original_number,tebe ni hos ded eff sc,附屬層,,,0,8,8,154138
+6684,6684,363_original_number,dark Tebe obelick e,附屬層,,,0,48,48,1021334
+6685,6685,alias_only,npc golem,商人,71252 71253 95021,49,0,48,0,0
+6690,6690,363_original_number,illusionist sbial,商人,80141,,0,16,16,251065
+6691,6691,363_original_number,illusionist sbial s,附屬層,,,0,16,16,54559
+6696,6696,363_original_number,real ice queen appear e,附屬層,,,0,1,1,274464
+6699,6699,363_original_number,Tebe sphinx yellow,怪物,46115,,0,56,56,2403308
+6700,6700,363_original_number,Tebe sphinx shadow,附屬層,,,0,56,56,807781
+6701,6701,363_original_number,Tebe sphinx att eff sc,附屬層,,,0,8,8,42536
+6702,6702,363_original_number,Tebe sphinx spellatt eff sc,附屬層,,,0,8,8,162411
+6703,6703,363_original_number,m strike,特效,,,0,1,1,56433
+6704,6704,363_original_number,Tebe sphinx black,怪物,46116,,0,56,56,2403490
+6705,6705,363_original_number,CubeIgnition eff sc two,附屬層,,,0,1,1,56298
+6706,6706,363_original_number,CubeIgnition eff mu,特效物件,80149,,0,1,1,8365
+6707,6707,363_original_number,CubeIgnition eff sc one,附屬層,,,0,1,1,182928
+6708,6708,363_original_number,CubeIgnition eff buff sc under,特效,,,0,1,1,15035
+6709,6709,363_original_number,CubeIgnition eff debuff sc under,特效,,,0,1,1,13772
+6710,6710,363_original_number,CubeIgnition shadow,附屬層,,,0,1,1,2131
+6711,6711,363_original_number,CubeQuake eff sc two,附屬層,,,0,1,1,56121
+6712,6712,363_original_number,CubeQuake eff mu,特效物件,80150,,0,1,1,8124
+6713,6713,363_original_number,CubeQuake eff sc one,附屬層,,,0,1,1,208152
+6714,6714,363_original_number,CubeQuake eff buff sc under,特效,,,0,1,1,16724
+6715,6715,363_original_number,CubeQuake eff debuff sc under,特效,,,0,1,1,15279
+6716,6716,363_original_number,CubeQuake shadow,附屬層,,,0,1,1,2131
+6717,6717,363_original_number,CubeShock eff sc two,附屬層,,,0,1,1,56804
+6718,6718,363_original_number,CubeShock eff mu,特效物件,80151,,0,1,1,8204
+6719,6719,363_original_number,CubeShock eff sc one,附屬層,,,0,1,1,289568
+6720,6720,363_original_number,CubeShock eff buff sc under,特效,,,0,1,1,14718
+6721,6721,363_original_number,CubeShock eff debuff sc under,特效,,,0,1,1,13435
+6722,6722,363_original_number,CubeShock shadow,附屬層,,,0,1,1,2131
+6723,6723,363_original_number,CubeBalance eff sc two,附屬層,,,0,1,1,56189
+6724,6724,363_original_number,CubeBalance eff mu,特效物件,80152,,0,1,1,8356
+6725,6725,363_original_number,CubeBalance eff sc one,附屬層,,,0,1,1,183273
+6727,6727,363_original_number,CubeBalance eff debuff sc under,特效,,,0,1,1,15577
+6728,6728,363_original_number,CubeBalance shadow,附屬層,,,0,1,1,2131
+6757,6757,363_original_number,illusionist batr,商人,80142,,0,16,16,247482
+6758,6758,363_original_number,illusionist batr s,附屬層,,,0,16,16,62328
+6762,6762,363_original_number,s of h castle guard change att eff e sc,特效,,,0,8,8,135624
+6767,6767,363_original_number,s of g las slave change eff fly sc,特效,,,0,8,8,25263
+6768,6768,363_original_number,red telepoter,商人,71251,,0,16,16,291434
+6769,6769,alias_only,change drowned man,怪物,81332,5484,0,48,0,0
+6770,6770,alias_only,change drowned woman,怪物,81333,5412,0,56,0,0
+6771,6771,alias_only,rt failed,商人,81334 81335,5484,0,48,0,0
+6776,6776,363_original_number,elmor general star,怪物,46162,,0,48,48,1635097
+6777,6777,363_original_number,elmor general star shadow,附屬層,,,0,48,48,528528
+6778,6778,363_original_number,elmor solshaika,怪物,46163,,0,48,48,6046204
+6781,6781,363_original_number,Dragonnight prokel,商人,80136,,0,48,48,1098681
+6782,6782,363_original_number,Dragonnight prokel sh,附屬層,,,0,48,48,356088
+6783,6783,363_original_number,Dragonnight prokel edge,附屬層,,,0,8,8,37764
+6784,6784,363_original_number,Dragonnight prokel fly,特效,,,0,8,8,18513
+6786,6786,363_original_number,fire of otherworld,商人,81310,,0,2,2,356024
+6788,6788,363_original_number,ifrit otherworld,怪物,81313,,0,48,48,1761534
+6789,6789,363_original_number,ifrit otherworld eff mu,附屬層,,,0,48,48,2980425
+6790,6790,363_original_number,ifrit otherworld eff sc,附屬層,,,0,48,48,6644484
+6791,6791,363_original_number,ifrit otherworld fly sc,特效,,,0,8,8,173064
+6793,6793,363_original_number,Dargonknight alas,傳送NPC/商人,80135 81259,,0,48,48,893474
+6794,6794,363_original_number,Dargonknight alas shadow,附屬層,,,0,48,48,300571
+6795,6795,363_original_number,Dargonknight alas att eff,附屬層,,,0,8,8,15856
+6796,6796,363_original_number,CubeIgnition eff buff sc upper,附屬層,,,0,1,1,28215
+6797,6797,363_original_number,CubeIgnition eff debuff sc upper,附屬層,,,0,1,1,16594
+6798,6798,363_original_number,CubeQuake eff buff sc upper,附屬層,,,0,1,1,30731
+6799,6799,363_original_number,CubeQuake eff debuff sc upper,附屬層,,,0,1,1,18181
+6800,6800,363_original_number,CubeShock eff buff sc upper,附屬層,,,0,1,1,26927
+6801,6801,363_original_number,CubeShock eff debuff sc upper,附屬層,,,0,1,1,15900
+6803,6803,363_original_number,CubeBalance eff debuff sc upper,附屬層,,,0,1,1,17684
+6804,6804,363_original_number,illusionist sharial,傳送NPC/商人,80146 81371 81374,,0,16,16,200286
+6805,6805,363_original_number,illusionist sharial shadow,附屬層,,,0,16,16,65052
+6808,6808,363_original_number,scarf of panda eff leaf bolt,特效,,,0,8,8,14451
+6813,6813,363_original_number,Mirror Image,特效,,,0,1,1,55054
+6892,6892,363_original_number,recycle altar,怪物,81341,,0,4,4,1334555
+6893,6893,363_original_number,recycle altar eff,附屬層,,,0,4,4,1409772
+6899,6899,363_original_number,Dekabia,傳送NPC,80132,,0,16,16,265039
+6900,6900,363_original_number,Dekabia sh,附屬層,,,0,16,16,78255
+6901,6901,363_original_number,white ant corpse a,商人,81247 81248 81249,,0,1,1,4044
+6902,6902,363_original_number,white ant corpse a sh,附屬層,,,0,1,1,920
+6909,6909,363_original_number,white ant acid milk c,商人,81251,,0,1,1,1020
+6910,6910,363_original_number,white ant egg piece a,商人,81252,,0,1,1,3090
+6911,6911,363_original_number,white ant egg piece a sh,附屬層,,,0,1,1,1475
+6918,6918,363_original_number,white ant root c,商人,81250,,0,1,1,9781
+6919,6919,363_original_number,crack of time big,場景物件,71254,,0,3,3,1532524
+6920,6920,363_original_number,crack of time small,NPC/怪物,81253 81254 96001 96002 96003 96004 96005 96006 96007 96008,,0,5,5,643606
+6922,6922,363_original_number,disenchantment body a,特效,,,0,1,1,172602
+6923,6923,363_original_number,disenchantment body sh,附屬層,,,0,1,1,42365
+6968,6968,363_original_number,illusionist larc,商人,80144,,0,48,48,1317922
+6969,6969,363_original_number,illusionist larc sh,附屬層,,,0,48,47,333015
+6970,6970,363_original_number,illusionist larc att one eff,附屬層,,,0,8,8,322385
+6971,6971,363_original_number,illusionist larc att two eff,附屬層,,,0,8,8,124150
+6972,6972,363_original_number,illusionist larc att two eff fly,特效,,,0,8,8,36956
+6974,6974,363_original_number,illusionist larc dead eff,附屬層,,,0,8,8,74912
+6975,6975,alias_only,disenchantment body v,特效,,6922,0,1,0,0
+6976,6976,alias_only,disenchantment body f,特效,,6922,0,1,0,0
+6977,6977,363_original_number,illusionist azel,傳送NPC/商人,80143 81258,,0,48,48,1113371
+6978,6978,363_original_number,illusionist azel sh,附屬層,,,0,48,48,265864
+6979,6979,363_original_number,illusionist azel att two eff,附屬層,,,0,8,8,79620
+6980,6980,363_original_number,illusionist azel ded eff,附屬層,,,0,8,8,61825
+6981,6981,363_original_number,illusionist azel ball eff,特效,,,0,8,8,27554
+6983,6983,363_original_number,illusionist azel att one eff,附屬層,,,0,8,8,321930
+6986,6986,363_original_number,dragonknight pual,商人,80133,,0,16,16,229539
+6987,6987,363_original_number,dragonknight pual sh,附屬層,,,0,16,16,64339
+6988,6988,363_original_number,freezing breath,特效,,,0,8,8,2795105
+6989,6989,363_original_number,dragonknight jepar,商人,80137,,0,16,16,204584
+6990,6990,363_original_number,dragonknight jepar sh,附屬層,,,0,16,16,49007
+6992,6992,363_original_number,boss statue,商人,71255,,0,1,1,17001
+7001,7001,363_original_number,illusionist silrein,商人,80145,,0,64,64,2115850
+7002,7002,363_original_number,illusionist silrein sh,附屬層,,,0,64,64,484218
+7004,7004,363_original_number,illusionist silrein att two eff light,特效,,,0,1,1,225985
+7005,7005,363_original_number,illusionist silrein att three eff fly,特效,,,0,8,8,45238
+7008,7008,alias_only,Dargonknight alas guard,守衛,80138,6793,0,48,0,0
+7009,7009,alias_only,blue soul of fire,商人,81311,6331,0,2,0,0
+7010,7010,363_original_number,dragonknight talrion,商人,80134,,0,48,48,1086092
+7011,7011,363_original_number,dragonknight talrion sh,附屬層,,,0,48,48,402573
+7012,7012,363_original_number,dragonknight talrion att two eff,附屬層,,,0,8,8,33792
+7017,7017,alias_only,dragonknight talrion guard,守衛,80139,7010,0,48,0,0
+7019,7019,alias_only,illusionist larc guard,守衛,80147 80148,6968,0,48,0,0
+7024,7024,alias_only,dark night chief,商人,81322,111,0,48,0,0
+7047,7047,363_original_number,magic toy cockatrice,娃娃,92104,,0,18,18,210317
+7048,7048,363_original_number,magic toy cockatrice sh,附屬層,,,0,18,18,53255
+7050,7050,363_original_number,magic toy puppet,娃娃,92105,,0,18,18,157886
+7051,7051,363_original_number,magic toy puppet sh,附屬層,,,0,18,18,59571
+7053,7053,363_original_number,magic toy rich,娃娃,92107,,0,18,18,131671
+7054,7054,363_original_number,magic toy rich sh,附屬層,,,0,18,18,69018
+7064,7064,363_original_number,santa claus spell eff fly,特效,,,0,8,8,20887
+7078,7078,363_original_number,tikal eku azte yellow,怪物,95003,,0,48,48,882940
+7080,7080,363_original_number,tikal eku azte sh,附屬層,,,0,48,48,365179
+7081,7081,363_original_number,tikal eku azte blue,怪物,95002,,0,48,48,883533
+7091,7091,363_original_number,tikal eku uka brown,怪物,95005,,0,40,40,447316
+7092,7092,363_original_number,tikal eku uka shadow,附屬層,,,0,40,40,176380
+7093,7093,363_original_number,Tikal eku uka fly multi,特效,,,0,8,8,7887
+7097,7097,363_original_number,tikal eku uka blue,怪物,95004,,0,40,40,447320
+7098,7098,363_original_number,Tikal eku julaka blue,怪物,95006,,0,48,48,2105296
+7099,7099,363_original_number,Tikal eku julaka yellow,怪物,95007,,0,48,48,2105188
+7100,7100,363_original_number,Tikal eku julaka shadow,附屬層,,,0,48,48,645285
+7111,7111,363_original_number,Tikal eku bla olive,怪物,95008,,0,56,56,5584681
+7112,7112,363_original_number,Tikal eku bla sh,附屬層,,,0,56,56,3509492
+7113,7113,363_original_number,Tikal eku bla yellow,怪物,95009,,0,56,56,5584932
+7116,7116,363_original_number,Tikal eku bla fly mt,特效,,,0,8,8,37353
+7167,7167,363_original_number,Tikal eku et leaf,怪物,95011,,0,56,56,15265799
+7168,7168,363_original_number,Tikal eku et leaf shadow,附屬層,,,0,56,56,4038265
+7170,7170,363_original_number,Tikal eku et,怪物,95010,,0,56,56,12047841
+7171,7171,363_original_number,Tikal eku et shadow,附屬層,,,0,56,56,2859777
+7173,7173,363_original_number,Tikal zard tou blue,怪物,95012,,0,48,48,588470
+7174,7174,363_original_number,Tikal zard tou blue shadow,附屬層,,,0,48,48,338160
+7176,7176,363_original_number,Tikal zard tou red,怪物,95013,,0,48,48,588142
+7177,7177,363_original_number,Tikal zard teo att eff blue sc,附屬層,,,0,8,8,1176277
+7184,7184,363_original_number,Tikal zard ske Red,怪物,95015,,0,48,48,2083393
+7186,7186,363_original_number,Tikal zard ske Green,怪物,95014,,0,48,48,2083360
+7188,7188,363_original_number,Tikal zard ske Shadow,附屬層,,,0,48,48,388306
+7189,7189,363_original_number,Tikal zard ske attack one eff,附屬層,,,0,48,1,17254
+7191,7191,363_original_number,Tikal eku et leaf eff fly sc,特效,,,0,8,8,79323
+7193,7193,363_original_number,Tikal zard teo yellow,怪物,95017,,0,48,48,2938546
+7194,7194,363_original_number,Tikal zard teo sh,附屬層,,,0,48,48,705823
+7196,7196,363_original_number,Tikal zard teo blue,怪物,95016,,0,48,48,2938461
+7197,7197,363_original_number,maya snake,怪物,95001,,0,16,16,36625
+7198,7198,363_original_number,maya snake sh,附屬層,,,0,16,16,21547
+7219,7219,363_original_number,Tikal zard teo att eff sc,附屬層,,,0,8,8,1216785
+7220,7220,363_original_number,maya monkey,怪物,95000,,0,40,40,361384
+7221,7221,363_original_number,maya monkey sh,附屬層,,,0,40,40,117281
+7234,7234,363_original_number,tikal xev requi man,怪物,95018,,0,6,6,8953542
+7235,7235,363_original_number,tikal xev requi man sh,附屬層,,,0,6,6,1117673
+7236,7236,363_original_number,tikal xev requi woman,怪物,95019,,0,6,6,8920574
+7237,7237,363_original_number,tikal xev requi woman sh,附屬層,,,0,6,6,1562052
+7257,7257,363_original_number,magic toy spartoy,娃娃,92106,,0,18,18,178115
+7258,7258,363_original_number,magic toy spartoy sh,附屬層,,,0,18,18,68514
+7263,7263,363_original_number,maya boss zone administrator,傳送NPC,95020,,0,1,1,20428
+7264,7264,363_original_number,maya boss zone administrator sh,附屬層,,,0,1,1,1880
+7267,7267,363_original_number,tical xevrequi man blood eff sc,附屬層,,,0,1,1,118375
+7269,7269,363_original_number,tical xevrequi woman blood eff sc,附屬層,,,0,1,1,203197
+7271,7271,363_original_number,tical xevrequi man poison gas eff sc,附屬層,,,0,1,1,1403432
+7272,7272,363_original_number,tical xevrequi woman poison eff sc,特效,,,0,1,1,693594
+7276,7276,363_original_number,tical xevrequi man cold eff sc,附屬層,,,0,1,1,935270
+7281,7281,363_original_number,tikal xevrequi woman earthquake eff rock sh,附屬層,,,0,1,1,132630
+7282,7282,363_original_number,tikal xevrequi woman earthquake eff rock,特效,,,0,1,1,217973
+7283,7283,363_original_number,tikal xevrequi woman earthquake eff dust mu,特效,,,0,1,1,3156009
+7288,7288,363_original_number,monkey two spell dir fly eff,特效,,,0,8,8,29314
+7290,7290,363_original_number,tikal xevrequi man cold eff sc,特效,,,0,1,1,1637326
+7293,7293,363_original_number,tikal xevrequi man whirlwind eff rock,特效,,,0,1,1,541175
+7294,7294,363_original_number,tikal xevrequi man whirlwind eff rock sh,附屬層,,,0,1,1,309338
+7329,7329,363_original_number,antharas whirl eff mu,附屬層,,,0,1,1,250648
+7330,7330,363_original_number,antharas whirl eff sc,附屬層,,,0,1,1,193895
+7331,7331,363_original_number,antharas whirl eff rock,特效,,,0,1,1,31555
+7335,7335,363_original_number,dwarf boss,怪物,97033,,0,48,48,1428252
+7336,7336,363_original_number,dwarf boss sh,附屬層,,,0,48,48,469756
+7337,7337,363_original_number,dwarf boss att two sc,附屬層,,,0,8,8,69039
+7356,7356,363_original_number,dwarf totemic spell attack three eff,附屬層,,,0,1,1,30530
+7357,7357,363_original_number,dwarf totemic spell attack three eff sh,附屬層,,,0,1,1,42175
+7361,7361,363_original_number,antharas altattack eff crack,特效,,,0,1,1,421539
+7362,7362,363_original_number,dwarf totemic,怪物,97034,,0,56,56,1337247
+7363,7363,363_original_number,dwarf totemic sh,附屬層,,,0,56,56,279221
+7364,7364,363_original_number,dwarf totemic att two sc,附屬層,,,0,8,8,164409
+7365,7365,182_already_have,Hatchling woman,怪物,97022 97028,,48,48,48,510824
+7367,7367,182_already_have,Hatchling woman att one eff fly sc,特效,,,8,8,8,46856
+7369,7369,182_already_have,Hatchling man,怪物,97023 97029,,48,48,48,499094
+7372,7372,363_original_number,scolla,商人,81372,,0,16,16,376521
+7373,7373,363_original_number,scolla sh,附屬層,,,0,16,16,65850
+7374,7374,363_original_number,antharas eruption a eff crack,特效,,,0,1,1,78748
+7375,7375,363_original_number,antharas eruption a eff sh,附屬層,,,0,1,1,73421
+7388,7388,363_original_number,bill brown fly sc,特效,,,0,8,8,21980
+7398,7398,363_original_number,young one kelenis spell one eff bomb sc,特效,,,0,1,1,74396
+7403,7403,363_original_number,young two kelenis spell one eff bomb mu,特效,,,0,1,1,58718
+7481,7481,363_original_number,antharas soldier blue,怪物,97009,,0,56,56,2480272
+7482,7482,363_original_number,antharas soldier blue sh,附屬層,,,0,56,56,740845
+7484,7484,363_original_number,antharas soldier blue att three fly,特效,,,0,8,8,6520
+7489,7489,363_original_number,antharas soldier pink,怪物,97010,,0,56,56,2480917
+7491,7491,363_original_number,antharas soldier pink att three fly,特效,,,0,8,8,6522
+7494,7494,363_original_number,antharas whirl eff sh,附屬層,,,0,1,1,22350
+7496,7496,363_original_number,antharas doorman orange,怪物,97012,,0,64,64,4246185
+7497,7497,363_original_number,antharas doorman orange sh,附屬層,,,0,64,64,1262016
+7498,7498,363_original_number,antharas doorman orange att two eff sc,附屬層,,,0,8,8,102133
+7499,7499,363_original_number,antharas doorman orange att three eff fly sc,特效,,,0,8,8,46585
+7501,7501,363_original_number,antharas doorman orange att four eff sc,附屬層,,,0,8,8,386327
+7503,7503,363_original_number,antharas doorman green,怪物,97011,,0,64,64,4246436
+7504,7504,363_original_number,antharas doorman green sh,附屬層,,,0,64,64,1261550
+7505,7505,363_original_number,antharas doorman green att two eff sc,附屬層,,,0,8,8,98418
+7506,7506,363_original_number,antharas doorman green att three eff fly sc,特效,,,0,8,8,46585
+7508,7508,363_original_number,antharas doorman green att four eff sc,附屬層,,,0,8,8,401208
+7509,7509,363_original_number,antharas doorman red,怪物,97013,,0,64,64,4346132
+7510,7510,363_original_number,antharas doorman red sh,附屬層,,,0,64,64,1288061
+7511,7511,363_original_number,antharas doorman red att two eff sc,附屬層,,,0,8,8,140839
+7512,7512,363_original_number,antharas doorman red att three eff fly sc,特效,,,0,8,8,46585
+7514,7514,363_original_number,antharas doorman red att four eff sc,附屬層,,,0,8,8,402724
+7515,7515,alias_only,gd ghost boss,怪物,97068 97070,5979,0,64,0,0
+7522,7522,363_original_number,Antharas Egg one,場景物件,97026,,0,1,1,15739
+7524,7524,363_original_number,Antharas Egg one sh,附屬層,,,0,1,1,3783
+7531,7531,363_original_number,Antharas Egg four,場景物件,97027,,0,1,1,25379
+7533,7533,363_original_number,Antharas Egg four sh,附屬層,,,0,1,1,3360
+7539,7539,363_original_number,elite antharas one,怪物,97006,,0,120,120,72658545
+7540,7540,363_original_number,elite antharas sh,附屬層,,,0,120,120,18599107
+7548,7548,363_original_number,dragon door blue mu,龍傳送門,81274,,0,3,3,353645
+7550,7550,363_original_number,dragon door red mu,龍傳送門,81276,,0,3,3,353647
+7552,7552,363_original_number,dragon door white mu,龍傳送門,81275,,0,3,3,353645
+7554,7554,182_already_have,dragon door green mu,龍傳送門,81273,,3,3,3,353647
+7557,7557,alias_only,elite antharas two,怪物,97007,7539,0,120,0,0
+7558,7558,alias_only,elite antharas three,怪物,97008,7539,0,120,0,0
+7559,7559,363_original_number,Tera dragon fire,怪物,97019,,0,56,56,9035516
+7560,7560,363_original_number,Tera dragon fire sh,附屬層,,,0,56,56,4894930
+7562,7562,363_original_number,Tera dragon fire att two breath sc,附屬層,,,0,8,8,917210
+7564,7564,363_original_number,Tera dragon fire att three sc,附屬層,,,0,8,8,332053
+7566,7566,363_original_number,Tera dragon earth,怪物,97018,,0,56,56,9035023
+7569,7569,363_original_number,Tera dragon earth att two breath sc,附屬層,,,0,8,8,1015921
+7573,7573,363_original_number,Tera dragon air,怪物,97021,,0,56,56,9034053
+7574,7574,363_original_number,antharas poison spellbreath sc,附屬層,,,0,8,8,3114988
+7576,7576,363_original_number,Tera dragon air att two breath sc,附屬層,,,0,8,8,1058589
+7580,7580,363_original_number,Tera dragon water,怪物,97020,,0,56,56,9035343
+7583,7583,363_original_number,Tera dragon water att two breath sc,附屬層,,,0,8,8,1164330
+7585,7585,363_original_number,dragon door yellow mu,龍傳送門,81277,,0,3,3,353698
+7587,7587,363_original_number,uni dragon fire,怪物,97015,,0,64,64,2159534
+7588,7588,363_original_number,uni dragon fire,附屬層,,,0,64,64,1335953
+7590,7590,363_original_number,uni dragon earth,附屬層,,,0,64,64,2159395
+7591,7591,alias_only,uni dragon earth dungeon,怪物,97014,7590,0,64,0,0
+7593,7593,363_original_number,uni dragon air,怪物,97017,,0,64,64,2159511
+7596,7596,363_original_number,uni dragon water,怪物,97016,,0,64,64,2159318
+7597,7597,363_original_number,noimage,龍傳送門,81301 81302 81303 81304 81305 81306,,0,1,1,1339
+7601,7601,363_original_number,antharas att spell eff rock,附屬層,,,0,8,8,835363
+7602,7602,363_original_number,antharas attack spell eff sh,附屬層,,,0,8,8,330684
+7604,7604,182_already_have,high hatchling male,怪物,97025,,56,56,56,917125
+7609,7609,182_already_have,high hatchling female,怪物,97024,,56,56,56,1022471
+7611,7611,182_already_have,high hatchling female att two eff fly sc,特效,,,8,8,8,46856
+7613,7613,363_original_number,high hatchling female att three eff sc,附屬層,,,0,1,1,51212
+7616,7616,363_original_number,antharas att jump eff sh,附屬層,,,0,8,8,2202864
+7617,7617,363_original_number,antharas att jump eff crack,特效,,,0,8,8,3471417
+7618,7618,363_original_number,vail,商人,81278,,0,16,16,462523
+7619,7619,363_original_number,vail sh,附屬層,,,0,16,16,199427
+7635,7635,363_original_number,antharas att one eff mu,附屬層,,,0,8,8,2352680
+7638,7638,363_original_number,antharas att two eff stone,特效,,,0,8,8,267549
+7639,7639,363_original_number,antharas att three eff sc,特效,,,0,8,8,789582
+7644,7644,363_original_number,antharas att four eff stone,特效,,,0,8,8,400959
+7648,7648,363_original_number,antharas att entry eff stone,附屬層,,,0,8,8,5681295
+7649,7649,363_original_number,antharas att entry eff stone sh,附屬層,,,0,8,8,606029
+7652,7652,363_original_number,antharas att escape eff stone,附屬層,,,0,8,8,5122965
+7653,7653,363_original_number,antharas att escape eff stone sh,附屬層,,,0,8,8,759200
+7655,7655,alias_only,swordof dwarf,商人,81291,5083,0,48,0,0
+7656,7656,alias_only,bowof dwarf,商人,81289,5087,0,48,0,0
+7657,7657,alias_only,axeof dwarf,商人,81288,5091,0,48,0,0
+7658,7658,alias_only,spearof dwarf,商人,81290,5129,0,48,0,0
+7659,7659,alias_only,ev toy hatchling hm,娃娃,92112,7604,0,56,0,0
+7660,7660,alias_only,ev toy hatchling hw,娃娃,92113,7609,0,56,0,0
+7661,7661,alias_only,ev toy hatchling w,娃娃,92111,7365,0,48,0,0
+7662,7662,alias_only,ev toy hatchling m,娃娃,92110,7369,0,48,0,0
+7684,7684,363_original_number,Fafurion creature A,怪物,97036 97047 97048,,0,40,40,844663
+7685,7685,363_original_number,Fafurion creature A sh,附屬層,,,0,40,40,433808
+7687,7687,363_original_number,Fafurion creature A breath sc,附屬層,,,0,8,8,12478
+7688,7688,363_original_number,Fafurion creature A walk sc,附屬層,,,0,8,8,7128
+7689,7689,363_original_number,Fafurion creature A damage sc,附屬層,,,0,8,8,28138
+7691,7691,363_original_number,Fafurion creature A dead sc,附屬層,,,0,8,8,386296
+7719,7719,363_original_number,tornado sc,怪物,97038,,0,27,27,536082
+7726,7726,363_original_number,lito ariorc two fly,特效,,,0,8,8,255911
+7736,7736,363_original_number,fafurion eruption a eff sh,附屬層,,,0,8,8,206184
+7738,7738,363_original_number,fafurion eruption a eff rock,特效,,,0,8,8,486594
+7745,7745,363_original_number,klain,怪物,97039,,0,48,48,1520502
+7746,7746,363_original_number,klain sh,附屬層,,,0,48,48,747469
+7747,7747,363_original_number,klain eff,附屬層,,,0,48,48,104925
+7762,7762,363_original_number,red dwarf,矮人NPC,81262 81263 81264 81265 81266 81267 81268 81269 81270 81271 81272,,0,24,24,93103
+7763,7763,363_original_number,red dwarf sh,附屬層,,,0,24,24,31905
+7764,7764,363_original_number,klachi,怪物,97040,,0,48,48,1011827
+7765,7765,363_original_number,klachi sh,附屬層,,,0,48,48,319794
+7766,7766,363_original_number,klachi eff,附屬層,,,0,48,48,43968
+7767,7767,363_original_number,Klachi att one eff sc,附屬層,,,0,8,8,40632
+7768,7768,363_original_number,Klachi att two eff sc,附屬層,,,0,8,8,123213
+7769,7769,363_original_number,Klachi att two eff fly sc,特效,,,0,8,8,17955
+7771,7771,363_original_number,fafurion icicle spell attack eff rock one sc,特效,,,0,1,1,100697
+7773,7773,363_original_number,fafurion icicle spell attack eff sh,附屬層,,,0,1,1,90602
+7780,7780,363_original_number,debuff water life,特效,,,0,1,1,127138
+7781,7781,363_original_number,debuff decay potion e,附屬層,,,0,1,1,150055
+7784,7784,363_original_number,krap a,怪物,97041,,0,64,64,3044903
+7785,7785,363_original_number,krap a shadow,附屬層,,,0,64,64,1006763
+7786,7786,363_original_number,krap b,怪物,97042,,0,64,64,3237864
+7787,7787,363_original_number,krap b shadow,附屬層,,,0,64,64,1087147
+7788,7788,363_original_number,krap c,怪物,97043,,0,64,64,3154019
+7789,7789,363_original_number,krap c shadow,附屬層,,,0,64,64,1024260
+7790,7790,363_original_number,krap eff sc,附屬層,,,0,64,64,200140
+7791,7791,363_original_number,krap att two front leg,特效,,,0,8,8,29796
+7794,7794,363_original_number,krap att two shadow,附屬層,,,0,8,8,10957
+7795,7795,363_original_number,krap att three fly eff mu,特效,,,0,8,8,15417
+7799,7799,363_original_number,krap att four crack,特效,,,0,1,1,354894
+7805,7805,363_original_number,Fafurion creature b,怪物,97037,,0,40,40,572922
+7807,7807,363_original_number,Fafurion creature b att sc,附屬層,,,0,8,8,468674
+7828,7828,363_original_number,fafurion shout spell attack eff front rock,附屬層,,,0,1,1,536606
+7829,7829,363_original_number,fafurion shout spell attack eff front sh,附屬層,,,0,1,1,34825
+7864,7864,182_partial_keep,elite fafurion one,怪物,97044,,18,128,128,63814189
+7865,7865,182_partial_keep,elite fafurion sh,附屬層,,,18,128,128,13184660
+7868,7868,182_partial_keep,low level helper,商人,81256 81257,1222,18,64,0,0
+7869,7869,182_partial_keep,elite fafurion two,怪物,97045,7864,18,128,0,0
+7870,7870,182_partial_keep,elite fafurion three,怪物,97046,7864,18,128,0,0
+7873,7873,182_already_have,fafurion summon,特效,,,18,8,8,2703905
+7874,7874,182_already_have,fafurion fit water eff sc,特效,,,18,8,8,25481886
+7875,7875,182_already_have,fafurion fit stone eff,特效,,,18,1,1,1393126
+7876,7876,182_already_have,fafurion fit stone eff sh,特效,,,18,1,1,876220
+7877,7877,182_already_have,fafurion spell breath eff,特效,,,64,8,8,889443
+7897,7897,182_already_have,fafurion disappear eff sc,特效,,,72,8,8,3693841
+7902,7902,182_already_have,fafurion tail eff sc,特效,,,64,8,8,490822
+7904,7904,182_already_have,cursed sael,商人,81292,5447,64,64,0,0
+7931,7931,363_original_number,fafurion neck eff sc,附屬層,,,0,8,8,212122
+7937,7937,182_already_have,lindvior soldier magic att two sc fly,特效,,,72,8,8,32412
+7944,7944,182_already_have,lindvior soldier att three fly,特效,,,72,8,8,39009
+7972,7972,182_partial_keep,knight of heaven fly eff su,特效,,,1,8,8,97724
+7977,7977,182_already_have,lindvior lightning sc,特效,,,1,1,1,425139
+7979,7979,182_partial_keep,lindvior small eruption sh,附屬層,,,1,8,8,170583
+7980,7980,182_partial_keep,lindvior small eruption rock,特效,,,1,8,8,229368
+7985,7985,182_already_have,lindvior eruption big eff rock front,特效,,,1,1,1,84831
+7987,7987,182_partial_keep,lindvior  magic arrow att e sc,特效,,,1,3,3,444106
+7993,7993,182_already_have,lindvior hold eff sc,特效,,,1,1,1,27696
+8007,8007,182_partial_keep,Lindvior Golem fly blue,特效,,,1,8,8,119992
+8008,8008,182_partial_keep,Lindvior Golem fly green,特效,,,1,8,8,103870
+8009,8009,182_partial_keep,Lindvior Golem fly red,特效,,,1,8,8,103895
+8010,8010,182_partial_keep,Lindvior Golem fly yellow,特效,,,1,8,8,140625
+8032,8032,182_already_have,Lindvior shout eff sc,特效,,,1,1,1,236606
+8050,8050,182_partial_keep,lindvior  magic arrow att f sc,特效,,7987,1,3,0,0
+8051,8051,182_partial_keep,lindvior  magic arrow att g sc,特效,,7987,1,3,0,0
+8077,8077,363_original_number,lindvior tornado,附屬層,,,0,1,1,18108
+8078,8078,363_original_number,lindvior tornado sc,附屬層,,,0,1,1,235772
+8079,8079,363_original_number,lindvior tornado mu,附屬層,,,0,1,1,296035
+8080,8080,363_original_number,lindvior tornado sh,附屬層,,,0,1,1,13176
+8084,8084,182_already_have,nerverous fox att two fly,特效,,,48,8,0,0
+8091,8091,182_already_have,great cloud elemental att two fly sc,特效,,,64,8,8,26396
+8121,8121,363_original_number,Lindvior rockdown,特效,,,0,1,1,85680
+8122,8122,363_original_number,Lindvior rockdown sh,附屬層,,,0,1,1,43048
+8162,8162,363_original_number,leaflet boy,商人,81307,,0,24,24,176928
+8163,8163,363_original_number,leaflet boy sh,附屬層,,,0,24,24,51056
+8171,8171,363_original_number,sema att three fly,特效,,,0,8,8,17811
+8179,8179,363_original_number,small phoenix att two sc,特效,,,0,1,1,18115
+8217,8217,363_original_number,celebrate fairy one,附屬層,,,0,56,56,503985
+8218,8218,363_original_number,celebrate fairy sh,附屬層,,,0,56,56,158275
+8219,8219,363_original_number,celebrate fairy att two eff,附屬層,,,0,8,8,142696
+8220,8220,363_original_number,celebrate fairy att three eff,附屬層,,,0,8,8,355736
+8224,8224,363_original_number,Cake Monster,怪物,81368,,0,56,56,1610370
+8225,8225,363_original_number,Cake Monster sh,附屬層,,,0,56,56,485479
+8227,8227,363_original_number,strawberry throw,特效,,,0,8,8,11284
+8237,8237,363_original_number,cakemonster att three eff,附屬層,,,0,8,8,320733
+8238,8238,363_original_number,cakemonster att three eff sh,附屬層,,,0,8,8,73983
+8321,8321,alias_only,celebrate fairy one,商人,81367,8217,0,56,0,0
+8489,8489,no_source,deathknight horse spelldir hit sc,特效,,,0,1,0,0
+8490,8490,no_source,valakas small eruption rock,特效,,,0,8,0,0
+8491,8491,no_source,valakas small eruption rock sh,附屬層,,,0,8,0,0
+8493,8493,no_source,valakas eruption big rock front,特效,,,0,1,0,0
+8495,8495,no_source,valakas big eruption sh,附屬層,,,0,1,0,0
+8537,8537,no_source,valakas fireball,附屬層,,,0,1,0,0
+8538,8538,no_source,valakas fireball target,特效,,,0,1,0,0
+8721,8721,363_original_number,gamma orange spell dir fly,特效,,,0,8,8,7397
+8771,8771,363_original_number,snow boy fly,特效,,,0,8,8,2584
+8904,8904,363_original_number,young helvine fly,特效,,,0,8,8,43387
+8916,8916,363_original_number,young gilian fly,特效,,,0,8,8,47608
+8975,8975,no_source,shield grab front,特效,,,0,1,0,0
+8984,8984,no_source,heavy slash,特效,,,0,1,0,0
+8985,8985,no_source,double break eff sc,特效,,,0,1,0,0
+8986,8986,no_source,critical break eff sc,特效,,,0,1,0,0
+8987,8987,363_original_number,venom slash sc,特效,,,0,1,1,38154
+8989,8989,363_original_number,cry of warrier,特效,,,0,1,1,34430
+9010,9010,no_source,counter wave dam,特效,,,0,1,0,0
+9015,9015,no_source,howl of swan dam sc,特效,,,0,1,0,0
+9018,9018,no_source,howl of leo dam,特效,,,0,1,0,0
+9221,9221,no_source,burning dagger,特效,,,0,1,0,0
+9222,9222,363_original_number,lightning arrow,特效,,,0,1,1,1490935
+9223,9223,no_source,Thorn of Giant Ant,特效,,,0,1,0,0
+9265,9265,no_source,pet haste,特效,,,0,1,0,0
+9271,9271,alias_only,disenchantment body l,特效,,6922,0,1,0,0
+9272,9272,363_original_number,burning body mu,特效,,,0,1,1,90564
+9360,9360,no_source,Soul of Typoon eff sc,特效,,,0,8,0,0
+9545,9545,363_original_number,bow of shaya fly,特效,,,0,8,8,103084
+9719,9719,alias_only,reduction armor a,特效,,4824,0,1,0,0
+9722,9722,alias_only,bounce attack a,特效,,4648,0,1,0,0
+9730,9730,alias_only,water life a,特效,,4401,0,1,0,0
+9731,9731,alias_only,bless of sea a,特效,,4401,0,1,0,0
+9743,9743,alias_only,wind shackle a,特效,,3932,0,1,0,0
+9744,9744,alias_only,slow hands a,特效,,3932,0,1,0,0
+9770,9770,alias_only,venom bleed a,特效,,2942,0,1,0,0
+9771,9771,alias_only,shadow armor a,特效,,2943,0,1,0,0
+9772,9772,alias_only,moving acceleratic a,特效,,2945,0,1,0,0
+9773,9773,alias_only,burning spirit a,特效,,2946,0,1,0,0
+9774,9774,alias_only,dark blind a,特效,,2947,0,1,0,0
+9775,9775,alias_only,venom resist a,特效,,2948,0,1,0,0
+9776,9776,alias_only,double beake sequela,特效,,2949,0,1,0,0
+9777,9777,alias_only,critical breake sequela,特效,,2949,0,1,0,0
+9778,9778,alias_only,uncanny dodge a,特效,,2950,0,1,0,0
+9779,9779,alias_only,shadow fang a,特效,,2951,0,1,0,0
+9782,9782,alias_only,dress mighty a,特效,,3909,0,8,0,0
+9783,9783,alias_only,dress dexterity a,特效,,3910,0,8,0,0
+9784,9784,alias_only,dress evasion a,特效,,3911,0,8,0,0
+9785,9785,alias_only,advance spirit a,特效,,3935,0,1,0,0
+9786,9786,alias_only,holy walk a,特效,,3936,0,1,0,0
+9787,9787,alias_only,berserks a,特效,,3943,0,8,0,0
+9789,9789,alias_only,efwa fall down a,特效,,4396,0,1,0,0
+9790,9790,alias_only,exotic vitalize a,特效,,4400,0,1,0,0
+9791,9791,alias_only,elemental fire a,特效,,4402,0,1,0,0
+9886,9886,no_source,magic bullet eff sc,特效,,,0,1,0,0
+9894,9894,alias_only,debuff decay potion e,特效,,7781,0,1,0,0
+9895,9895,no_source,flare bomb,特效,,,0,1,0,0
+9911,9911,no_source,blessing of land white sc,特效,,,0,1,0,0
+9913,9913,no_source,blessing of land blue sc,特效,,,0,1,0,0
+9915,9915,no_source,blessing of land yellow sc,特效,,,0,1,0,0
+10145,10145,363_original_number,sandwarm small eruption,特效,,,0,1,1,146154
+10147,10147,363_original_number,sandwarm big eruption,特效,,,0,1,1,622171
+10175,10175,no_source,hedgehog small eruption,特效,,,0,8,0,0
+10176,10176,no_source,hedgehog small eruption sh,附屬層,,,0,8,0,0
+10177,10177,no_source,hedgehog big eruption,特效,,,0,1,0,0
+10178,10178,no_source,hedgehog big eruption sh,附屬層,,,0,1,0,0
+10418,10418,alias_only,ressuction,特效,,3944,0,8,0,0
+10441,10441,alias_only,advance spirit a,特效,,3935,0,1,0,0
+10443,10443,alias_only,gm exotic vitalize,特效,,4400,0,1,0,0
+10508,10508,363_original_number,sample success a fly eff,特效,,,0,8,8,21317
+10514,10514,363_original_number,sample success c fly eff,特效,,,0,8,8,58012
+10537,10537,363_original_number,sample unknown boss organ fly eff sc,特效,,,0,8,8,68007
+10543,10543,363_original_number,sample unknown boss fatal target eff sc,特效,,,0,1,1,108759
+10568,10568,no_source,kappa fly,特效,,,0,8,0,0
+10584,10584,no_source,narikama hit sc,特效,,,0,1,0,0
+10603,10603,no_source,kamaitachi fly,特效,,,0,8,0,0
+10657,10657,no_source,ushioni fly,特效,,,0,8,0,0
+10658,10658,no_source,ushioni fly sh,附屬層,,,0,8,0,0
+10672,10672,no_source,nue fly sc,特效,,,0,8,0,0
+10682,10682,no_source,rokurokubi hairpin fly,特效,,,0,8,0,0
+10699,10699,363_original_number,shelob fly,特效,,,0,8,8,20606
+10701,10701,alias_only,counter magic,特效,,2174,0,1,0,0
+10702,10702,363_original_number,counter magic dam,特效,,,0,1,1,114658
+10708,10708,alias_only,area of silence dam,特效,,2241,0,1,0,0
+10711,10711,363_original_number,bounce attack,特效,,,0,1,1,31155
+10712,10712,363_original_number,bounce attack dam,特效,,,0,1,1,10755
+10777,10777,no_source,tamamo spell dir fly eff mu,特效,,,0,8,0,0
+10782,10782,no_source,asura fly,特效,,,0,8,0,0
+10783,10783,no_source,asura fly sh,附屬層,,,0,8,0,0
+10877,10877,alias_only,dragon knight fly eff,特效,,7288,0,8,0,0
+10895,10895,363_original_number,oren yeti small eruption,特效,,,0,1,1,92227
+10897,10897,363_original_number,oren yeti big eruption,特效,,,0,1,1,181338
+10952,10952,no_source,kyuubi spell dir eff sc,特效,,,0,8,0,0
+10953,10953,no_source,kyuubi spell dir eff mu,附屬層,,,0,8,0,0
+10963,10963,alias_only,target tornado,特效,,8077,0,1,0,0
