@@ -13,8 +13,10 @@
 
 - `map/dream-island-303/`：夢幻之島 map303 前端烘圖素材，2026-12-28 抽出。
   `map/303/` 182 客戶端全部 30 個 s32 區塊原檔 + `tile/` 區塊引用聯集
-  172 個 bank 從 182 `Tile.pak` 抽出的鬆散 `.til` + `manifest.json`。
-  511、1770、1853–1857 與 363 同號檔不同，用本目錄 182 版。詳見該目錄 README。
+  172 個 bank 鬆散 `.til` + `manifest.json`。**例外：1854/1857 182 無匹配版
+  （缺圖 12,101 筆），`tile/` 內已換 363 補充版（非 182，使用者定案 A），
+  182 原檔保留在 `tile-182-original/`；其餘 511、1770、1853、1855、1856
+  用本目錄 182 版。**詳見該目錄 README。
 
 ## 基本素材包 `basic/`
 - `basic/castle-master-crown/`：城主頭上銀白旋轉皇冠 182 原版圖資（Sprite.pak `crown.raw`，12 幀 16×12 RGB555，`crown-original-atlas.png` 透明圖集），2026-12-27 抽出。不是 GFX 1482/462，詳見該目錄 README。

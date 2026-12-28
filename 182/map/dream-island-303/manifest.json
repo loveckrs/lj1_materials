@@ -1,7 +1,7 @@
 {
  "map_id": 303,
  "name": "夢幻之島",
- "source": "182 client map/303 + Tile.pak (Tile.idx)",
+ "source": "182 client map/303 + Tile.pak (Tile.idx); tile/1854.til,1857.til are 363 supplement (see supplement_363)",
  "extracted": "2026-12-28",
  "chunk_count": 30,
  "tile_bank_count": 172,
@@ -2576,10 +2576,16 @@
   {
    "bank": 1854,
    "file": "1854.til",
-   "pak_entry": "1854.til",
-   "pak_offset": 212568882,
-   "size": 35497,
-   "sha256": "7f1c5195b2255f2b0be7e4c1fbbf5a63a09fbc3bfa77aa002fe1864f22cbbf1c"
+   "size": 92699,
+   "sha256": "6e4e3ce1a414619afcd98ae102c36a54c6690dd5af2af0ea6a409001ed583d9b",
+   "source": "363 supplement (non-182)",
+   "original_182": {
+    "size": 35497,
+    "sha256": "7f1c5195b2255f2b0be7e4c1fbbf5a63a09fbc3bfa77aa002fe1864f22cbbf1c",
+    "pak_entry": "1854.til",
+    "pak_offset": 212568882,
+    "preserved_at": "tile-182-original/1854.til"
+   }
   },
   {
    "bank": 1855,
@@ -2600,10 +2606,16 @@
   {
    "bank": 1857,
    "file": "1857.til",
-   "pak_entry": "1857.til",
-   "pak_offset": 212918856,
-   "size": 33507,
-   "sha256": "5f651b9d6aa4bfee4d491cb06a1b29877cddb7fa8c8e3973b4c2df65ede201b2"
+   "size": 74566,
+   "sha256": "58e430baad1bd468f1501bf28ca0411e67a2526cbf6e9e0d5fcbdd506d97a3a7",
+   "source": "363 supplement (non-182)",
+   "original_182": {
+    "size": 33507,
+    "sha256": "5f651b9d6aa4bfee4d491cb06a1b29877cddb7fa8c8e3973b4c2df65ede201b2",
+    "pak_entry": "1857.til",
+    "pak_offset": 212918856,
+    "preserved_at": "tile-182-original/1857.til"
+   }
   },
   {
    "bank": 1858,
@@ -2957,5 +2969,17 @@
    "size": 92557,
    "sha256": "c90f128775fb74819de72d9a329bfb3d132bc5f49f4f346fdfd4ff4f9ff0c797"
   }
- ]
+ ],
+ "supplement_363": {
+  "date": "2026-12-28",
+  "banks": [
+   1854,
+   1857
+  ],
+  "reason": "182 Tile.pak has no matching version: 182 1854=124 slices (81 nonempty), 1857=68 slices, but map303 L4 refs idx to 255, 12101 bad refs. 182 PC crashes entering map303. User chose option A 2026-12-28.",
+  "source_path": "363/map/tile/1854.til, 363/map/tile/1857.til (same materials repo)",
+  "placed_at": "tile/1854.til, tile/1857.til (ready to bake, do not swap again)",
+  "original_182_preserved_at": "tile-182-original/1854.til, tile-182-original/1857.til",
+  "verification": "363 both 256 slices, all decode nonempty; map303 refs 1854:6523 refs/184 unique idx 2-255, 1857:8935 refs/256 unique idx 0-255, bad refs 0 after supplement. 1854: all 72 nonempty 182 slices byte-identical in 363 version (strict superset). 1857: 182 68 slices are stone-floor set, unrelated; 363 version is shadow/leaf foreground set."
+ }
 }
