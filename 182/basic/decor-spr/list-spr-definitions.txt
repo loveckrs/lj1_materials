@@ -1,0 +1,39 @@
+# 182 list.spr 裝飾SPR缺圖4 GFX + 附屬層核對相關定義（Tile.pak list.spr原文，cp950轉utf8）
+# 來源 sha256 4cc4386958b15a137f06eddef6b73eb63dcd04cba4a65c583120531f00a94451
+
+#136  8       rune wall           0.sign(1 1,0.0:4) 102.type(4)
+#1544 1       board a             101.shadow(1545) 102.type(14)
+#1545 1       board a s           102.type(0)
+#1671 1       central_fountain s  102.type(0)
+
+# === 附屬層核對（1523/1631不繪製、噴泉層照舊、守護塔1672/1674）===
+#1522 1       street fire         3.fire(0 10,0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4) 105.cloth(1 1523) 102.type(0) 104.attr(8)
+#1523 1       street fire s       102.type(0) 104.attr(128)
+#1630 1       Streetligh_fire     3.fire(0 11,0.0:3 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3) 102.type(0) 104.attr(8) 105.clothes(1 1631)
+#1631 1       Streetligh_fire s   102.type(0) 104.attr(128)
+#1670 1       central_fountain    3.animation(0 10,0.9:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4) 101.shadow(1671) 102.type(0)
+#1702 1       H fountain_w        3.animation(0 11,0.10:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4) 102.type(0) 105.clothes(2 1703 1704)
+#1703 1       H fountain_w m      3.animation(0 11,0.10:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4) 104.attr(128)
+#1704 1       H fountain_w s      3.animation(0 11,0.10:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4) 104.attr(8)
+#2503 	1	fountain d aden 
+	3.animation(0 10,0.9:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4)
+	105.clothes(2 2624 2625)
+	102.type(0)
+#2504 	1	fountain c aden 
+	3.animation(0 10,0.9:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4) 
+	105.clothes(2 2626 2627)
+	102.type(0)
+#2624 	1	fountain d aden e one
+	104.attr(128)
+	102.type(0)
+#2625 	1	fountain d aden e two
+	104.attr(8)
+	102.type(0)
+#2626 	1	fountain c aden e one
+	104.attr(128)
+	102.type(0)
+#2627 	1	fountain c aden e two
+	104.attr(8)
+	102.type(0)
+#1672 1       obelisk             32.stateone(0 1,0.0:4) 33.statetwo(0 1,0.1:4) 34.statethree(0 1,0.2:4) 35.statefour(0 17,0.19:4]1673 0.3:4[469 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4) 101.shadow(1674) 102.type(11)
+#1674 1       obelisk s           102.type(0)

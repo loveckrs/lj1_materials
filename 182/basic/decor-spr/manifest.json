@@ -1,0 +1,95 @@
+{
+ "title": "182 裝飾SPR缺圖補齊原圖（136/1544/1545/1671）",
+ "date": "2026-12-28",
+ "source": {
+  "client": "182 客戶端 Sprite.pak / Sprite.idx（明文 idx：首 dword 筆數 + 每筆 28 bytes offset/name20/size）",
+  "definitions": "182 Tile.pak 內 list.spr offset 213006881 size 4402531 sha256 4cc4386958b15a137f06eddef6b73eb63dcd04cba4a65c583120531f00a94451（13999 筆）",
+  "note": "全部182原圖，未混363；前端回報仍缺這4個，查證後182 pak內皆有檔，1671是無後綴舊命名、136只有4/6兩parts"
+ },
+ "totals": {
+  "gfx": 4,
+  "spr_files": 5,
+  "alias_files": 1,
+  "total_bytes": 52789
+ },
+ "entries": [
+  {
+   "gfx": 136,
+   "role": "主圖",
+   "note": "rune wall，list.spr 宣告8 parts，182 Sprite.pak 只有136-4.SPR與136-6.SPR兩檔，其餘parts原版即無檔，不要拿363補、不要自己生成",
+   "definition": "#136  8       rune wall           0.sign(1 1,0.0:4) 102.type(4)",
+   "images": [
+    {
+     "file": "spr/136-4.spr",
+     "pak_entry": "136-4.SPR",
+     "size": 1332,
+     "sha256": "db7f05a8704330c5b3877582cfb45987371c8c524cad371276e41a85b910a34f",
+     "pak_offset": 105246301
+    },
+    {
+     "file": "spr/136-6.spr",
+     "pak_entry": "136-6.SPR",
+     "size": 1490,
+     "sha256": "f5edb2b295dc781d08af8980c1cf179d88727e824b9941e262288786e20198cd",
+     "pak_offset": 105247633
+    }
+   ],
+   "source": "182 Sprite.pak"
+  },
+  {
+   "gfx": 1544,
+   "role": "主圖",
+   "note": "board a 佈告欄，shadow=1545，type(14)，無動作靜態",
+   "definition": "#1544 1       board a             101.shadow(1545) 102.type(14)",
+   "images": [
+    {
+     "file": "spr/1544-0.spr",
+     "pak_entry": "1544-0.SPR",
+     "size": 2482,
+     "sha256": "e75e9c955c6603787e2cae0ff40f9af27aaa6b117081e60a96bbcb6c29845804",
+     "pak_offset": 120389360
+    }
+   ],
+   "source": "182 Sprite.pak"
+  },
+  {
+   "gfx": 1545,
+   "role": "附屬層 shadow",
+   "note": "board a s，1544的影子，type(0)，無動作靜態",
+   "definition": "#1545 1       board a s           102.type(0)",
+   "images": [
+    {
+     "file": "spr/1545-0.spr",
+     "pak_entry": "1545-0.SPR",
+     "size": 482,
+     "sha256": "a9dd67a34c475407d35db8b20843c324ab7c1cba182efc26eeffd55f5bd831f0",
+     "pak_offset": 120391842
+    }
+   ],
+   "source": "182 Sprite.pak"
+  },
+  {
+   "gfx": 1671,
+   "role": "附屬層 shadow",
+   "note": "central_fountain s，1670海音中央噴泉的影子，type(0)，無動作靜態。182 pak內只有無後綴舊命名1671.SPR、沒有1671-0.SPR（1670/1672/1674兩種命名都有），前端以-0命名掃描會誤判缺圖；另附同內容別名檔1671-0.spr供管線直接取用",
+   "definition": "#1671 1       central_fountain s  102.type(0)",
+   "images": [
+    {
+     "file": "spr/1671.spr",
+     "pak_entry": "1671.SPR",
+     "size": 47003,
+     "sha256": "0bef5cb08d6f39b03cb2bfd190d238eacc4fb81b8d4cf640991e633584bd5ad2",
+     "pak_offset": 217353084,
+     "alias_file": "spr/1671-0.spr",
+     "alias_note": "與原檔逐byte相同，僅供以<gfX>-0.spr命名的前端管線取用"
+    }
+   ],
+   "source": "182 Sprite.pak"
+  }
+ ],
+ "attachment_verification": {
+  "1523_1631": "1523=1522 street fire的cloth、1631=1630 Streetligh_fire的clothes，list.spr皆只有type(0)+attr(128)、無動作定義。前端回報僅展示原素材、遊戲中不繪製；但本地既有交辦列為必查附屬層，attr128在內嵌SPR與龍蠅/火炎蛋影子有實際繪製例子，「attr128原版不繪製」無證據。前端不繪製先當現行實作狀態、不要當原版規格，待PC分層對照或逆向attr分支定案",
+  "fountain": "噴泉附屬層照舊：2503 clothes 2624(attr128)+2625(attr8)、2504 clothes 2626(attr128)+2627(attr8)、1702 clothes 1703(attr128)+1704(attr8)，水花與影子（1671/1715/1716/1717等shadow）照前端現行方式，不要因1523/1631不繪製就一併拿掉噴泉層",
+  "related_definitions_file": "list-spr-definitions.txt"
+ }
+}
