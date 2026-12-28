@@ -38,15 +38,22 @@
    "2785": 18092,
    "2788": 18093,
    "2789": 18094,
-   "2803": 18095,
-   "2804": 18096,
-   "2805": 18097,
-   "2806": 18098
+   "2803": 22006,
+   "2804": 22007,
+   "2805": 22015,
+   "2806": 22016
   },
   "source_files": 21065,
   "source_bytes": 751613078
  },
  "note": "source_files are existing files in this repo under 363/basic/sprites/; not duplicated. Frontend baker reads manifest, bakes assigned_gfx IDs.",
+ "gfx_collision_22000_22022": {
+  "status": "REGISTERED_NOT_BAKED",
+  "mapping_file": "mapping-22000-22022.csv",
+  "registered": "2026-12-29",
+  "note": "23 collision GFX (363 old 2760-2808 range vs 182 floating-damage 2760-2809/2810 and player/merchant numbers) registered as 22000-22022. Not baked into basic pack yet; backend apply not run. Zombie king 2803/2804/2805/2806 supersedes earlier 18095/18096/18097/18098 arrangement in this manifest (gfx[] assigned_gfx, mapping.csv, templates-363-only.csv, list-spr-definitions.txt all updated to 22006/22007/22015/22016); do not bake 18095-18098 as zombie king. The other 19 old GFX are not gfx[] entries of this 363-only expansion (182-existing templates/skills/source-only); bake them from mapping-22000-22022.csv with 363 source sprites under 363/basic/sprites/. 2786/2796 dark-elf player and 2794 merchant numbers must not be globally remapped; 22017-22022 are source-only pixel numbers.",
+  "supersedes": {"18095": 22006, "18096": 22007, "18097": 22015, "18098": 22016}
+ },
  "gfx": [
   {
    "gfx_363": 10,
@@ -10248,7 +10255,7 @@
   },
   {
    "gfx_363": 2803,
-   "assigned_gfx": 18095,
+   "assigned_gfx": 22006,
    "status": "conflict_remap",
    "name_363": "zombie king",
    "categories": [
@@ -10329,7 +10336,7 @@
   },
   {
    "gfx_363": 2804,
-   "assigned_gfx": 18096,
+   "assigned_gfx": 22007,
    "status": "conflict_remap",
    "name_363": "zombie king s",
    "categories": [
@@ -10397,7 +10404,7 @@
   },
   {
    "gfx_363": 2805,
-   "assigned_gfx": 18097,
+   "assigned_gfx": 22015,
    "status": "conflict_remap",
    "name_363": "zombie king e screen",
    "categories": [
@@ -10418,7 +10425,7 @@
   },
   {
    "gfx_363": 2806,
-   "assigned_gfx": 18098,
+   "assigned_gfx": 22016,
    "status": "conflict_remap",
    "name_363": "zombie king e multi first",
    "categories": [

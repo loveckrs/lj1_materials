@@ -1,0 +1,24 @@
+new_gfx,old_gfx_363,target,template_or_skill_ids,purpose,status
+22000,2763,npc.gfxid,81044,炎魔僕人本體,REGISTERED_NOT_BAKED
+22001,2764,shadow/attached,,炎魔僕人影子,REGISTERED_NOT_BAKED
+22002,2771,npc.gfxid,45562,鎧甲守護神本體,REGISTERED_NOT_BAKED
+22003,2772,shadow/attached,,鎧甲守護神影子,REGISTERED_NOT_BAKED
+22004,2773,npc.gfxid,45547 45586,幻象眼魔/小幻象眼魔本體,REGISTERED_NOT_BAKED
+22005,2774,shadow/attached,,幻象眼魔影子,REGISTERED_NOT_BAKED
+22006,2803,npc.gfxid,45589 45650,恐怖的殭屍王/殭屍王本體,REGISTERED_NOT_BAKED
+22007,2804,shadow/attached,,殭屍王影子,REGISTERED_NOT_BAKED
+22008,2807,npc.gfxid,45513 45581,潔尼斯女王/傲慢的潔尼斯女王本體,REGISTERED_NOT_BAKED
+22009,2808,shadow/attached,,潔尼斯女王影子,REGISTERED_NOT_BAKED
+22010,2760,skills.castgfx,10006,吸血鬼施法覆疊 (2757/4104引用; skill10006名稱標沒用到),REGISTERED_NOT_BAKED
+22011,2761,skills.castgfx,10007,吸血鬼死亡覆疊 (2757/4104引用; skill10007名稱標沒用到),REGISTERED_NOT_BAKED
+22012,2762,attached/overlay,,吸血鬼覆疊第三層 (2757/4104引用),REGISTERED_NOT_BAKED
+22013,2775,skills.castgfx,10001,幻象眼魔光效 (幻象光線),REGISTERED_NOT_BAKED
+22014,2798,attached/overlay,,眼魔第二光效,REGISTERED_NOT_BAKED
+22015,2805,attached/overlay,,殭屍王 screen 光效,REGISTERED_NOT_BAKED
+22016,2806,skills.castgfx,10000,殭屍王 multiply 光效 (腐蝕之血),REGISTERED_NOT_BAKED
+22017,2786,source-only,,5861 source 像素 (勿改黑妖玩家2786),REGISTERED_NOT_BAKED
+22018,2787,source-only shadow,,5861 source 影,REGISTERED_NOT_BAKED
+22019,2794,source-only,,2907 source 像素 (勿改182商人/傳送師2794共14範本),REGISTERED_NOT_BAKED
+22020,2795,source-only shadow,,2907 source 影,REGISTERED_NOT_BAKED
+22021,2796,source-only,,5862 source 像素 (勿改黑妖玩家2796),REGISTERED_NOT_BAKED
+22022,2797,source-only shadow,,5862 source 影,REGISTERED_NOT_BAKED

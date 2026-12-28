@@ -238,10 +238,10 @@ gfx_363,assigned_gfx,status,name_363,categories,template_ids,alias_target,parts_
 2750,2750,182_already_have,spirit of earth boss rockdown,特效,,,1,1,1,23752
 2753,2753,363_original_number,spirit of fire boss boom,特效,,,0,1,1,93280
 2754,2754,363_original_number,spirit of earth boss rockdown s,附屬層,,,0,1,1,11877
-2803,18095,conflict_remap,zombie king,怪物,46035,,1,48,48,1722746
-2804,18096,conflict_remap,zombie king s,附屬層,,,1,48,48,1585060
-2805,18097,conflict_remap,zombie king e screen,附屬層,,,1,1,1,10826
-2806,18098,conflict_remap,zombie king e multi first,附屬層,,,1,1,1,43357
+2803,22006,conflict_remap,zombie king,怪物,46035,,1,48,48,1722746
+2804,22007,conflict_remap,zombie king s,附屬層,,,1,48,48,1585060
+2805,22015,conflict_remap,zombie king e screen,附屬層,,,1,1,1,10826
+2806,22016,conflict_remap,zombie king e multi first,附屬層,,,1,1,1,43357
 2811,2811,363_original_number,darkelf mand,商人,71195,,0,24,24,215163
 2812,2812,363_original_number,darkelf mand s,附屬層,,,0,24,24,51240
 2818,2818,363_original_number,zombie king e multi second,附屬層,,,0,8,8,118363

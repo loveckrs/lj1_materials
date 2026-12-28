@@ -38,4 +38,4 @@
 - `index/`：各 pak 的 .idx 索引原檔（重新打包/核對用）
 - `full-manifest.json`：全抽取各分類檔案數/大小、未進 git 的程式檔清單與雜湊
 - `manifest.json`：先前特效子集逐 gfx 清單
-- `docs/`：交辦文＋缺特效／缺圖示清單（抽取當時紀錄）
+- `docs/`：交辦文＋缺特效／缺圖示清單；2026-12-29 新增 363 源檔缺失 72 檔與 286 重複衝突權威查證（`給前端AI-363源檔缺失72與286重複權威查證.md`＋`source-frame-issues-verified.csv`＋`source-duplicate-conflicts-verified.csv`）
