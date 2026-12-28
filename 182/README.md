@@ -11,6 +11,11 @@
   - 地面層主要 bank 667/668，L2 裝飾 667/668/670/671，L4 前景（岩石／枯樹／熔岩邊）620/653/654/656/657/658/673/687。
   - 其中 661、667、668、669、670、671、672 與 `363/map/tile/` 同號檔位元組不同，火龍窟重烘請用本目錄 182 版，不要拿 363 版替代；其餘同號檔與 363 相同。
 
+- `map/dream-island-303/`：夢幻之島 map303 前端烘圖素材，2026-12-28 抽出。
+  `map/303/` 182 客戶端全部 30 個 s32 區塊原檔 + `tile/` 區塊引用聯集
+  172 個 bank 從 182 `Tile.pak` 抽出的鬆散 `.til` + `manifest.json`。
+  511、1770、1853–1857 與 363 同號檔不同，用本目錄 182 版。詳見該目錄 README。
+
 ## 基本素材包 `basic/`
 - `basic/castle-master-crown/`：城主頭上銀白旋轉皇冠 182 原版圖資（Sprite.pak `crown.raw`，12 幀 16×12 RGB555，`crown-original-atlas.png` 透明圖集），2026-12-27 抽出。不是 GFX 1482/462，詳見該目錄 README。
 - `basic/map-embedded-spr/`：地圖 s32 chunk 內嵌場景 SPR 182 原圖，173 GFX（3189 筆物件、34 地圖，排除 tempseg）+ 14 附屬層，`spr/` 原始 .spr + `manifest.json` + `list-spr-definitions.txt` + `objects-summary.json`，2026-12-27 抽出。水面僅噴泉 3 種、冰內嵌 0 筆、9 GFX 182 無圖（`x` 占位與 fish play），詳見該目錄 README。
