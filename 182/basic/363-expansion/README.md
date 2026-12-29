@@ -27,6 +27,18 @@
   原圖路徑、alias 目標；246 種有直接原圖、33 種 alias 目標全有，
   無一缺源（附屬層僅 5292 為 363 原版缺檔，登記不畫）。
   proposed_gfx 22000 段須與後端 apply 同發布節點才啟用。
+- `skill-fx-119-manifest.json`／`skill-fx-119.csv`／
+  `skill-fx-119-definitions.txt`：手機素材包技能 GFX 缺登記
+  119 種（主 77＋第二段 43，5410 重複；怪物/Boss 特攻為主，
+  如鐮刀死神 3396、冰裂術 3685、三龍炮 4156/4163/4166、
+  熊貓臉 6317）＋附屬層遞迴 54 種，共 173 GFX（2026-12-29
+  核對）。182/363 list.spr 定義 173/173 全有、182 Sprite.pak
+  原圖 0/173、363 原圖 173/173 全有（953 檔、約 51MB，
+  已在本 repo `363/basic/sprites/`，不重複複製）。原號烘入，
+  無改號、無 alias、無缺源。其中 51 種不在本包 `manifest.json`、
+  53 種定義不在 `list-spr-definitions.txt`，前端烘包必須連
+  本份一起讀並登記 catalog，否則這批特攻仍播不出來。
+  attr8=screen（83 種）、attr128=multiply（12 種），照一般分派。
 
 ## 編排規則
 - `363_original_number` 909 種：182 無圖、363 有圖，原號補入。

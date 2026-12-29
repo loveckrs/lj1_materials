@@ -1,0 +1,6219 @@
+{
+ "generated": "2026-12-29",
+ "scope": "手機素材包技能 GFX 缺登記 119（主 77＋第二段 43，5410 重複）＋附屬層遞迴 54，共 173 GFX；怪物/Boss 特攻為主",
+ "note": "182/363 list.spr 定義 173/173 全有；182 Sprite.pak 原圖 0/173（全缺）；363 原圖 173/173 全有且已在本 repo 363/basic/sprites/，不重複複製。原號烘入即可，無改號、無 alias。前端 catalog 沒登記是缺口：119 中 51 種不在 363-expansion manifest.json、53 種定義不在 list-spr-definitions.txt，烘包必須連本檔一起讀。attr8=screen、attr128=multiply，照 attr8 交辦一般分派。",
+ "counts": {
+  "queue_unique": 119,
+  "main": 77,
+  "second": 43,
+  "overlap": [
+   5410
+  ],
+  "attached": 54,
+  "total_gfx": 173,
+  "not_in_expansion_manifest": 51,
+  "def_not_in_expansion_definitions": 53,
+  "spr182": 0,
+  "no_source": 0
+ },
+ "gfx": [
+  {
+   "gfx": 2754,
+   "role": "attached",
+   "name_363": "spirit of earth boss rockdown s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/2754-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 11877,
+   "definition_363": "#2754 1\tspirit of earth boss rockdown s\n\t102.type(0)"
+  },
+  {
+   "gfx": 2819,
+   "role": "main",
+   "name_363": "zenith queen spell e venom",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10032,
+     "zenith queen spell e venom 沒用到"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/2819-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 18689,
+   "definition_363": "#2819 1\tzenith queen spell e venom\n\t0.spell(0 13,0.12:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 3363,
+   "role": "main",
+   "name_363": "dark elementalist e multi",
+   "parts_header_363": 8,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10043,
+     "黑暗精靈使-邪靈之氣"
+    ],
+    [
+     12016,
+     "黑暗精靈使-邪靈之氣"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3363-0.spr",
+    "363/basic/sprites/main/3363-1.spr",
+    "363/basic/sprites/main/3363-2.spr",
+    "363/basic/sprites/main/3363-3.spr",
+    "363/basic/sprites/main/3363-4.spr",
+    "363/basic/sprites/main/3363-5.spr",
+    "363/basic/sprites/main/3363-6.spr",
+    "363/basic/sprites/main/3363-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1651408,
+   "definition_363": "#3363 8  dark elementalist e multi\n\t0.effect(1 14,0.13:4 0.0:4[1089 0.1:4 0.2:3 0.3:2 0.4:2 0.5:3 0.6:2 0.7:4 0.8:4! 0.9:4 0.10:4 0.11:5 0.12:5)\n\t104.attr(128)"
+  },
+  {
+   "gfx": 3396,
+   "role": "main",
+   "name_363": "super grimreaper sickle e screen",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 3397
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10062,
+     "鐮刀死神-鎌刀劍氣斬"
+    ],
+    [
+     12112,
+     "鐮刀死神-鎌刀劍氣斬"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3396-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 23552,
+   "definition_363": "#3396 1 super grimreaper sickle e screen\n\t0.effect(0 4,0.3:1 0.0:1[1183 0.1:1 0.2:1)\n\t104.attr(8)\n\t109.effect(5 3397)"
+  },
+  {
+   "gfx": 3397,
+   "role": "+second",
+   "name_363": "super grimreaper hit e screen",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 6,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3397-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 143277,
+   "definition_363": "#3397 1 super grimreaper hit e screen\n\t0.effect(0 14,0.13:3 0.0:3 0.1:2[1184 0.2:1 0.3:2 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3)\n\t104.attr(8)\n\t109.effect(6 -1)"
+  },
+  {
+   "gfx": 3401,
+   "role": "+second",
+   "name_363": "dire bat ll e screen",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3401-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 15829,
+   "definition_363": "#3401 1 dire bat ll e screen\n\t0.effect(0 6,0.5:4 0.0:4 0.1:4[1179 0.2:4 0.3:4 0.4:4)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 3417,
+   "role": "main",
+   "name_363": "dire bat l e screen",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 3401
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10045,
+     "魔蝙蝠-超音波"
+    ],
+    [
+     12008,
+     "魔蝙蝠-超音波"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3417-0.spr",
+    "363/basic/sprites/main/3417-1.spr",
+    "363/basic/sprites/main/3417-2.spr",
+    "363/basic/sprites/main/3417-3.spr",
+    "363/basic/sprites/main/3417-4.spr",
+    "363/basic/sprites/main/3417-5.spr",
+    "363/basic/sprites/main/3417-6.spr",
+    "363/basic/sprites/main/3417-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 96094,
+   "definition_363": "#3417 8 dire bat l e screen\n\t0.effect(1 12,0.11:4 0.0:4 0.1:4 0.2:4 0.3:4[1178 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)\n\t104.attr(8)\n\t109.effect(5 3401)"
+  },
+  {
+   "gfx": 3572,
+   "role": "main",
+   "name_363": "deep flower attack",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    3573
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    3573
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20152,
+     "深淵之花-觸手攻擊"
+    ],
+    [
+     12019,
+     "深淵之花-觸手攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3572-0.spr",
+    "363/basic/sprites/main/3572-4.spr"
+   ],
+   "source_file_count": 2,
+   "source_bytes": 13454,
+   "definition_363": "#3572 1 deep flower attack\n\t0.animation(0 10,0.9:4 0.0:5[1233 0.1:7! 0.2:6 0.3:5 0.4:5 0.5:5 0.6:5 0.7:5 0.8:4)\n\t101.shadow(3573)\n\t102.type(0)\n\t109.effect(1 -1)"
+  },
+  {
+   "gfx": 3573,
+   "role": "attached",
+   "name_363": "deep flower attack s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3573-0.spr",
+    "363/basic/sprites/main/3573-4.spr"
+   ],
+   "source_file_count": 2,
+   "source_bytes": 2022,
+   "definition_363": "#3573 1 deep flower attack s\n\t102.type(0)"
+  },
+  {
+   "gfx": 3584,
+   "role": "main",
+   "name_363": "mole rock",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 9,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    3595
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    3595
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20156,
+     "鼴鼠-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3584-0.spr",
+    "363/basic/sprites/main/3584-1.spr",
+    "363/basic/sprites/main/3584-2.spr",
+    "363/basic/sprites/main/3584-3.spr",
+    "363/basic/sprites/main/3584-4.spr",
+    "363/basic/sprites/main/3584-5.spr",
+    "363/basic/sprites/main/3584-6.spr",
+    "363/basic/sprites/main/3584-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 5892,
+   "definition_363": "#3584 1 mole rock\n\t0.animation(0 1,0.0:4)\n\t101.shadow(3595)\n\t102.type(9)\n\t109.effect(3 -1)"
+  },
+  {
+   "gfx": 3595,
+   "role": "attached",
+   "name_363": "mole rock s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3595-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 165,
+   "definition_363": "#3595 1 mole rock s\n\t102.type(0)"
+  },
+  {
+   "gfx": 3685,
+   "role": "main",
+   "name_363": "ice eruption",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 7,
+     "target": 3687
+    }
+   ],
+   "shadow": [
+    3686
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    3686
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10035,
+     "冰裂術"
+    ],
+    [
+     12118,
+     "蕾雅-冰裂術"
+    ],
+    [
+     13009,
+     "變形怪首領-冰裂術"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3685-0.spr",
+    "363/basic/sprites/main/3685-1.spr",
+    "363/basic/sprites/main/3685-2.spr",
+    "363/basic/sprites/main/3685-3.spr",
+    "363/basic/sprites/main/3685-4.spr",
+    "363/basic/sprites/main/3685-5.spr",
+    "363/basic/sprites/main/3685-6.spr",
+    "363/basic/sprites/main/3685-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 228702,
+   "definition_363": "#3685 8 ice eruption\n\t0.animation(1 13,0.12:2 0.0:3 0.1:3[1271 0.2:6! 0.3:5 0.4:6 0.5:7 0.6:8 0.7:8 0.8:9 0.9:9 0.10:10 0.11:10)\n\t101.shadow(3686)\n\t104.type(8)\n\t109.effect(7 3687)"
+  },
+  {
+   "gfx": 3686,
+   "role": "attached",
+   "name_363": "ice eruption s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3686-0.spr",
+    "363/basic/sprites/main/3686-1.spr",
+    "363/basic/sprites/main/3686-2.spr",
+    "363/basic/sprites/main/3686-3.spr",
+    "363/basic/sprites/main/3686-4.spr",
+    "363/basic/sprites/main/3686-5.spr",
+    "363/basic/sprites/main/3686-6.spr",
+    "363/basic/sprites/main/3686-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 59151,
+   "definition_363": "#3686 8 ice eruption s\n\t102.type(0)"
+  },
+  {
+   "gfx": 3687,
+   "role": "+second",
+   "name_363": "ice and eruption",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 6,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    3688
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    3688
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3687-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 47170,
+   "definition_363": "#3687 1 ice and eruption\n\t0.animation(0 12,0.11:2 0.0:2 0.1:3[1272 0.2:6! 0.3:4 0.4:4 0.5:4 0.6:5 0.7:6 0.8:7 0.9:8 0.10:9)\n\t101.shadow(3688)\n\t104.type(8)\n\t109.effect(6 -1)"
+  },
+  {
+   "gfx": 3688,
+   "role": "attached",
+   "name_363": "ice and eruption s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3688-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 10802,
+   "definition_363": "#3688 1 ice and eruption s\n\t102.type(0)"
+  },
+  {
+   "gfx": 3700,
+   "role": "main",
+   "name_363": "black wizard attack e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10044,
+     "(範圍魔法)沒用到"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3700-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 10661,
+   "definition_363": "#3700 1 black wizard attack e\n\t0.effect(0 11,0.10:4 0.0:4 0.1:4 0.2:4[1280 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)\n\t102.type(0)\n\t104.attr(128)\n\t109.effect(1 -1)"
+  },
+  {
+   "gfx": 3704,
+   "role": "+second",
+   "name_363": "cone of cold ii bomb",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3704-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 61872,
+   "definition_363": "#3704 1 cone of cold ii bomb\n\t0.animation(0 10,0.9:4 0.0:2 0.1:2[1281 0.2:3 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+  },
+  {
+   "gfx": 3705,
+   "role": "main",
+   "name_363": "cone of cold ii shooting",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": 3704
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20113,
+     "闇黑法師-極寒冰錐"
+    ],
+    [
+     20270,
+     "黑法師-極寒冰錐"
+    ],
+    [
+     12033,
+     "黑法師-極寒冰錐"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3705-0.spr",
+    "363/basic/sprites/main/3705-1.spr",
+    "363/basic/sprites/main/3705-2.spr",
+    "363/basic/sprites/main/3705-3.spr",
+    "363/basic/sprites/main/3705-4.spr",
+    "363/basic/sprites/main/3705-5.spr",
+    "363/basic/sprites/main/3705-6.spr",
+    "363/basic/sprites/main/3705-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 61812,
+   "definition_363": "#3705 8 cone of cold ii shooting\n\t0.animation(1 3,0.2:1<1282 0.0:1 0.1:1)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(3 3704)"
+  },
+  {
+   "gfx": 3762,
+   "role": "main",
+   "name_363": "darkelf forester ii attack",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    3763
+   ],
+   "cloth": [
+    3764
+   ],
+   "overlay": [],
+   "attached": [
+    3763,
+    3764
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20112,
+     "闇黑棲林者-突刺術"
+    ],
+    [
+     12028,
+     "黑暗棲林者-突刺術"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/3762-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 2285,
+   "definition_363": "#3762 1 darkelf forester ii attack\n\t0.animation(0 6,0.10:4 0.5:4<1323! 0.6:4 0.7:4 0.8:4 0.9:4)\n\t101.shadow(3763)\n\t102.type(0)\n\t105.clothes(1 3764)\n\t109.effect(1 -1)"
+  },
+  {
+   "gfx": 3763,
+   "role": "attached",
+   "name_363": "darkelf forester attack s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3763-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 1019,
+   "definition_363": "#3763 1 darkelf forester attack s\n\t102.type(0)"
+  },
+  {
+   "gfx": 3764,
+   "role": "attached",
+   "name_363": "darkelf forester attack e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/3764-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 5699,
+   "definition_363": "#3764 1 darkelf forester attack e\n\t102.type(0)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4026,
+   "role": "main",
+   "name_363": "abyss flame attack e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": 4027
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     20093,
+     "深淵火靈-暴炎火球"
+    ],
+    [
+     12083,
+     "深淵火靈-暴炎火球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4026-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 9633,
+   "definition_363": "#4026 1\tabyss flame attack e\n\t0.fireball(0 3,0.2:4 0.0:4[969 0.1:4)\n\t104.attr(8)\n\t109.effect(3 4027)"
+  },
+  {
+   "gfx": 4027,
+   "role": "+second",
+   "name_363": "abyss flame attack e boom",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4027-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 87273,
+   "definition_363": "#4027 1\tabyss flame attack e boom\n\t0.boom(0 6,0.5:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4031,
+   "role": "main",
+   "name_363": "abyss ground rockdown",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    2754
+   ],
+   "cloth": [
+    4032
+   ],
+   "overlay": [],
+   "attached": [
+    2754,
+    4032
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     20091,
+     "深淵地靈-巨石之擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4031-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 23752,
+   "definition_363": "#4031 1\tabyss ground rockdown\n\t0.rockdown(0 11,0.10:4 0.0:4[965 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)\n\t101.shadow(2754)\n\t105.clothes(1 4032)\n\t109.effect(1 -1)"
+  },
+  {
+   "gfx": 4032,
+   "role": "attached",
+   "name_363": "abyss ground rockdown effect",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4032-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 124666,
+   "definition_363": "#4032 1\tabyss ground rockdown effect\n\t102.type(0)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4081,
+   "role": "main",
+   "name_363": "blue tale laser fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4082
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20153,
+     "藍尾蜥蜴-雷射光線"
+    ],
+    [
+     12013,
+     "藍尾蜥蜴-雷射光線"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4081-0.spr",
+    "363/basic/sprites/main/4081-1.spr",
+    "363/basic/sprites/main/4081-2.spr",
+    "363/basic/sprites/main/4081-3.spr",
+    "363/basic/sprites/main/4081-4.spr",
+    "363/basic/sprites/main/4081-5.spr",
+    "363/basic/sprites/main/4081-6.spr",
+    "363/basic/sprites/main/4081-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 18771,
+   "definition_363": "#4081 8 blue tale laser fly\n\t0.animation(1 2,0.1:4 0.0:4)\n\t104.attr(8)\n\t109.effect(5 4082)"
+  },
+  {
+   "gfx": 4082,
+   "role": "+second",
+   "name_363": "blue tale laser hit",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 6,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4082-0.spr",
+    "363/basic/sprites/main/4082-1.spr",
+    "363/basic/sprites/main/4082-2.spr",
+    "363/basic/sprites/main/4082-3.spr",
+    "363/basic/sprites/main/4082-4.spr",
+    "363/basic/sprites/main/4082-5.spr",
+    "363/basic/sprites/main/4082-6.spr",
+    "363/basic/sprites/main/4082-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 73742,
+   "definition_363": "#4082 8 blue tale laser hit\n\t0.animation(1 4,0.3:4 0.0:4<1488 0.1:4 0.2:4)\n\t104.attr(8)\n\t109.effect(6 -1)"
+  },
+  {
+   "gfx": 4156,
+   "role": "main",
+   "name_363": "antaras effect fly",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4159
+    }
+   ],
+   "shadow": [],
+   "cloth": [
+    4157
+   ],
+   "overlay": [],
+   "attached": [
+    4157
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10027,
+     "安塔瑞斯-巨岩炮"
+    ],
+    [
+     12123,
+     "安塔瑞斯-巨岩炮"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4156-0.spr",
+    "363/basic/sprites/main/4156-1.spr",
+    "363/basic/sprites/main/4156-2.spr",
+    "363/basic/sprites/main/4156-3.spr",
+    "363/basic/sprites/main/4156-4.spr",
+    "363/basic/sprites/main/4156-5.spr",
+    "363/basic/sprites/main/4156-6.spr",
+    "363/basic/sprites/main/4156-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 109258,
+   "definition_363": "#4156 8 antaras effect fly\n\t0.animation(1 4,0.3:1 0.0:1 0.1:1 0.2:1)\n\t102.type(0)\n\t105.clothes(1 4157)\n\t109.effect(5 4159)"
+  },
+  {
+   "gfx": 4157,
+   "role": "attached",
+   "name_363": "antaras effect fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4157-0.spr",
+    "363/basic/sprites/main/4157-1.spr",
+    "363/basic/sprites/main/4157-2.spr",
+    "363/basic/sprites/main/4157-3.spr",
+    "363/basic/sprites/main/4157-4.spr",
+    "363/basic/sprites/main/4157-5.spr",
+    "363/basic/sprites/main/4157-6.spr",
+    "363/basic/sprites/main/4157-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 345777,
+   "definition_363": "#4157 8 antaras effect fly\n\t102.type(0)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4159,
+   "role": "+second",
+   "name_363": "antaras effect boom",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    4196
+   ],
+   "overlay": [],
+   "attached": [
+    4196
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4159-0.spr",
+    "363/basic/sprites/main/4159-1.spr",
+    "363/basic/sprites/main/4159-2.spr",
+    "363/basic/sprites/main/4159-3.spr",
+    "363/basic/sprites/main/4159-4.spr",
+    "363/basic/sprites/main/4159-5.spr",
+    "363/basic/sprites/main/4159-6.spr",
+    "363/basic/sprites/main/4159-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 6165360,
+   "definition_363": "#4159 8 antaras effect boom\n\t0.animation(1 17,0.16:4 0.0:2 0.1:2! 0.2:2<1386 0.3:2 0.4:2 0.5:2 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:4 0.12:4 0.13:4 0.14:5 0.15:5)\n\t104.attr(8)\n\t105.cloths(1 4196)"
+  },
+  {
+   "gfx": 4163,
+   "role": "main",
+   "name_363": "fafurion effect fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4165
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10029,
+     "法利昂-巨水炮"
+    ],
+    [
+     20023,
+     "法利昂-巨水炮"
+    ],
+    [
+     12128,
+     "法利昂-巨水炮"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4163-0.spr",
+    "363/basic/sprites/main/4163-1.spr",
+    "363/basic/sprites/main/4163-2.spr",
+    "363/basic/sprites/main/4163-3.spr",
+    "363/basic/sprites/main/4163-4.spr",
+    "363/basic/sprites/main/4163-5.spr",
+    "363/basic/sprites/main/4163-6.spr",
+    "363/basic/sprites/main/4163-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 189818,
+   "definition_363": "#4163 8 fafurion effect fly\n\t0.animation(1 4,0.3:2 0.0:2[1389 0.1:2 0.2:2)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(5 4165)"
+  },
+  {
+   "gfx": 4165,
+   "role": "+second",
+   "name_363": "fafurion effect boom",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4165-0.spr",
+    "363/basic/sprites/main/4165-1.spr",
+    "363/basic/sprites/main/4165-2.spr",
+    "363/basic/sprites/main/4165-3.spr",
+    "363/basic/sprites/main/4165-4.spr",
+    "363/basic/sprites/main/4165-5.spr",
+    "363/basic/sprites/main/4165-6.spr",
+    "363/basic/sprites/main/4165-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 2183992,
+   "definition_363": "#4165 8 fafurion effect boom\n\t0.animation(1 12,0.11:5 0.0:1 0.1:2<1388 0.2:2 0.3:2 0.4:2 0.5:3 0.6:3 0.7:4 0.8:4 0.9:5 0.10:5)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4166,
+   "role": "main",
+   "name_363": "lindvior effect fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4167
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10026,
+     "林德拜爾-巨風炮"
+    ],
+    [
+     12120,
+     "林德拜爾-巨風炮"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4166-0.spr",
+    "363/basic/sprites/main/4166-1.spr",
+    "363/basic/sprites/main/4166-2.spr",
+    "363/basic/sprites/main/4166-3.spr",
+    "363/basic/sprites/main/4166-4.spr",
+    "363/basic/sprites/main/4166-5.spr",
+    "363/basic/sprites/main/4166-6.spr",
+    "363/basic/sprites/main/4166-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 322260,
+   "definition_363": "#4166 8 lindvior effect fly\n\t0.animation(1 4,0.3:1 0.0:1<1395 0.1:1 0.2:1)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(5 4167)"
+  },
+  {
+   "gfx": 4167,
+   "role": "+second",
+   "name_363": "lindvior effect boom",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4167-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 808061,
+   "definition_363": "#4167 1 lindvior effect boom\n\t0.animation(0 31,0.30:2 0.0:2 0.1:2 0.2:2<1394 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2 0.20:2 0.21:2 0.22:2 0.23:2 0.24:2 0.25:2 0.26:2 0.27:2 0.28:2 0.29:2)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4170,
+   "role": "main",
+   "name_363": "mambo rabbit v e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10036,
+     "曼波兔-跳躍波動"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4170-0.spr",
+    "363/basic/sprites/main/4170-1.spr",
+    "363/basic/sprites/main/4170-2.spr",
+    "363/basic/sprites/main/4170-3.spr",
+    "363/basic/sprites/main/4170-4.spr",
+    "363/basic/sprites/main/4170-5.spr",
+    "363/basic/sprites/main/4170-6.spr",
+    "363/basic/sprites/main/4170-7.spr",
+    "363/basic/sprites/main/4170-8.spr",
+    "363/basic/sprites/main/4170-9.spr",
+    "363/basic/sprites/main/4170-10.spr",
+    "363/basic/sprites/main/4170-11.spr",
+    "363/basic/sprites/main/4170-12.spr",
+    "363/basic/sprites/main/4170-13.spr",
+    "363/basic/sprites/main/4170-14.spr",
+    "363/basic/sprites/main/4170-15.spr"
+   ],
+   "source_file_count": 16,
+   "source_bytes": 1765744,
+   "definition_363": "#4170 8 mambo rabbit v e\n\t0.animation(1 15,0.14:2 0.0:2 0.1:2 0.2:3 0.3:2 0.4:2 0.5:4 0.6:4 0.7:3[1465 0.8:3 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2)\n\t102.type(0)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4196,
+   "role": "attached",
+   "name_363": "antharas effect",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4196-0.spr",
+    "363/basic/sprites/main/4196-1.spr",
+    "363/basic/sprites/main/4196-2.spr",
+    "363/basic/sprites/main/4196-3.spr",
+    "363/basic/sprites/main/4196-4.spr",
+    "363/basic/sprites/main/4196-5.spr",
+    "363/basic/sprites/main/4196-6.spr",
+    "363/basic/sprites/main/4196-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 169904,
+   "definition_363": "#4196 8 antharas effect\n\t102.type(0)"
+  },
+  {
+   "gfx": 4238,
+   "role": "main",
+   "name_363": "high lizardman fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4239
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20158,
+     "高等蜥蜴人-水泡"
+    ],
+    [
+     12009,
+     "高等蜥蜴人-水泡"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4238-0.spr",
+    "363/basic/sprites/main/4238-1.spr",
+    "363/basic/sprites/main/4238-2.spr",
+    "363/basic/sprites/main/4238-3.spr",
+    "363/basic/sprites/main/4238-4.spr",
+    "363/basic/sprites/main/4238-5.spr",
+    "363/basic/sprites/main/4238-6.spr",
+    "363/basic/sprites/main/4238-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 34704,
+   "definition_363": "#4238 8 high lizardman fly\n\t0.animation(1 4,0.3:1 0.0:1[1389 0.1:1 0.2:1)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(5 4239)"
+  },
+  {
+   "gfx": 4239,
+   "role": "+second",
+   "name_363": "high lizardman boom",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4239-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 33034,
+   "definition_363": "#4239 1 high lizardman boom\n\t0.animation(0 11,0.10:2 0.0:2[1444 0.1:2 0.2:3 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4 0.9:5)\n\t102.type(0)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4373,
+   "role": "main",
+   "name_363": "ariorc attack i e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10039,
+     "阿利歐克-閃電風暴"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4373-0.spr",
+    "363/basic/sprites/main/4373-1.spr",
+    "363/basic/sprites/main/4373-2.spr",
+    "363/basic/sprites/main/4373-3.spr",
+    "363/basic/sprites/main/4373-4.spr",
+    "363/basic/sprites/main/4373-5.spr",
+    "363/basic/sprites/main/4373-6.spr",
+    "363/basic/sprites/main/4373-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 3906910,
+   "definition_363": "#4373 8 ariorc attack i e\n\t0.animation(1 15,0.14:4 0.0:4 0.1:4 0.2:4 0.3:4[1631 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4374,
+   "role": "main",
+   "name_363": "ariorc attack ii e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10040,
+     "Ariorc attack Ii E 沒用到"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4374-0.spr",
+    "363/basic/sprites/main/4374-1.spr",
+    "363/basic/sprites/main/4374-2.spr",
+    "363/basic/sprites/main/4374-3.spr",
+    "363/basic/sprites/main/4374-4.spr",
+    "363/basic/sprites/main/4374-5.spr",
+    "363/basic/sprites/main/4374-6.spr",
+    "363/basic/sprites/main/4374-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 690711,
+   "definition_363": "#4374 8 ariorc attack ii e\n\t0.animation(1 11,0.10:5 0.0:2 0.1:3 0.2:3 0.3:3 0.4:4 0.5:4<1634 0.6:4 0.7:4 0.8:4 0.9:4)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4375,
+   "role": "main",
+   "name_363": "ariorc attack iii e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10041,
+     "Ariorc attack Iii E 沒用到"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4375-0.spr",
+    "363/basic/sprites/main/4375-1.spr",
+    "363/basic/sprites/main/4375-2.spr",
+    "363/basic/sprites/main/4375-3.spr",
+    "363/basic/sprites/main/4375-4.spr",
+    "363/basic/sprites/main/4375-5.spr",
+    "363/basic/sprites/main/4375-6.spr",
+    "363/basic/sprites/main/4375-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 110163,
+   "definition_363": "#4375 8 ariorc attack iii e\n\t0.animation(1 9,0.8:3 0.0:3 0.1:2 0.2:2 0.3:4 0.4:2 0.5:2 0.6:4 0.7:3)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4406,
+   "role": "main",
+   "name_363": "great spirit of fire fireball retouch",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4859
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20224,
+     "污濁火精靈王-暴炎火球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4406-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 8950,
+   "definition_363": "#4406 1\tgreat spirit of fire fireball retouch\n\t0.fireball(0 4,0.2:4 0.0:0<969 0.0:4 0.1:4)\n\t104.attr(8)\n\t109.effect(5 4859)"
+  },
+  {
+   "gfx": 4432,
+   "role": "main",
+   "name_363": "ariorc fire",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": 0,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4433
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20054,
+     "阿利歐克-光球"
+    ],
+    [
+     12109,
+     "阿利歐克-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4432-0.spr",
+    "363/basic/sprites/main/4432-1.spr",
+    "363/basic/sprites/main/4432-2.spr",
+    "363/basic/sprites/main/4432-3.spr",
+    "363/basic/sprites/main/4432-4.spr",
+    "363/basic/sprites/main/4432-5.spr",
+    "363/basic/sprites/main/4432-6.spr",
+    "363/basic/sprites/main/4432-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 271107,
+   "definition_363": "#4432 8 ariorc fire\n\t0.animation(1 4,0.3:1 0.0:1<97 0.1:1 0.2:1)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(5 4433)"
+  },
+  {
+   "gfx": 4433,
+   "role": "+second",
+   "name_363": "ariorc boom",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4433-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 62718,
+   "definition_363": "#4433 1 ariorc boom\n\t0.animation(0 8,0.7:2 0.0:2<1282 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4496,
+   "role": "main",
+   "name_363": "spirid magic fly",
+   "parts_header_363": 8,
+   "attr": 128,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4499
+    }
+   ],
+   "shadow": [],
+   "cloth": [
+    4497,
+    4498
+   ],
+   "overlay": [],
+   "attached": [
+    4497,
+    4498
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20228,
+     "樹精-樹精炮彈"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4496-0.spr",
+    "363/basic/sprites/main/4496-1.spr",
+    "363/basic/sprites/main/4496-2.spr",
+    "363/basic/sprites/main/4496-3.spr",
+    "363/basic/sprites/main/4496-4.spr",
+    "363/basic/sprites/main/4496-5.spr",
+    "363/basic/sprites/main/4496-6.spr",
+    "363/basic/sprites/main/4496-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 27307,
+   "definition_363": "#4496 8 spirid magic fly\n\t0.animation(1 4,0.3:1 0.0:1<1625 0.1:1 0.2:1)\n\t104.attr(128)\n\t105.clothes(2 4497 4498)\n\t109.effect(5 4499)"
+  },
+  {
+   "gfx": 4497,
+   "role": "attached",
+   "name_363": "spirid magic fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4497-0.spr",
+    "363/basic/sprites/main/4497-1.spr",
+    "363/basic/sprites/main/4497-2.spr",
+    "363/basic/sprites/main/4497-3.spr",
+    "363/basic/sprites/main/4497-4.spr",
+    "363/basic/sprites/main/4497-5.spr",
+    "363/basic/sprites/main/4497-6.spr",
+    "363/basic/sprites/main/4497-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 24388,
+   "definition_363": "#4497 8 spirid magic fly e\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4498,
+   "role": "attached",
+   "name_363": "spirid magic fly ee",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4498-0.spr",
+    "363/basic/sprites/main/4498-1.spr",
+    "363/basic/sprites/main/4498-2.spr",
+    "363/basic/sprites/main/4498-3.spr",
+    "363/basic/sprites/main/4498-4.spr",
+    "363/basic/sprites/main/4498-5.spr",
+    "363/basic/sprites/main/4498-6.spr",
+    "363/basic/sprites/main/4498-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 99421,
+   "definition_363": "#4498 8 spirid magic fly ee\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4499,
+   "role": "+second",
+   "name_363": "spirid magic hit",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    4500,
+    4501
+   ],
+   "overlay": [],
+   "attached": [
+    4500,
+    4501
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4499-0.spr",
+    "363/basic/sprites/main/4499-1.spr",
+    "363/basic/sprites/main/4499-2.spr",
+    "363/basic/sprites/main/4499-3.spr",
+    "363/basic/sprites/main/4499-4.spr",
+    "363/basic/sprites/main/4499-5.spr",
+    "363/basic/sprites/main/4499-6.spr",
+    "363/basic/sprites/main/4499-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 41488,
+   "definition_363": "#4499 1 spirid magic hit\n\t0.animation(0 6,0.5:4 0.0:2<1624 0.1:2 0.2:4 0.3:4 0.4:4)\n\t104.attr(128)\n\t105.clothes(2 4500 4501)"
+  },
+  {
+   "gfx": 4500,
+   "role": "attached",
+   "name_363": "spirid magic hit e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4500-0.spr",
+    "363/basic/sprites/main/4500-1.spr",
+    "363/basic/sprites/main/4500-2.spr",
+    "363/basic/sprites/main/4500-3.spr",
+    "363/basic/sprites/main/4500-4.spr",
+    "363/basic/sprites/main/4500-5.spr",
+    "363/basic/sprites/main/4500-6.spr",
+    "363/basic/sprites/main/4500-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 34584,
+   "definition_363": "#4500 1 spirid magic hit e\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4501,
+   "role": "attached",
+   "name_363": "spirid magic hit ee",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4501-0.spr",
+    "363/basic/sprites/main/4501-1.spr",
+    "363/basic/sprites/main/4501-2.spr",
+    "363/basic/sprites/main/4501-3.spr",
+    "363/basic/sprites/main/4501-4.spr",
+    "363/basic/sprites/main/4501-5.spr",
+    "363/basic/sprites/main/4501-6.spr",
+    "363/basic/sprites/main/4501-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 104400,
+   "definition_363": "#4501 1 spirid magic hit ee\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4505,
+   "role": "main",
+   "name_363": "spirid quarter magic fly",
+   "parts_header_363": 8,
+   "attr": 128,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4508
+    }
+   ],
+   "shadow": [],
+   "cloth": [
+    4506,
+    4507
+   ],
+   "overlay": [],
+   "attached": [
+    4506,
+    4507
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20226,
+     "樹精分身-樹精炮彈"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4505-0.spr",
+    "363/basic/sprites/main/4505-1.spr",
+    "363/basic/sprites/main/4505-2.spr",
+    "363/basic/sprites/main/4505-3.spr",
+    "363/basic/sprites/main/4505-4.spr",
+    "363/basic/sprites/main/4505-5.spr",
+    "363/basic/sprites/main/4505-6.spr",
+    "363/basic/sprites/main/4505-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 10831,
+   "definition_363": "#4505 8 spirid quarter magic fly\n\t0.animation(1 4,0.3:1 0.0:1<1625 0.1:1 0.2:1)\n\t104.attr(128)\n\t105.clothes(2 4506 4507)\n\t109.effect(5 4508)"
+  },
+  {
+   "gfx": 4506,
+   "role": "attached",
+   "name_363": "spirid quarter magic fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4506-0.spr",
+    "363/basic/sprites/main/4506-1.spr",
+    "363/basic/sprites/main/4506-2.spr",
+    "363/basic/sprites/main/4506-3.spr",
+    "363/basic/sprites/main/4506-4.spr",
+    "363/basic/sprites/main/4506-5.spr",
+    "363/basic/sprites/main/4506-6.spr",
+    "363/basic/sprites/main/4506-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 8266,
+   "definition_363": "#4506 8 spirid quarter magic fly e\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4507,
+   "role": "attached",
+   "name_363": "spirid quarter magic fly ee",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4507-0.spr",
+    "363/basic/sprites/main/4507-1.spr",
+    "363/basic/sprites/main/4507-2.spr",
+    "363/basic/sprites/main/4507-3.spr",
+    "363/basic/sprites/main/4507-4.spr",
+    "363/basic/sprites/main/4507-5.spr",
+    "363/basic/sprites/main/4507-6.spr",
+    "363/basic/sprites/main/4507-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 21826,
+   "definition_363": "#4507 8 spirid quarter magic fly ee\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4508,
+   "role": "+second",
+   "name_363": "spirid quarter magic hit",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    4509,
+    4510
+   ],
+   "overlay": [],
+   "attached": [
+    4509,
+    4510
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4508-0.spr",
+    "363/basic/sprites/main/4508-1.spr",
+    "363/basic/sprites/main/4508-2.spr",
+    "363/basic/sprites/main/4508-3.spr",
+    "363/basic/sprites/main/4508-4.spr",
+    "363/basic/sprites/main/4508-5.spr",
+    "363/basic/sprites/main/4508-6.spr",
+    "363/basic/sprites/main/4508-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 17216,
+   "definition_363": "#4508 1 spirid quarter magic hit\n\t0.animation(0 6,0.5:4 0.0:2<1624 0.1:2 0.2:4 0.3:4 0.4:4)\n\t104.attr(128)\n\t105.clothes(2 4509 4510)"
+  },
+  {
+   "gfx": 4509,
+   "role": "attached",
+   "name_363": "spirid quarter magic hit e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4509-0.spr",
+    "363/basic/sprites/main/4509-1.spr",
+    "363/basic/sprites/main/4509-2.spr",
+    "363/basic/sprites/main/4509-3.spr",
+    "363/basic/sprites/main/4509-4.spr",
+    "363/basic/sprites/main/4509-5.spr",
+    "363/basic/sprites/main/4509-6.spr",
+    "363/basic/sprites/main/4509-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 13096,
+   "definition_363": "#4509 1 spirid quarter magic hit e\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4510,
+   "role": "attached",
+   "name_363": "spirid quarter magic hit ee",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4510-0.spr",
+    "363/basic/sprites/main/4510-1.spr",
+    "363/basic/sprites/main/4510-2.spr",
+    "363/basic/sprites/main/4510-3.spr",
+    "363/basic/sprites/main/4510-4.spr",
+    "363/basic/sprites/main/4510-5.spr",
+    "363/basic/sprites/main/4510-6.spr",
+    "363/basic/sprites/main/4510-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 22728,
+   "definition_363": "#4510 1 spirid quarter magic hit ee\n\t104.attr(8)"
+  },
+  {
+   "gfx": 4523,
+   "role": "main",
+   "name_363": "priest of chaos two flying spear",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    4524
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    4524
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20167,
+     "混沌的司祭．空兵-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4523-0.spr",
+    "363/basic/sprites/main/4523-1.spr",
+    "363/basic/sprites/main/4523-2.spr",
+    "363/basic/sprites/main/4523-3.spr",
+    "363/basic/sprites/main/4523-4.spr",
+    "363/basic/sprites/main/4523-5.spr",
+    "363/basic/sprites/main/4523-6.spr",
+    "363/basic/sprites/main/4523-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 17511,
+   "definition_363": "#4523 8 priest of chaos two flying spear\n\t0.animation(1 3,0.1:2 0.0:0 0.0:2)\n\t101.shadow(4524)\n\t109.effect(3 -1)"
+  },
+  {
+   "gfx": 4524,
+   "role": "attached",
+   "name_363": "priest of chaos two flying spear s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4524-0.spr",
+    "363/basic/sprites/main/4524-1.spr",
+    "363/basic/sprites/main/4524-2.spr",
+    "363/basic/sprites/main/4524-3.spr",
+    "363/basic/sprites/main/4524-4.spr",
+    "363/basic/sprites/main/4524-5.spr",
+    "363/basic/sprites/main/4524-6.spr",
+    "363/basic/sprites/main/4524-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 11245,
+   "definition_363": "#4524 8 priest of chaos two flying spear s\n\t102.type(0)"
+  },
+  {
+   "gfx": 4530,
+   "role": "main",
+   "name_363": "slave spell dir e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20046,
+     "史雷佛-放射斬"
+    ],
+    [
+     20047,
+     "史雷佛-飛刀攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4530-0.spr",
+    "363/basic/sprites/main/4530-1.spr",
+    "363/basic/sprites/main/4530-2.spr",
+    "363/basic/sprites/main/4530-3.spr",
+    "363/basic/sprites/main/4530-4.spr",
+    "363/basic/sprites/main/4530-5.spr",
+    "363/basic/sprites/main/4530-6.spr",
+    "363/basic/sprites/main/4530-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 18567,
+   "definition_363": "#4530 8 slave spell dir e\n\t0.animation(1 4,0.3:1 0.0:1<1693 0.1:1 0.2:1)\n\t104.attr(8)\n\t109.effect(3 -1)"
+  },
+  {
+   "gfx": 4536,
+   "role": "main",
+   "name_363": "helvine undedly fire fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4537
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20037,
+     "海露拜-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4536-0.spr",
+    "363/basic/sprites/main/4536-1.spr",
+    "363/basic/sprites/main/4536-2.spr",
+    "363/basic/sprites/main/4536-3.spr",
+    "363/basic/sprites/main/4536-4.spr",
+    "363/basic/sprites/main/4536-5.spr",
+    "363/basic/sprites/main/4536-6.spr",
+    "363/basic/sprites/main/4536-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 80618,
+   "definition_363": "#4536 8 helvine undedly fire fly\n  0.animation(1 4,0.3:4 0.0:4 0.1:4 0.2:4)\n  104.attr(8)\n  109.effect(5 4537)"
+  },
+  {
+   "gfx": 4537,
+   "role": "+second",
+   "name_363": "helvine undedly fire boom",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4537-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 58343,
+   "definition_363": "#4537 1 helvine undedly fire boom\n  0.animation(0 6,0.5:4 0.0:4<1827 0.1:4 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4539,
+   "role": "main",
+   "name_363": "helvine deadfall",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 2,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20038,
+     "海露拜-黑暗流星雨"
+    ],
+    [
+     12117,
+     "海露拜-黑暗流星雨"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4539-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 1550949,
+   "definition_363": "#4539 1 helvine deadfall\n  0.animation(0 29,0.28:4 0.0:4 0.1:4<1823 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4! 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4)\n  104.attr(128)\n  109.effect(2 -1)"
+  },
+  {
+   "gfx": 4547,
+   "role": "main",
+   "name_363": "priest of chaos three magic fly",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20168,
+     "混沌的司祭．騎兵-劍氣斬"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4547-0.spr",
+    "363/basic/sprites/main/4547-1.spr",
+    "363/basic/sprites/main/4547-2.spr",
+    "363/basic/sprites/main/4547-3.spr",
+    "363/basic/sprites/main/4547-4.spr",
+    "363/basic/sprites/main/4547-5.spr",
+    "363/basic/sprites/main/4547-6.spr",
+    "363/basic/sprites/main/4547-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 322651,
+   "definition_363": "#4547 1 priest of chaos three magic fly\n  0.animation(0 3,0.2:1 0.0:1<1943 0.1:1)\n  104.attr(8)\n  109.effect(3 -1)"
+  },
+  {
+   "gfx": 4552,
+   "role": "main",
+   "name_363": "priest of chaos one fly spear",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    4553
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    4553
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20166,
+     "混沌的司祭．槍兵-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4552-0.spr",
+    "363/basic/sprites/main/4552-1.spr",
+    "363/basic/sprites/main/4552-2.spr",
+    "363/basic/sprites/main/4552-3.spr",
+    "363/basic/sprites/main/4552-4.spr",
+    "363/basic/sprites/main/4552-5.spr",
+    "363/basic/sprites/main/4552-6.spr",
+    "363/basic/sprites/main/4552-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 17590,
+   "definition_363": "#4552 8 priest of chaos one fly spear\n  0.animation(1 3,0.0:0 0.1:2<1958 0.0:2)\n  101.shadow(4553)\n  109.effect(3 -1)"
+  },
+  {
+   "gfx": 4553,
+   "role": "attached",
+   "name_363": "priest of chaos one fly spear s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4553-0.spr",
+    "363/basic/sprites/main/4553-1.spr",
+    "363/basic/sprites/main/4553-2.spr",
+    "363/basic/sprites/main/4553-3.spr",
+    "363/basic/sprites/main/4553-4.spr",
+    "363/basic/sprites/main/4553-5.spr",
+    "363/basic/sprites/main/4553-6.spr",
+    "363/basic/sprites/main/4553-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 11937,
+   "definition_363": "#4553 8 priest of chaos one fly spear s\n  102.type(0)"
+  },
+  {
+   "gfx": 4568,
+   "role": "main",
+   "name_363": "baeckg e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     20172,
+     "死亡的司祭．巴風特-特攻"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4568-0.spr",
+    "363/basic/sprites/main/4568-1.spr",
+    "363/basic/sprites/main/4568-2.spr",
+    "363/basic/sprites/main/4568-3.spr",
+    "363/basic/sprites/main/4568-4.spr",
+    "363/basic/sprites/main/4568-5.spr",
+    "363/basic/sprites/main/4568-6.spr",
+    "363/basic/sprites/main/4568-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 215358,
+   "definition_363": "#4568 8 baeckg e\n  0.animation(1 8,0.7:4 0.0:12 0.1:1 0.2:2<3354 0.3:2 0.4:2 0.5:3! 0.6:3)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4584,
+   "role": "main",
+   "name_363": "white dog magic e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10077,
+     "高麗犬-瘋狂咬擊"
+    ],
+    [
+     11016,
+     "高麗犬-瘋狂咬擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4584-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 58773,
+   "definition_363": "#4584 1 white dog magic e\n  0.animation(0 16,0.15:4 0.0:4 0.1:4<3373 0.2:2 0.3:2! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4)\n  104.attr(8)\n  109.effect(1 -1)"
+  },
+  {
+   "gfx": 4592,
+   "role": "main",
+   "name_363": "death attack three fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4593
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20039,
+     "死亡-雙刀暴擊"
+    ],
+    [
+     12113,
+     "死亡-雙刀暴擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4592-0.spr",
+    "363/basic/sprites/main/4592-1.spr",
+    "363/basic/sprites/main/4592-2.spr",
+    "363/basic/sprites/main/4592-3.spr",
+    "363/basic/sprites/main/4592-4.spr",
+    "363/basic/sprites/main/4592-5.spr",
+    "363/basic/sprites/main/4592-6.spr",
+    "363/basic/sprites/main/4592-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 59746,
+   "definition_363": "#4592 8 death attack three fly\n  0.animation(1 4,0.3:1 0.0:1<3030 0.1:1 0.2:1)\n  104.attr(8)\n  109.effect(5 4593)"
+  },
+  {
+   "gfx": 4593,
+   "role": "+second",
+   "name_363": "death attack three hit",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4593-0.spr",
+    "363/basic/sprites/main/4593-1.spr",
+    "363/basic/sprites/main/4593-2.spr",
+    "363/basic/sprites/main/4593-3.spr",
+    "363/basic/sprites/main/4593-4.spr",
+    "363/basic/sprites/main/4593-5.spr",
+    "363/basic/sprites/main/4593-6.spr",
+    "363/basic/sprites/main/4593-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 174856,
+   "definition_363": "#4593 8 death attack three hit\n  0.animation(1 4,0.3:4 0.0:4<3031 0.1:4 0.2:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4599,
+   "role": "main",
+   "name_363": "chaos attack three fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4600
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20075,
+     "混沌-光箭"
+    ],
+    [
+     12106,
+     "混沌-光箭"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4599-0.spr",
+    "363/basic/sprites/main/4599-1.spr",
+    "363/basic/sprites/main/4599-2.spr",
+    "363/basic/sprites/main/4599-3.spr",
+    "363/basic/sprites/main/4599-4.spr",
+    "363/basic/sprites/main/4599-5.spr",
+    "363/basic/sprites/main/4599-6.spr",
+    "363/basic/sprites/main/4599-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 71389,
+   "definition_363": "#4599 8 chaos attack three fly\n  0.animation(1 4,0.3:1 0.0:1<3047 0.1:1 0.2:1)\n  104.attr(8)\n  109.effect(5 4600)"
+  },
+  {
+   "gfx": 4600,
+   "role": "+second",
+   "name_363": "chaos attack three bomb",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4600-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 41283,
+   "definition_363": "#4600 1 chaos attack three bomb\n  0.animation(0 7,0.6:4 0.0:4<3048 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4621,
+   "role": "main",
+   "name_363": "attack two blade fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20080,
+     "佈雷哲-放射斬"
+    ],
+    [
+     20081,
+     "佈雷哲-飛刀攻擊"
+    ],
+    [
+     20120,
+     "血刺客-飛刀投射"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4621-0.spr",
+    "363/basic/sprites/main/4621-1.spr",
+    "363/basic/sprites/main/4621-2.spr",
+    "363/basic/sprites/main/4621-3.spr",
+    "363/basic/sprites/main/4621-4.spr",
+    "363/basic/sprites/main/4621-5.spr",
+    "363/basic/sprites/main/4621-6.spr",
+    "363/basic/sprites/main/4621-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 25488,
+   "definition_363": "#4621 8 attack two blade fly\n  0.animation(1 4,0.3:1 0.0:1<1693 0.1:1 0.2:1)\n  104.attr(8)\n  109.effect(3 -1)"
+  },
+  {
+   "gfx": 4629,
+   "role": "main",
+   "name_363": "Cripers attack two fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4630
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20058,
+     "麥帕斯托-放射斬"
+    ],
+    [
+     12076,
+     "闇黑劍士-放射斬"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4629-0.spr",
+    "363/basic/sprites/main/4629-1.spr",
+    "363/basic/sprites/main/4629-2.spr",
+    "363/basic/sprites/main/4629-3.spr",
+    "363/basic/sprites/main/4629-4.spr",
+    "363/basic/sprites/main/4629-5.spr",
+    "363/basic/sprites/main/4629-6.spr",
+    "363/basic/sprites/main/4629-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 128917,
+   "definition_363": "#4629 8 Cripers attack two fly e\n  0.animation(1 4,0.3:1 0.0:1 0.1:1 0.2:1)\n  104.attr(8)\n  109.effect(5 4630)"
+  },
+  {
+   "gfx": 4630,
+   "role": "+second",
+   "name_363": "Cripers attack two hit e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4630-0.spr",
+    "363/basic/sprites/main/4630-1.spr",
+    "363/basic/sprites/main/4630-2.spr",
+    "363/basic/sprites/main/4630-3.spr",
+    "363/basic/sprites/main/4630-4.spr",
+    "363/basic/sprites/main/4630-5.spr",
+    "363/basic/sprites/main/4630-6.spr",
+    "363/basic/sprites/main/4630-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 303100,
+   "definition_363": "#4630 8 Cripers attack two hit e\n  0.animation(1 6,0.5:4 0.0:4<1830 0.1:4 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4660,
+   "role": "main",
+   "name_363": "dark_overlord attack one hell explosion",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4661
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20104,
+     "闇黑君王-火球"
+    ],
+    [
+     12063,
+     "闇黑君王-火球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4660-0.spr",
+    "363/basic/sprites/main/4660-1.spr",
+    "363/basic/sprites/main/4660-2.spr",
+    "363/basic/sprites/main/4660-3.spr",
+    "363/basic/sprites/main/4660-4.spr",
+    "363/basic/sprites/main/4660-5.spr",
+    "363/basic/sprites/main/4660-6.spr",
+    "363/basic/sprites/main/4660-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 71177,
+   "definition_363": "#4660 8 dark_overlord attack one hell explosion\n  0.animation(1 5,0:4:1 0.0:1 0.1:1 0.2:1 0.3:1)\n  104.attr(8)\n  109.effect(5 4661)"
+  },
+  {
+   "gfx": 4661,
+   "role": "+second",
+   "name_363": "dark_overlord attack one hell explosion(explosion)",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4661-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 175553,
+   "definition_363": "#4661 1 dark_overlord attack one hell explosion(explosion)\n  0.animation(0 8,0.7:3 0.0:3<1836 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4706,
+   "role": "main",
+   "name_363": "kait attack two fly",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4707
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20078,
+     "親衛隊長．凱特-光球"
+    ],
+    [
+     12074,
+     "親衛隊長．凱特-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4706-0.spr",
+    "363/basic/sprites/main/4706-1.spr",
+    "363/basic/sprites/main/4706-2.spr",
+    "363/basic/sprites/main/4706-3.spr",
+    "363/basic/sprites/main/4706-4.spr",
+    "363/basic/sprites/main/4706-5.spr",
+    "363/basic/sprites/main/4706-6.spr",
+    "363/basic/sprites/main/4706-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 21378,
+   "definition_363": "#4706 8 kait attack two fly\n  0.animation(1 2,0.1:4 0.0:4)\n  104.attr(8)\n  109.effect(5 4707)"
+  },
+  {
+   "gfx": 4707,
+   "role": "+second",
+   "name_363": "kait attack two bomb",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4707-0.spr",
+    "363/basic/sprites/main/4707-1.spr",
+    "363/basic/sprites/main/4707-2.spr",
+    "363/basic/sprites/main/4707-3.spr",
+    "363/basic/sprites/main/4707-4.spr",
+    "363/basic/sprites/main/4707-5.spr",
+    "363/basic/sprites/main/4707-6.spr",
+    "363/basic/sprites/main/4707-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 184352,
+   "definition_363": "#4707 8 kait attack two bomb\n  0.animation(1 7,0.6:4 0.0:4<1870 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4749,
+   "role": "main",
+   "name_363": "cargo attack two fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4750
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20119,
+     "庫曼-劍氣斬"
+    ],
+    [
+     12049,
+     "庫曼-劍氣斬"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4749-0.spr",
+    "363/basic/sprites/main/4749-1.spr",
+    "363/basic/sprites/main/4749-2.spr",
+    "363/basic/sprites/main/4749-3.spr",
+    "363/basic/sprites/main/4749-4.spr",
+    "363/basic/sprites/main/4749-5.spr",
+    "363/basic/sprites/main/4749-6.spr",
+    "363/basic/sprites/main/4749-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 89950,
+   "definition_363": "#4749 8 cargo attack two fly e\n 0.animation(1 4,0.3:1 0.0:1<3140 0.1:1 0.2:1)\n 104.attr(8)\n 109.effect(5 4750)"
+  },
+  {
+   "gfx": 4750,
+   "role": "+second",
+   "name_363": "cargo attack two bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4750-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 12433,
+   "definition_363": "#4750 1 cargo attack two bomb e\n 0.animation(0 5,0.4:4 0.0:2 0.1:2<3141 0.2:4 0.3:4)\n 104.attr(8)"
+  },
+  {
+   "gfx": 4794,
+   "role": "main",
+   "name_363": "mammon attack three fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4795
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20298,
+     "曼孟-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/shard08/4794-0.spr",
+    "363/basic/sprites/shard09/4794-1.spr",
+    "363/basic/sprites/shard10/4794-2.spr",
+    "363/basic/sprites/shard11/4794-3.spr",
+    "363/basic/sprites/shard12/4794-4.spr",
+    "363/basic/sprites/shard13/4794-5.spr",
+    "363/basic/sprites/shard14/4794-6.spr",
+    "363/basic/sprites/shard15/4794-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 110517,
+   "definition_363": "#4794 8 mammon attack three fly e\n 0.animation(1 4,0.3:1 0.0:1<4097 0.1:1 0.2:1)\n 104.attr(8)\n 109.effect(5 4795)"
+  },
+  {
+   "gfx": 4795,
+   "role": "+second",
+   "name_363": "mammon attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/shard09/4795-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 18567,
+   "definition_363": "#4795 1 mammon attack three bomb e\n 0.animation(0 4,0.3:4 0.0:2<4098 0.1:3 0.2:4)\n 104.attr(8)"
+  },
+  {
+   "gfx": 4834,
+   "role": "main",
+   "name_363": "xinclair spell one fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4835
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20087,
+     "辛克萊-光球"
+    ],
+    [
+     12080,
+     "辛克萊-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4834-0.spr",
+    "363/basic/sprites/main/4834-1.spr",
+    "363/basic/sprites/main/4834-2.spr",
+    "363/basic/sprites/main/4834-3.spr",
+    "363/basic/sprites/main/4834-4.spr",
+    "363/basic/sprites/main/4834-5.spr",
+    "363/basic/sprites/main/4834-6.spr",
+    "363/basic/sprites/main/4834-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 107218,
+   "definition_363": "#4834 8 xinclair spell one fly e\n  0.animation(1 4,0.3:4 0.0:4[4126 0.1:4 0.2:4)\n  104.attr(8)\n  109.effect(5 4835)"
+  },
+  {
+   "gfx": 4835,
+   "role": "+second",
+   "name_363": "xinclair spell one bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4835-0.spr",
+    "363/basic/sprites/main/4835-1.spr",
+    "363/basic/sprites/main/4835-2.spr",
+    "363/basic/sprites/main/4835-3.spr",
+    "363/basic/sprites/main/4835-4.spr",
+    "363/basic/sprites/main/4835-5.spr",
+    "363/basic/sprites/main/4835-6.spr",
+    "363/basic/sprites/main/4835-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1522344,
+   "definition_363": "#4835 1 xinclair spell one bomb e\n  0.animation(0 14,0.13:4 0.0:4[4127 0.1:4<1861 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4836,
+   "role": "main",
+   "name_363": "xinclair spell two e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 0,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [
+    4837
+   ],
+   "attached": [
+    4837
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20086,
+     "辛克萊-流星召喚"
+    ],
+    [
+     12079,
+     "辛克萊-流星召喚"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4836-0.spr",
+    "363/basic/sprites/main/4836-1.spr",
+    "363/basic/sprites/main/4836-2.spr",
+    "363/basic/sprites/main/4836-3.spr",
+    "363/basic/sprites/main/4836-4.spr",
+    "363/basic/sprites/main/4836-5.spr",
+    "363/basic/sprites/main/4836-6.spr",
+    "363/basic/sprites/main/4836-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 473224,
+   "definition_363": "#4836 1 xinclair spell two e\n  0.animation(0 12,0.10:4 0.0:0]4837 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4<1859 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)\n  104.attr(8)\n  109.effect(0 -1)"
+  },
+  {
+   "gfx": 4837,
+   "role": "attached",
+   "name_363": "xinclair spell two bomb one",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    4838
+   ],
+   "overlay": [],
+   "attached": [
+    4838
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4837-0.spr",
+    "363/basic/sprites/main/4837-1.spr",
+    "363/basic/sprites/main/4837-2.spr",
+    "363/basic/sprites/main/4837-3.spr",
+    "363/basic/sprites/main/4837-4.spr",
+    "363/basic/sprites/main/4837-5.spr",
+    "363/basic/sprites/main/4837-6.spr",
+    "363/basic/sprites/main/4837-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 4211208,
+   "definition_363": "#4837 1 xinclair spell two bomb one\n  0.animation(0 35,0.34:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4<1860 0.10:40 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4 0.28:4 0.29:4 0.30:4 0.31:4 0.32:4 0.33:4)\n  105.clothes(1 4838)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4838,
+   "role": "attached",
+   "name_363": "xinclair spell two bomb two",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4838-0.spr",
+    "363/basic/sprites/main/4838-1.spr",
+    "363/basic/sprites/main/4838-2.spr",
+    "363/basic/sprites/main/4838-3.spr",
+    "363/basic/sprites/main/4838-4.spr",
+    "363/basic/sprites/main/4838-5.spr",
+    "363/basic/sprites/main/4838-6.spr",
+    "363/basic/sprites/main/4838-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1221400,
+   "definition_363": "#4838 1 xinclair spell two bomb two\n  104.attr(8)"
+  },
+  {
+   "gfx": 4840,
+   "role": "main",
+   "name_363": "baunti spell one fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4841
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20067,
+     "神官長．邦妮-光球"
+    ],
+    [
+     12094,
+     "神官長．邦妮-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4840-0.spr",
+    "363/basic/sprites/main/4840-1.spr",
+    "363/basic/sprites/main/4840-2.spr",
+    "363/basic/sprites/main/4840-3.spr",
+    "363/basic/sprites/main/4840-4.spr",
+    "363/basic/sprites/main/4840-5.spr",
+    "363/basic/sprites/main/4840-6.spr",
+    "363/basic/sprites/main/4840-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 107316,
+   "definition_363": "#4840 8 baunti spell one fly e\n  0.animation(1 4,0.3:4 0.0:4 0.1:4 0.2:4)\n  104.attr(8)\n  109.effect(5 4841)"
+  },
+  {
+   "gfx": 4841,
+   "role": "+second",
+   "name_363": "baunti spell one bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4841-0.spr",
+    "363/basic/sprites/main/4841-1.spr",
+    "363/basic/sprites/main/4841-2.spr",
+    "363/basic/sprites/main/4841-3.spr",
+    "363/basic/sprites/main/4841-4.spr",
+    "363/basic/sprites/main/4841-5.spr",
+    "363/basic/sprites/main/4841-6.spr",
+    "363/basic/sprites/main/4841-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1522344,
+   "definition_363": "#4841 1 baunti spell one bomb e\n  0.animation(0 14,0.13:4 0.0:4 0.1:4<1858 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4842,
+   "role": "main",
+   "name_363": "baunti spell two e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 0,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [
+    4843
+   ],
+   "attached": [
+    4843
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20066,
+     "神官長．邦妮-閃電之擊"
+    ],
+    [
+     12093,
+     "神官長．邦妮-閃電之擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4842-0.spr",
+    "363/basic/sprites/main/4842-1.spr",
+    "363/basic/sprites/main/4842-2.spr",
+    "363/basic/sprites/main/4842-3.spr",
+    "363/basic/sprites/main/4842-4.spr",
+    "363/basic/sprites/main/4842-5.spr",
+    "363/basic/sprites/main/4842-6.spr",
+    "363/basic/sprites/main/4842-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 707208,
+   "definition_363": "#4842 1 baunti spell two e\n  0.animation(0 13,0.11:4 0.0:0]4843 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4<1855 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)\n  104.attr(8)\n  109.effect(0 -1)"
+  },
+  {
+   "gfx": 4843,
+   "role": "attached",
+   "name_363": "baunti spell two bomb one",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    4844
+   ],
+   "overlay": [],
+   "attached": [
+    4844
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4843-0.spr",
+    "363/basic/sprites/main/4843-1.spr",
+    "363/basic/sprites/main/4843-2.spr",
+    "363/basic/sprites/main/4843-3.spr",
+    "363/basic/sprites/main/4843-4.spr",
+    "363/basic/sprites/main/4843-5.spr",
+    "363/basic/sprites/main/4843-6.spr",
+    "363/basic/sprites/main/4843-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1382232,
+   "definition_363": "#4843 1 baunti spell two bomb one\n  0.animation(0 30,0.29:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4<1856 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4 0.28:4)\n  105.clothes(1 4844)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4844,
+   "role": "attached",
+   "name_363": "baunti spell two bomb two",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4844-0.spr",
+    "363/basic/sprites/main/4844-1.spr",
+    "363/basic/sprites/main/4844-2.spr",
+    "363/basic/sprites/main/4844-3.spr",
+    "363/basic/sprites/main/4844-4.spr",
+    "363/basic/sprites/main/4844-5.spr",
+    "363/basic/sprites/main/4844-6.spr",
+    "363/basic/sprites/main/4844-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 420256,
+   "definition_363": "#4844 1 baunti spell two bomb two\n  104.attr(8)"
+  },
+  {
+   "gfx": 4846,
+   "role": "main",
+   "name_363": "karmiel spell one fly e",
+   "parts_header_363": 8,
+   "attr": 128,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4847
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20096,
+     "卡勒米爾-光球"
+    ],
+    [
+     12092,
+     "卡勒米爾-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4846-0.spr",
+    "363/basic/sprites/main/4846-1.spr",
+    "363/basic/sprites/main/4846-2.spr",
+    "363/basic/sprites/main/4846-3.spr",
+    "363/basic/sprites/main/4846-4.spr",
+    "363/basic/sprites/main/4846-5.spr",
+    "363/basic/sprites/main/4846-6.spr",
+    "363/basic/sprites/main/4846-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 50138,
+   "definition_363": "#4846 8 karmiel spell one fly e\n  0.animation(1 4,0.3:4 0.0:4 0.1:4 0.2:4)\n  104.attr(128)\n  109.effect(5 4847)"
+  },
+  {
+   "gfx": 4847,
+   "role": "+second",
+   "name_363": "karmiel spell one bomb e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4847-0.spr",
+    "363/basic/sprites/main/4847-1.spr",
+    "363/basic/sprites/main/4847-2.spr",
+    "363/basic/sprites/main/4847-3.spr",
+    "363/basic/sprites/main/4847-4.spr",
+    "363/basic/sprites/main/4847-5.spr",
+    "363/basic/sprites/main/4847-6.spr",
+    "363/basic/sprites/main/4847-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1356760,
+   "definition_363": "#4847 1 karmiel spell one bomb e\n  0.animation(0 14,0.13:4 0.0:4 0.1:4<1863 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4)\n  104.attr(128)"
+  },
+  {
+   "gfx": 4848,
+   "role": "main",
+   "name_363": "karmiel spell two e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 0,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [
+    4849
+   ],
+   "attached": [
+    4849
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20095,
+     "卡勒米爾-黑暗氣息"
+    ],
+    [
+     12091,
+     "卡勒米爾-黑暗氣息"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/4848-0.spr",
+    "363/basic/sprites/main/4848-1.spr",
+    "363/basic/sprites/main/4848-2.spr",
+    "363/basic/sprites/main/4848-3.spr",
+    "363/basic/sprites/main/4848-4.spr",
+    "363/basic/sprites/main/4848-5.spr",
+    "363/basic/sprites/main/4848-6.spr",
+    "363/basic/sprites/main/4848-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 430144,
+   "definition_363": "#4848 1 karmiel spell two e\n  0.animation(0 12,0.10:4 0.0:0]4849 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4<1859 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)\n  104.attr(128)\n  109.effect(0 -1)"
+  },
+  {
+   "gfx": 4849,
+   "role": "attached",
+   "name_363": "karmiel spell two bomb one",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    4850
+   ],
+   "overlay": [],
+   "attached": [
+    4850
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4849-0.spr",
+    "363/basic/sprites/main/4849-1.spr",
+    "363/basic/sprites/main/4849-2.spr",
+    "363/basic/sprites/main/4849-3.spr",
+    "363/basic/sprites/main/4849-4.spr",
+    "363/basic/sprites/main/4849-5.spr",
+    "363/basic/sprites/main/4849-6.spr",
+    "363/basic/sprites/main/4849-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 3568968,
+   "definition_363": "#4849 1 karmiel spell two bomb one\n  0.animation(0 35,0.34:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4<1860 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4 0.28:4 0.29:4 0.30:4 0.31:4 0.32:4 0.33:4)\n  105.clothes(1 4850)\n  104.attr(128)"
+  },
+  {
+   "gfx": 4850,
+   "role": "attached",
+   "name_363": "karmiel spell two bomb two",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4850-0.spr",
+    "363/basic/sprites/main/4850-1.spr",
+    "363/basic/sprites/main/4850-2.spr",
+    "363/basic/sprites/main/4850-3.spr",
+    "363/basic/sprites/main/4850-4.spr",
+    "363/basic/sprites/main/4850-5.spr",
+    "363/basic/sprites/main/4850-6.spr",
+    "363/basic/sprites/main/4850-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1094064,
+   "definition_363": "#4850 1 karmiel spell two bomb two\n  104.attr(128)"
+  },
+  {
+   "gfx": 4857,
+   "role": "main",
+   "name_363": "taros count spell fly e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 4858
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20295,
+     "塔洛斯伯爵-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/shard08/4857-0.spr",
+    "363/basic/sprites/shard09/4857-1.spr",
+    "363/basic/sprites/shard10/4857-2.spr",
+    "363/basic/sprites/shard11/4857-3.spr",
+    "363/basic/sprites/shard12/4857-4.spr",
+    "363/basic/sprites/shard13/4857-5.spr",
+    "363/basic/sprites/shard14/4857-6.spr",
+    "363/basic/sprites/shard15/4857-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 132955,
+   "definition_363": "#4857 1 taros count spell fly e\n  0.animation(0 4,0.3:1 0.0:1<4126 0.1:1 0.2:1)\n  104.attr(8)\n  109.effect(5 4858)"
+  },
+  {
+   "gfx": 4858,
+   "role": "+second",
+   "name_363": "taros count spell bomb e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/shard09/4858-0.spr",
+    "363/basic/sprites/shard10/4858-1.spr",
+    "363/basic/sprites/shard11/4858-2.spr",
+    "363/basic/sprites/shard12/4858-3.spr",
+    "363/basic/sprites/shard13/4858-4.spr",
+    "363/basic/sprites/shard14/4858-5.spr",
+    "363/basic/sprites/shard15/4858-6.spr",
+    "363/basic/sprites/shard00/4858-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 223432,
+   "definition_363": "#4858 8 taros count spell bomb e\n  0.animation(1 4,0.3:4 0.0:2<4127 0.1:2 0.2:3)\n  104.attr(8)"
+  },
+  {
+   "gfx": 4859,
+   "role": "+second",
+   "name_363": "great spirit of fire fireball boom retouch",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/4859-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 88166,
+   "definition_363": "#4859 1\tgreat spirit of fire fireball boom retouch\n\t0.boom(0 6,0.5:4 0.0:4<1684 0.1:4 0.2:4 0.3:4 0.4:4)\n\t104.attr(8)"
+  },
+  {
+   "gfx": 5131,
+   "role": "main",
+   "name_363": "high tiger attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [
+    5132
+   ],
+   "overlay": [],
+   "attached": [
+    5132
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10076,
+     "高等斗虎-爆裂勾爪"
+    ],
+    [
+     11015,
+     "高等斗虎-爆裂勾爪"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5131-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 70981,
+   "definition_363": "#5131 1 high tiger attack three bomb e\n  0.animation(0 17,0.16:4 0.0:2 0.1:2 0.2:2! 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4)\n  104.attr(8)\n  105.clothes(1 5132)\n  109.effect(1 -1)"
+  },
+  {
+   "gfx": 5132,
+   "role": "attached",
+   "name_363": "high tiger attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5132-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 208363,
+   "definition_363": "#5132 1 high tiger attack three bomb e\n   104.attr(8)"
+  },
+  {
+   "gfx": 5261,
+   "role": "main",
+   "name_363": "thupon spell attack four e",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5262
+   ],
+   "cloth": [],
+   "overlay": [
+    5263
+   ],
+   "attached": [
+    5262,
+    5263
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     20194,
+     "特提斯-地裂踏擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5261-0.spr",
+    "363/basic/sprites/main/5261-1.spr",
+    "363/basic/sprites/main/5261-2.spr",
+    "363/basic/sprites/main/5261-3.spr",
+    "363/basic/sprites/main/5261-4.spr",
+    "363/basic/sprites/main/5261-5.spr",
+    "363/basic/sprites/main/5261-6.spr",
+    "363/basic/sprites/main/5261-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 287453,
+   "definition_363": "#5261 8 thupon spell attack four e\n  0.animation(1 10,0.8:4 0.0:0]5263 0.0:2<3527 0.1:3 0.2:4! 0.3:5 0.4:5 0.5:5 0.6:7 0.7:10)\n  101.shadow(5262)"
+  },
+  {
+   "gfx": 5262,
+   "role": "attached",
+   "name_363": "thupon spell attack four e s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5262-0.spr",
+    "363/basic/sprites/main/5262-1.spr",
+    "363/basic/sprites/main/5262-2.spr",
+    "363/basic/sprites/main/5262-3.spr",
+    "363/basic/sprites/main/5262-4.spr",
+    "363/basic/sprites/main/5262-5.spr",
+    "363/basic/sprites/main/5262-6.spr",
+    "363/basic/sprites/main/5262-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 120355,
+   "definition_363": "#5262 8 thupon spell attack four e s\n  102.type(0)"
+  },
+  {
+   "gfx": 5263,
+   "role": "attached",
+   "name_363": "thupon spell attack four ee",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    5264
+   ],
+   "overlay": [],
+   "attached": [
+    5264
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5263-0.spr",
+    "363/basic/sprites/main/5263-1.spr",
+    "363/basic/sprites/main/5263-2.spr",
+    "363/basic/sprites/main/5263-3.spr",
+    "363/basic/sprites/main/5263-4.spr",
+    "363/basic/sprites/main/5263-5.spr",
+    "363/basic/sprites/main/5263-6.spr",
+    "363/basic/sprites/main/5263-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 161991,
+   "definition_363": "#5263 8 thupon spell attack four ee\n  0.animation(1 6,0.5:5 0.0:2 0.1:3 0.2:4 0.3:5 0.4:5)\n  104.attr(8)\n  105.clothes(1 5264)"
+  },
+  {
+   "gfx": 5264,
+   "role": "attached",
+   "name_363": "thupon spell attack four eee",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5264-0.spr",
+    "363/basic/sprites/main/5264-1.spr",
+    "363/basic/sprites/main/5264-2.spr",
+    "363/basic/sprites/main/5264-3.spr",
+    "363/basic/sprites/main/5264-4.spr",
+    "363/basic/sprites/main/5264-5.spr",
+    "363/basic/sprites/main/5264-6.spr",
+    "363/basic/sprites/main/5264-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 201269,
+   "definition_363": "#5264 8 thupon spell attack four eee\n  104.attr(8)"
+  },
+  {
+   "gfx": 5280,
+   "role": "+second",
+   "name_363": "tiames first attack bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5280-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 11943,
+   "definition_363": "#5280 1 tiames first attack bomb e\n  0.animation(0 5,0.4:5 0.0:3<3541 0.1:3 0.2:4 0.3:5)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5281,
+   "role": "main",
+   "name_363": "tiames first attack fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5280
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20214,
+     "長老．泰瑪斯-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5281-0.spr",
+    "363/basic/sprites/main/5281-1.spr",
+    "363/basic/sprites/main/5281-2.spr",
+    "363/basic/sprites/main/5281-3.spr",
+    "363/basic/sprites/main/5281-4.spr",
+    "363/basic/sprites/main/5281-5.spr",
+    "363/basic/sprites/main/5281-6.spr",
+    "363/basic/sprites/main/5281-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 49052,
+   "definition_363": "#5281 8 tiames first attack fly e\n  0.animation( 1 3,0.2:3 0.0:3[3540 0.1:3)\n  104.attr(8)\n  109.effect(5 5280)"
+  },
+  {
+   "gfx": 5301,
+   "role": "main",
+   "name_363": "edea attack three fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5302
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20212,
+     "長老．艾迪爾-光球"
+    ],
+    [
+     20213,
+     "長老．琪娜-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5301-0.spr",
+    "363/basic/sprites/main/5301-1.spr",
+    "363/basic/sprites/main/5301-2.spr",
+    "363/basic/sprites/main/5301-3.spr",
+    "363/basic/sprites/main/5301-4.spr",
+    "363/basic/sprites/main/5301-5.spr",
+    "363/basic/sprites/main/5301-6.spr",
+    "363/basic/sprites/main/5301-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 26687,
+   "definition_363": "#5301 8 edea attack three fly e\n  0.animation(1 3,0.2:3 0.0:3[3570 0.1:3)\n  104.attr(8)\n  109.effect(5 5302)"
+  },
+  {
+   "gfx": 5302,
+   "role": "+second",
+   "name_363": "edea attack three fly bomb",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5302-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 39206,
+   "definition_363": "#5302 1 edea attack three fly bomb\n  0.animation(0 9,0.8:2 0.0:2<3571 0.1:2 0.2:3 0.3:3 0.4:4 0.5:4 0.6:5 0.7:5)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5320,
+   "role": "main",
+   "name_363": "silvasous air attack one spear fly",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5322
+    }
+   ],
+   "shadow": [
+    5321
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5321
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20177,
+     "風之守護者-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5320-0.spr",
+    "363/basic/sprites/main/5320-1.spr",
+    "363/basic/sprites/main/5320-2.spr",
+    "363/basic/sprites/main/5320-3.spr",
+    "363/basic/sprites/main/5320-4.spr",
+    "363/basic/sprites/main/5320-5.spr",
+    "363/basic/sprites/main/5320-6.spr",
+    "363/basic/sprites/main/5320-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 15185,
+   "definition_363": "#5320 8 silvasous air attack one spear fly\n  0.animation(1 2,0.1:2 0.0:2)\n  101.shadow(5321)\n  109.effect(5 5322)"
+  },
+  {
+   "gfx": 5321,
+   "role": "attached",
+   "name_363": "silvasous air attack one spear fly s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5321-0.spr",
+    "363/basic/sprites/main/5321-1.spr",
+    "363/basic/sprites/main/5321-2.spr",
+    "363/basic/sprites/main/5321-3.spr",
+    "363/basic/sprites/main/5321-4.spr",
+    "363/basic/sprites/main/5321-5.spr",
+    "363/basic/sprites/main/5321-6.spr",
+    "363/basic/sprites/main/5321-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 7852,
+   "definition_363": "#5321 8 silvasous air attack one spear fly s\n  102.type(0)"
+  },
+  {
+   "gfx": 5322,
+   "role": "+second",
+   "name_363": "silvasous air attack one spear hold",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5323
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5323
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5322-0.spr",
+    "363/basic/sprites/main/5322-1.spr",
+    "363/basic/sprites/main/5322-2.spr",
+    "363/basic/sprites/main/5322-3.spr",
+    "363/basic/sprites/main/5322-4.spr",
+    "363/basic/sprites/main/5322-5.spr",
+    "363/basic/sprites/main/5322-6.spr",
+    "363/basic/sprites/main/5322-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 7582,
+   "definition_363": "#5322 8 silvasous air attack one spear hold\n  0.animation(1 1,0.0:4)\n  101.shadow(5323)"
+  },
+  {
+   "gfx": 5323,
+   "role": "attached",
+   "name_363": "silvasous air attack one spear hold s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5323-0.spr",
+    "363/basic/sprites/main/5323-1.spr",
+    "363/basic/sprites/main/5323-2.spr",
+    "363/basic/sprites/main/5323-3.spr",
+    "363/basic/sprites/main/5323-4.spr",
+    "363/basic/sprites/main/5323-5.spr",
+    "363/basic/sprites/main/5323-6.spr",
+    "363/basic/sprites/main/5323-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 2993,
+   "definition_363": "#5323 8 silvasous air attack one spear hold s\n  102.type(0)"
+  },
+  {
+   "gfx": 5327,
+   "role": "main",
+   "name_363": "silvasous water attack one spear fly",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5329
+    }
+   ],
+   "shadow": [
+    5328
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5328
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20175,
+     "水之守護者-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5327-0.spr",
+    "363/basic/sprites/main/5327-1.spr",
+    "363/basic/sprites/main/5327-2.spr",
+    "363/basic/sprites/main/5327-3.spr",
+    "363/basic/sprites/main/5327-4.spr",
+    "363/basic/sprites/main/5327-5.spr",
+    "363/basic/sprites/main/5327-6.spr",
+    "363/basic/sprites/main/5327-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 13789,
+   "definition_363": "#5327 8 silvasous water attack one spear fly\n  0.animation(1 2,0.1:2 0.0:2)\n  101.shadow(5328)\n  109.effect(5 5329)"
+  },
+  {
+   "gfx": 5328,
+   "role": "attached",
+   "name_363": "silvasous water attack one spear fly s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5328-0.spr",
+    "363/basic/sprites/main/5328-1.spr",
+    "363/basic/sprites/main/5328-2.spr",
+    "363/basic/sprites/main/5328-3.spr",
+    "363/basic/sprites/main/5328-4.spr",
+    "363/basic/sprites/main/5328-5.spr",
+    "363/basic/sprites/main/5328-6.spr",
+    "363/basic/sprites/main/5328-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 8217,
+   "definition_363": "#5328 8 silvasous water attack one spear fly s\n  102.type(0)"
+  },
+  {
+   "gfx": 5329,
+   "role": "+second",
+   "name_363": "silvasous water attack one spear hold",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5330
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5330
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5329-0.spr",
+    "363/basic/sprites/main/5329-1.spr",
+    "363/basic/sprites/main/5329-2.spr",
+    "363/basic/sprites/main/5329-3.spr",
+    "363/basic/sprites/main/5329-4.spr",
+    "363/basic/sprites/main/5329-5.spr",
+    "363/basic/sprites/main/5329-6.spr",
+    "363/basic/sprites/main/5329-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 7410,
+   "definition_363": "#5329 8 silvasous water attack one spear hold\n  0.animation(1 1,0.0:4)\n  101.shadow(5330)"
+  },
+  {
+   "gfx": 5330,
+   "role": "attached",
+   "name_363": "silvasous water attack one spear hold s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5330-0.spr",
+    "363/basic/sprites/main/5330-1.spr",
+    "363/basic/sprites/main/5330-2.spr",
+    "363/basic/sprites/main/5330-3.spr",
+    "363/basic/sprites/main/5330-4.spr",
+    "363/basic/sprites/main/5330-5.spr",
+    "363/basic/sprites/main/5330-6.spr",
+    "363/basic/sprites/main/5330-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 2986,
+   "definition_363": "#5330 8 silvasous water attack one spear hold s\n  102.type(0)"
+  },
+  {
+   "gfx": 5334,
+   "role": "main",
+   "name_363": "silvasous fire attack one spear fly",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5336
+    }
+   ],
+   "shadow": [
+    5335
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5335
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20176,
+     "火之守護者-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5334-0.spr",
+    "363/basic/sprites/main/5334-1.spr",
+    "363/basic/sprites/main/5334-2.spr",
+    "363/basic/sprites/main/5334-3.spr",
+    "363/basic/sprites/main/5334-4.spr",
+    "363/basic/sprites/main/5334-5.spr",
+    "363/basic/sprites/main/5334-6.spr",
+    "363/basic/sprites/main/5334-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 15808,
+   "definition_363": "#5334 8 silvasous fire attack one spear fly\n  0.animation(1 2,0.1:2 0.0:2)\n  101.shadow(5335)\n  109.effect(5 5336)"
+  },
+  {
+   "gfx": 5335,
+   "role": "attached",
+   "name_363": "silvasous fire attack one spear fly s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5335-0.spr",
+    "363/basic/sprites/main/5335-1.spr",
+    "363/basic/sprites/main/5335-2.spr",
+    "363/basic/sprites/main/5335-3.spr",
+    "363/basic/sprites/main/5335-4.spr",
+    "363/basic/sprites/main/5335-5.spr",
+    "363/basic/sprites/main/5335-6.spr",
+    "363/basic/sprites/main/5335-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 8644,
+   "definition_363": "#5335 8 silvasous fire attack one spear fly s\n  102.type(0)"
+  },
+  {
+   "gfx": 5336,
+   "role": "+second",
+   "name_363": "silvasous fire attack one spear hold",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5337
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5337
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5336-0.spr",
+    "363/basic/sprites/main/5336-1.spr",
+    "363/basic/sprites/main/5336-2.spr",
+    "363/basic/sprites/main/5336-3.spr",
+    "363/basic/sprites/main/5336-4.spr",
+    "363/basic/sprites/main/5336-5.spr",
+    "363/basic/sprites/main/5336-6.spr",
+    "363/basic/sprites/main/5336-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 7749,
+   "definition_363": "#5336 8 silvasous fire attack one spear hold\n  0.animation(1 1,0.0:4)\n  101.shadow(5337)"
+  },
+  {
+   "gfx": 5337,
+   "role": "attached",
+   "name_363": "silvasous fire attack one spear hold s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5337-0.spr",
+    "363/basic/sprites/main/5337-1.spr",
+    "363/basic/sprites/main/5337-2.spr",
+    "363/basic/sprites/main/5337-3.spr",
+    "363/basic/sprites/main/5337-4.spr",
+    "363/basic/sprites/main/5337-5.spr",
+    "363/basic/sprites/main/5337-6.spr",
+    "363/basic/sprites/main/5337-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 3186,
+   "definition_363": "#5337 8 silvasous fire attack one spear hold s\n  102.type(0)"
+  },
+  {
+   "gfx": 5341,
+   "role": "main",
+   "name_363": "silvasous earth attack one spear fly",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5343
+    }
+   ],
+   "shadow": [
+    5342
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5342
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20174,
+     "土之守護者-投射攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5341-0.spr",
+    "363/basic/sprites/main/5341-1.spr",
+    "363/basic/sprites/main/5341-2.spr",
+    "363/basic/sprites/main/5341-3.spr",
+    "363/basic/sprites/main/5341-4.spr",
+    "363/basic/sprites/main/5341-5.spr",
+    "363/basic/sprites/main/5341-6.spr",
+    "363/basic/sprites/main/5341-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 14872,
+   "definition_363": "#5341 8 silvasous earth attack one spear fly\n  0.animation(1 2,0.1:2 0.0:2)\n  101.shadow(5342)\n  109.effect(5 5343)"
+  },
+  {
+   "gfx": 5342,
+   "role": "attached",
+   "name_363": "silvasous earth attack one spear fly s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5342-0.spr",
+    "363/basic/sprites/main/5342-1.spr",
+    "363/basic/sprites/main/5342-2.spr",
+    "363/basic/sprites/main/5342-3.spr",
+    "363/basic/sprites/main/5342-4.spr",
+    "363/basic/sprites/main/5342-5.spr",
+    "363/basic/sprites/main/5342-6.spr",
+    "363/basic/sprites/main/5342-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 7559,
+   "definition_363": "#5342 8 silvasous earth attack one spear fly s\n  102.type(0)"
+  },
+  {
+   "gfx": 5343,
+   "role": "+second",
+   "name_363": "silvasous earth attack one spear hold",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5344
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5344
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5343-0.spr",
+    "363/basic/sprites/main/5343-1.spr",
+    "363/basic/sprites/main/5343-2.spr",
+    "363/basic/sprites/main/5343-3.spr",
+    "363/basic/sprites/main/5343-4.spr",
+    "363/basic/sprites/main/5343-5.spr",
+    "363/basic/sprites/main/5343-6.spr",
+    "363/basic/sprites/main/5343-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 7350,
+   "definition_363": "#5343 8 silvasous earth attack one spear hold\n  0.animation(1 1,0.0:4)\n  101.shadow(5344)"
+  },
+  {
+   "gfx": 5344,
+   "role": "attached",
+   "name_363": "silvasous earth attack one spear hold s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5344-0.spr",
+    "363/basic/sprites/main/5344-1.spr",
+    "363/basic/sprites/main/5344-2.spr",
+    "363/basic/sprites/main/5344-3.spr",
+    "363/basic/sprites/main/5344-4.spr",
+    "363/basic/sprites/main/5344-5.spr",
+    "363/basic/sprites/main/5344-6.spr",
+    "363/basic/sprites/main/5344-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 3046,
+   "definition_363": "#5344 8 silvasous earth attack one spear hold s\n  102.type(0)"
+  },
+  {
+   "gfx": 5408,
+   "role": "main",
+   "name_363": "asheous eel attack two fly",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5410
+    }
+   ],
+   "shadow": [
+    5409
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5409
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20203,
+     "骨鰻魚-魚刺投射"
+    ],
+    [
+     12140,
+     "骨鰻魚-魚刺投射"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5408-0.spr",
+    "363/basic/sprites/main/5408-1.spr",
+    "363/basic/sprites/main/5408-2.spr",
+    "363/basic/sprites/main/5408-3.spr",
+    "363/basic/sprites/main/5408-4.spr",
+    "363/basic/sprites/main/5408-5.spr",
+    "363/basic/sprites/main/5408-6.spr",
+    "363/basic/sprites/main/5408-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 18297,
+   "definition_363": "#5408 8 asheous eel attack two fly\n  0.animation(1 3,0.2:3 0.0:3 0.1:3)\n  101.shadow(5409)\n  109.effect(5 5410)"
+  },
+  {
+   "gfx": 5409,
+   "role": "attached",
+   "name_363": "asheous eel attack two fly s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5409-0.spr",
+    "363/basic/sprites/main/5409-1.spr",
+    "363/basic/sprites/main/5409-2.spr",
+    "363/basic/sprites/main/5409-3.spr",
+    "363/basic/sprites/main/5409-4.spr",
+    "363/basic/sprites/main/5409-5.spr",
+    "363/basic/sprites/main/5409-6.spr",
+    "363/basic/sprites/main/5409-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 13559,
+   "definition_363": "#5409 8 asheous eel attack two fly s\n  102.type(0)"
+  },
+  {
+   "gfx": 5410,
+   "role": "main+second",
+   "name_363": "asheous eel attack two bomb",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5411
+   ],
+   "cloth": [],
+   "overlay": [],
+   "attached": [
+    5411
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10074,
+     "(6遠距離攻擊)-不曉得什麼在身上爆開 沒用到"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5410-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 2437,
+   "definition_363": "#5410 1 asheous eel attack two bomb\n  0.animation(0 2,0.1:4 0.0:4<3810)\n  101.shadow(5411)"
+  },
+  {
+   "gfx": 5411,
+   "role": "attached",
+   "name_363": "asheous eel attack two bomb s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5411-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 2437,
+   "definition_363": "#5411 1 asheous eel attack two bomb s\n  102.type(0)"
+  },
+  {
+   "gfx": 5415,
+   "role": "main",
+   "name_363": "drowned woman attack three fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 3,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [
+    5416
+   ],
+   "overlay": [],
+   "attached": [
+    5416
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20202,
+     "溺死的人-束髮飛鏢"
+    ],
+    [
+     12139,
+     "溺死的人-束髮飛鏢"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5415-0.spr",
+    "363/basic/sprites/main/5415-1.spr",
+    "363/basic/sprites/main/5415-2.spr",
+    "363/basic/sprites/main/5415-3.spr",
+    "363/basic/sprites/main/5415-4.spr",
+    "363/basic/sprites/main/5415-5.spr",
+    "363/basic/sprites/main/5415-6.spr",
+    "363/basic/sprites/main/5415-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 5156,
+   "definition_363": "#5415 8 drowned woman attack three fly e\n  0.animation(1 3,0.2:3 0.0:3 0.1:3)\n  104.attr(8)\n  105.cloth(1 5416)\n  109.effect(3 -1)"
+  },
+  {
+   "gfx": 5416,
+   "role": "attached",
+   "name_363": "drowned woman attack three fly ee",
+   "parts_header_363": 8,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5416-0.spr",
+    "363/basic/sprites/main/5416-1.spr",
+    "363/basic/sprites/main/5416-2.spr",
+    "363/basic/sprites/main/5416-3.spr",
+    "363/basic/sprites/main/5416-4.spr",
+    "363/basic/sprites/main/5416-5.spr",
+    "363/basic/sprites/main/5416-6.spr",
+    "363/basic/sprites/main/5416-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 5957,
+   "definition_363": "#5416 8 drowned woman attack three fly ee\n  104.attr(128)"
+  },
+  {
+   "gfx": 5417,
+   "role": "main",
+   "name_363": "drowned woman attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    5418,
+    5670,
+    5671
+   ],
+   "overlay": [],
+   "attached": [
+    5418,
+    5670,
+    5671
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     10073,
+     "溺死的人-束縛術"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5417-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 363,
+   "definition_363": "#5417 1 drowned woman attack three bomb e\n  0.animation(0 1,0.0:4)\n  104.attr(8)\n  105.cloth(3 5418 5670 5671)"
+  },
+  {
+   "gfx": 5418,
+   "role": "attached",
+   "name_363": "drowned woman attack three bomb ee",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5418-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 357,
+   "definition_363": "#5418 1 drowned woman attack three bomb ee\n  104.attr(128)"
+  },
+  {
+   "gfx": 5445,
+   "role": "main",
+   "name_363": "otu attack three fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5446
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20193,
+     "食腐獸-腐蝕毒液"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5445-0.spr",
+    "363/basic/sprites/main/5445-1.spr",
+    "363/basic/sprites/main/5445-2.spr",
+    "363/basic/sprites/main/5445-3.spr",
+    "363/basic/sprites/main/5445-4.spr",
+    "363/basic/sprites/main/5445-5.spr",
+    "363/basic/sprites/main/5445-6.spr",
+    "363/basic/sprites/main/5445-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 11187,
+   "definition_363": "#5445 8 otu attack three fly e\n  0.animation(1 3,0.2:3 0.0:3 0.1:3)\n  104.attr(8)\n  109.effect(5 5446)"
+  },
+  {
+   "gfx": 5446,
+   "role": "+second",
+   "name_363": "otu attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5446-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 11162,
+   "definition_363": "#5446 1 otu attack three bomb e\n  0.animation(0 7,0.6:6 0.0:2<3599 0.1:3 0.2:3 0.3:4 0.4:4 0.5:5)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5451,
+   "role": "main",
+   "name_363": "sael attack four fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5452
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20044,
+     "莎爾-魔法射出"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5451-0.spr",
+    "363/basic/sprites/main/5451-1.spr",
+    "363/basic/sprites/main/5451-2.spr",
+    "363/basic/sprites/main/5451-3.spr",
+    "363/basic/sprites/main/5451-4.spr",
+    "363/basic/sprites/main/5451-5.spr",
+    "363/basic/sprites/main/5451-6.spr",
+    "363/basic/sprites/main/5451-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 38116,
+   "definition_363": "#5451 8 sael attack four fly e\n  0.animation(1 3,0.2:3 0.0:3 0.1:3)\n  104.attr(8)\n  109.effect(5 5452)"
+  },
+  {
+   "gfx": 5452,
+   "role": "+second",
+   "name_363": "sael attack four bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5452-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 44590,
+   "definition_363": "#5452 1 sael attack four bomb e\n  0.animation(0 7,0.6:4 0.0:4<3612 0.1:4! 0.2:4 0.3:4 0.4:4 0.5:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5466,
+   "role": "main",
+   "name_363": "pazuzu after attack one fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5467
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20182,
+     "巴薩斯(變)-音速衝擊"
+    ],
+    [
+     20288,
+     "被拋棄的魔族．巴薩斯(變)-音速衝擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5466-0.spr",
+    "363/basic/sprites/main/5466-1.spr",
+    "363/basic/sprites/main/5466-2.spr",
+    "363/basic/sprites/main/5466-3.spr",
+    "363/basic/sprites/main/5466-4.spr",
+    "363/basic/sprites/main/5466-5.spr",
+    "363/basic/sprites/main/5466-6.spr",
+    "363/basic/sprites/main/5466-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 124084,
+   "definition_363": "#5466 8 pazuzu after attack one fly e\n  0.animation(1 2,0.1:4 0.0:2<3782)\n  104.attr(8)\n  109.effect(5 5467)"
+  },
+  {
+   "gfx": 5467,
+   "role": "+second",
+   "name_363": "pazuzu after attack one bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5467-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 68501,
+   "definition_363": "#5467 1 pazuzu after attack one bomb e\n  0.animation(0 6,0.5:4 0.0:4<3777 0.1:4 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5469,
+   "role": "main",
+   "name_363": "pazuzu after attack two fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5470
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10066,
+     "巴薩斯(變)-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5469-0.spr",
+    "363/basic/sprites/main/5469-1.spr",
+    "363/basic/sprites/main/5469-2.spr",
+    "363/basic/sprites/main/5469-3.spr",
+    "363/basic/sprites/main/5469-4.spr",
+    "363/basic/sprites/main/5469-5.spr",
+    "363/basic/sprites/main/5469-6.spr",
+    "363/basic/sprites/main/5469-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 39640,
+   "definition_363": "#5469 8 pazuzu after attack two fly e\n  0.animation(1 3,0.2:2 0.0:2 0.1:2)\n  104.attr(8)\n  109.effect(5 5470)"
+  },
+  {
+   "gfx": 5470,
+   "role": "+second",
+   "name_363": "pazuzu after attack two bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5470-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 33545,
+   "definition_363": "#5470 1 pazuzu after attack two bomb e\n  0.animation(0 6,0.5:4 0.0:4<3777 0.1:4 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5474,
+   "role": "main",
+   "name_363": "barod attack three fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5475
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20216,
+     "長老．巴陸德-光球"
+    ],
+    [
+     20217,
+     "長老．巴陸德-靈魂波動"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5474-0.spr",
+    "363/basic/sprites/main/5474-1.spr",
+    "363/basic/sprites/main/5474-2.spr",
+    "363/basic/sprites/main/5474-3.spr",
+    "363/basic/sprites/main/5474-4.spr",
+    "363/basic/sprites/main/5474-5.spr",
+    "363/basic/sprites/main/5474-6.spr",
+    "363/basic/sprites/main/5474-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 35589,
+   "definition_363": "#5474 8 barod attack three fly e\n  0.animation(1 3,0.2:2 0.0:2[3623 0.1:2)\n  104.attr(8)\n  109.effect(5 5475)"
+  },
+  {
+   "gfx": 5475,
+   "role": "+second",
+   "name_363": "barod attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5475-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 22707,
+   "definition_363": "#5475 1 barod attack three bomb e\n  0.animation(0 5,0.4:6 0.0:4[3622 0.1:4 0.2:5 0.3:6)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5521,
+   "role": "main",
+   "name_363": "cursed wizard attack two fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5522
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20190,
+     "受詛咒的黑暗妖精法師-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5521-0.spr",
+    "363/basic/sprites/main/5521-1.spr",
+    "363/basic/sprites/main/5521-2.spr",
+    "363/basic/sprites/main/5521-3.spr",
+    "363/basic/sprites/main/5521-4.spr",
+    "363/basic/sprites/main/5521-5.spr",
+    "363/basic/sprites/main/5521-6.spr",
+    "363/basic/sprites/main/5521-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 52122,
+   "definition_363": "#5521 8 cursed wizard attack two fly e\n  0.animation(1 3,0.2:2 0.0:2 0.1:2)\n  104.attr(8)\n  109.effect(5 5522)"
+  },
+  {
+   "gfx": 5522,
+   "role": "+second",
+   "name_363": "cursed wizard attack two bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5522-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 12084,
+   "definition_363": "#5522 1 cursed wizard attack two bomb e\n  0.animation(0 5,0.4:4 0.0:4<3863 0.1:4 0.2:4 0.3:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5524,
+   "role": "main",
+   "name_363": "cursed wizard attack three bomb e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20189,
+     "受詛咒的黑暗妖精法師-黑暗落雷"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5524-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 51183,
+   "definition_363": "#5524 1 cursed wizard attack three bomb e\n  0.animation(0 5,0.4:4 0.0:4<3867 0.1:4 0.2:4! 0.3:4)\n  104.attr(128)\n  109.effect(1 -1)"
+  },
+  {
+   "gfx": 5551,
+   "role": "main",
+   "name_363": "great king squid attack four e",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [
+    5552
+   ],
+   "cloth": [
+    5553
+   ],
+   "overlay": [],
+   "attached": [
+    5552,
+    5553
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20207,
+     "大王烏賊-觸手攻擊"
+    ],
+    [
+     12143,
+     "大王烏賊-觸手攻擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5551-0.spr",
+    "363/basic/sprites/main/5551-1.spr",
+    "363/basic/sprites/main/5551-2.spr",
+    "363/basic/sprites/main/5551-3.spr",
+    "363/basic/sprites/main/5551-4.spr",
+    "363/basic/sprites/main/5551-5.spr",
+    "363/basic/sprites/main/5551-6.spr",
+    "363/basic/sprites/main/5551-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 32324,
+   "definition_363": "#5551 8 great king squid attack four e\n  0.animation(1 6,0.5:4 0.0:1<3854 0.1:2 0.2:6 0.3:6 0.4:3)\n  101.shadow(5552)\n  105.cloth(1 5553)\n  109.effect(1 -1)"
+  },
+  {
+   "gfx": 5552,
+   "role": "attached",
+   "name_363": "great king squid attack four s",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5552-0.spr",
+    "363/basic/sprites/main/5552-1.spr",
+    "363/basic/sprites/main/5552-2.spr",
+    "363/basic/sprites/main/5552-3.spr",
+    "363/basic/sprites/main/5552-4.spr",
+    "363/basic/sprites/main/5552-5.spr",
+    "363/basic/sprites/main/5552-6.spr",
+    "363/basic/sprites/main/5552-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 9263,
+   "definition_363": "#5552 8 great king squid attack four s\n  102.type(0)"
+  },
+  {
+   "gfx": 5553,
+   "role": "attached",
+   "name_363": "great king squid attack four e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5553-0.spr",
+    "363/basic/sprites/main/5553-1.spr",
+    "363/basic/sprites/main/5553-2.spr",
+    "363/basic/sprites/main/5553-3.spr",
+    "363/basic/sprites/main/5553-4.spr",
+    "363/basic/sprites/main/5553-5.spr",
+    "363/basic/sprites/main/5553-6.spr",
+    "363/basic/sprites/main/5553-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 105632,
+   "definition_363": "#5553 8 great king squid attack four e\n  104.attr(8)"
+  },
+  {
+   "gfx": 5570,
+   "role": "main",
+   "name_363": "attendant attack one fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5571
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20219,
+     "長老隨從-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5570-0.spr",
+    "363/basic/sprites/main/5570-1.spr",
+    "363/basic/sprites/main/5570-2.spr",
+    "363/basic/sprites/main/5570-3.spr",
+    "363/basic/sprites/main/5570-4.spr",
+    "363/basic/sprites/main/5570-5.spr",
+    "363/basic/sprites/main/5570-6.spr",
+    "363/basic/sprites/main/5570-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 84960,
+   "definition_363": "#5570 8 attendant attack one fly e\n  0.animation(1 3,0.2:3 0.0:3 0.1:3)\n  104.attr(8)\n  109.effect(5 5571)"
+  },
+  {
+   "gfx": 5571,
+   "role": "+second",
+   "name_363": "attendant attack one bomb e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5571-0.spr",
+    "363/basic/sprites/main/5571-1.spr",
+    "363/basic/sprites/main/5571-2.spr",
+    "363/basic/sprites/main/5571-3.spr",
+    "363/basic/sprites/main/5571-4.spr",
+    "363/basic/sprites/main/5571-5.spr",
+    "363/basic/sprites/main/5571-6.spr",
+    "363/basic/sprites/main/5571-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 94427,
+   "definition_363": "#5571 8 attendant attack one bomb e\n  0.animation(1 6,0.5:4 0.0:4 0.1:4<3961 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5572,
+   "role": "main",
+   "name_363": "attendant attack two e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     20218,
+     "長老隨從-黑暗旋風"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5572-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 648756,
+   "definition_363": "#5572 1 attendant attack two e\n  0.animation(0 17,0.16:8 0.0:8 0.1:8 0.2:8 0.3:8 0.4:8 0.5:8 0.6:8! 0.7:8 0.8:8 0.9:8 0.10:8 0.11:8 0.12:8 0.13:8 0.14:8 0.15:8)\n  104.attr(128)"
+  },
+  {
+   "gfx": 5631,
+   "role": "main",
+   "name_363": "cursed knight attack three e",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 7,
+     "target": 5633
+    }
+   ],
+   "shadow": [
+    5632
+   ],
+   "cloth": [
+    5634
+   ],
+   "overlay": [],
+   "attached": [
+    5632,
+    5634
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20191,
+     "受詛咒的黑暗妖精騎士-地面震裂"
+    ],
+    [
+     20192,
+     "受詛咒的黑暗妖精騎士-黑暗地裂斬"
+    ],
+    [
+     16005,
+     "墳場的怨靈士兵-地裂斬"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5631-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 35619,
+   "definition_363": "#5631 1 cursed knight attack three e\n  0.animation(0 12,0.11:12 0.0:2 0.1:3 0.2:3<3939 0.3:4! 0.4:3 0.5:3 0.6:5 0.7:5 0.8:6 0.9:8 0.10:10)\n  101.shadow(5632)\n  105.cloth(1 5634)\n  109.effect(7 5633)"
+  },
+  {
+   "gfx": 5632,
+   "role": "attached",
+   "name_363": "cursed knight attack three e s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5632-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 9156,
+   "definition_363": "#5632 1 cursed knight attack three e s\n  102.type(0)"
+  },
+  {
+   "gfx": 5633,
+   "role": "+second",
+   "name_363": "cursed knight attack three ground e",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5777
+   ],
+   "cloth": [
+    5784
+   ],
+   "overlay": [],
+   "attached": [
+    5777,
+    5784
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5633-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 49271,
+   "definition_363": "#5633 1 cursed knight attack three ground e\n  0.animation(0 14,0.13:4 0.0:2 0.1:2 0.2:3<3939 0.3:4! 0.4:3 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:6 0.12:4)\n  101.shadow(5777)\n  105.cloth(1 5784)"
+  },
+  {
+   "gfx": 5634,
+   "role": "attached",
+   "name_363": "cursed knight attack three e two e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5634-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 41172,
+   "definition_363": "#5634 1 cursed knight attack three e two e\n  104.attr(128)"
+  },
+  {
+   "gfx": 5651,
+   "role": "main",
+   "name_363": "kirtaz storm",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [
+    5666
+   ],
+   "cloth": [
+    5652
+   ],
+   "overlay": [],
+   "attached": [
+    5652,
+    5666
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     20199,
+     "吉爾塔斯-沙塵暴"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5651-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 630657,
+   "definition_363": "#5651 1 kirtaz storm\n  0.animation(0 31,0.30:30 0.0:4 0.1:4 0.2:4<3944 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4! 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:10 0.28:15 0.29:30)\n  105.cloth(1 5652)\n  101.shadow(5666)"
+  },
+  {
+   "gfx": 5652,
+   "role": "attached",
+   "name_363": "kirtaz storm e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5652-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 1978031,
+   "definition_363": "#5652 1 kirtaz storm e\n  104.attr(8)"
+  },
+  {
+   "gfx": 5660,
+   "role": "main",
+   "name_363": "pazuzu small after attack one fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5661
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20180,
+     "小巴薩斯(變)-音速衝擊"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5660-0.spr",
+    "363/basic/sprites/main/5660-1.spr",
+    "363/basic/sprites/main/5660-2.spr",
+    "363/basic/sprites/main/5660-3.spr",
+    "363/basic/sprites/main/5660-4.spr",
+    "363/basic/sprites/main/5660-5.spr",
+    "363/basic/sprites/main/5660-6.spr",
+    "363/basic/sprites/main/5660-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 82506,
+   "definition_363": "#5660 8 pazuzu small after attack one fly e\n  0.animation(1 2,0.1:4 0.0:2<3782)\n  104.attr(8)\n  109.effect(5 5661)"
+  },
+  {
+   "gfx": 5661,
+   "role": "+second",
+   "name_363": "pazuzu small after attack one bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5661-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 36642,
+   "definition_363": "#5661 1 pazuzu small after attack one bomb e\n  0.animation(0 6,0.5:4 0.0:4<3777 0.1:4 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5663,
+   "role": "main",
+   "name_363": "pazuzu small after attack two fly e",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 5,
+     "target": 5664
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     10065,
+     "小巴薩斯(變)-光球"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/main/5663-0.spr",
+    "363/basic/sprites/main/5663-1.spr",
+    "363/basic/sprites/main/5663-2.spr",
+    "363/basic/sprites/main/5663-3.spr",
+    "363/basic/sprites/main/5663-4.spr",
+    "363/basic/sprites/main/5663-5.spr",
+    "363/basic/sprites/main/5663-6.spr",
+    "363/basic/sprites/main/5663-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 30639,
+   "definition_363": "#5663 8 pazuzu small after attack two fly e\n  0.animation(1 3,0.2:2 0.0:2 0.1:2)\n  104.attr(8)\n  109.effect(5 5664)"
+  },
+  {
+   "gfx": 5664,
+   "role": "+second",
+   "name_363": "pazuzu small after attack two bomb e",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5664-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 25685,
+   "definition_363": "#5664 1 pazuzu small after attack two bomb e\n  0.animation(0 6,0.5:4 0.0:4<3782 0.1:4 0.2:4 0.3:4 0.4:4)\n  104.attr(8)"
+  },
+  {
+   "gfx": 5666,
+   "role": "attached",
+   "name_363": "kirtaz storm s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5666-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 181266,
+   "definition_363": "#5666 1 kirtaz storm s\n  102.type(0)"
+  },
+  {
+   "gfx": 5670,
+   "role": "attached",
+   "name_363": "drowned woman attack three bomb eee",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5670-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 269,
+   "definition_363": "#5670 1 drowned woman attack three bomb eee\n 104.attr(8)"
+  },
+  {
+   "gfx": 5671,
+   "role": "attached",
+   "name_363": "drowned woman attack three bomb eeee",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5671-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 297,
+   "definition_363": "#5671 1 drowned woman attack three bomb eeee\n 104.attr(128)"
+  },
+  {
+   "gfx": 5777,
+   "role": "attached",
+   "name_363": "cursed knight attack three ground e s",
+   "parts_header_363": 1,
+   "attr": null,
+   "type": 0,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5777-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 12008,
+   "definition_363": "#5777 1 cursed knight attack three ground e s\n  102.type(0)"
+  },
+  {
+   "gfx": 5784,
+   "role": "attached",
+   "name_363": "cursed knight attack three ground e two e",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/main/5784-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 35429,
+   "definition_363": "#5784 1 cursed knight attack three ground e two e\n  104.attr(128)"
+  },
+  {
+   "gfx": 5805,
+   "role": "attached",
+   "name_363": "taros count attack two cloth effect",
+   "parts_header_363": 8,
+   "attr": null,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/shard02/5805-0.spr",
+    "363/basic/sprites/shard03/5805-1.spr",
+    "363/basic/sprites/shard04/5805-2.spr",
+    "363/basic/sprites/shard05/5805-3.spr",
+    "363/basic/sprites/shard06/5805-4.spr",
+    "363/basic/sprites/shard07/5805-5.spr",
+    "363/basic/sprites/shard08/5805-6.spr",
+    "363/basic/sprites/shard09/5805-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 354938,
+   "definition_363": "#5805 8 taros count attack two cloth effect"
+  },
+  {
+   "gfx": 5889,
+   "role": "main",
+   "name_363": "green lightning storm",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [
+    {
+     "mode": 1,
+     "target": -1
+    }
+   ],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20229,
+     "污濁光精靈王-污濁落雷"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/shard14/5889-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 163442,
+   "definition_363": "#5889 1 green lightning storm\n  0.animation(0 8,0.7:4 0.0:4<4336 0.1:4 0.2:4! 0.3:4 0.4:4 0.5:4 0.6:4)\n  104.attr(8)\n  109.effect(1 -1)"
+  },
+  {
+   "gfx": 5902,
+   "role": "main",
+   "name_363": "taros count attack two effect",
+   "parts_header_363": 8,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    5805
+   ],
+   "overlay": [],
+   "attached": [
+    5805
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": true,
+   "in_expansion_definitions": true,
+   "skills": [
+    [
+     20110,
+     "魂騎士-大地崩裂術"
+    ],
+    [
+     12065,
+     "魂騎士-大地崩裂術"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/shard00/5902-0.spr",
+    "363/basic/sprites/shard01/5902-1.spr",
+    "363/basic/sprites/shard02/5902-2.spr",
+    "363/basic/sprites/shard03/5902-3.spr",
+    "363/basic/sprites/shard04/5902-4.spr",
+    "363/basic/sprites/shard05/5902-5.spr",
+    "363/basic/sprites/shard06/5902-6.spr",
+    "363/basic/sprites/shard07/5902-7.spr"
+   ],
+   "source_file_count": 8,
+   "source_bytes": 1999189,
+   "definition_363": "#5902 8 taros count attack two effect\n  0.animation(1 15,0.14:5 0.0:3[4129 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:4 0.8:4 0.9:4! 0.10:4 0.11:5 0.12:5 0.13:5)\n  104.attr(8)\n  105.cloth(1 5805)"
+  },
+  {
+   "gfx": 6317,
+   "role": "main",
+   "name_363": "panda spell attack e one",
+   "parts_header_363": 1,
+   "attr": 8,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [
+    6318
+   ],
+   "overlay": [],
+   "attached": [
+    6318
+   ],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [
+    [
+     11017,
+     "熊貓-熊貓臉"
+    ]
+   ],
+   "source_files": [
+    "363/basic/sprites/shard01/6317-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 12521,
+   "definition_363": "#6317 1 panda spell attack e one\n  0.animation(0 9,0.7:4 0.0:0<4573 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4)\n  104.attr(8)\n  105.cloth(1 6318)"
+  },
+  {
+   "gfx": 6318,
+   "role": "attached",
+   "name_363": "panda spell attack e two",
+   "parts_header_363": 1,
+   "attr": 128,
+   "type": null,
+   "effect109": [],
+   "shadow": [],
+   "cloth": [],
+   "overlay": [],
+   "attached": [],
+   "def182": true,
+   "spr182": false,
+   "def363": true,
+   "in_expansion_manifest": false,
+   "in_expansion_definitions": false,
+   "skills": [],
+   "source_files": [
+    "363/basic/sprites/shard02/6318-0.spr"
+   ],
+   "source_file_count": 1,
+   "source_bytes": 9423,
+   "definition_363": "#6318 1 panda spell attack e two\n  104.attr(128)"
+  }
+ ]
+}

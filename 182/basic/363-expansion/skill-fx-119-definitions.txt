@@ -1,0 +1,749 @@
+# 技能特效缺登記 119＋附屬 54：363 list.spr 定義全文（原號，2026-12-29 核對）
+# 182 定義全有但 Sprite.pak 無原圖；原圖取本 repo 363/basic/sprites/，見 skill-fx-119-manifest.json
+
+#2754 1	spirit of earth boss rockdown s
+	102.type(0)
+
+#2819 1	zenith queen spell e venom
+	0.spell(0 13,0.12:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4)
+	104.attr(8)
+
+#3363 8  dark elementalist e multi
+	0.effect(1 14,0.13:4 0.0:4[1089 0.1:4 0.2:3 0.3:2 0.4:2 0.5:3 0.6:2 0.7:4 0.8:4! 0.9:4 0.10:4 0.11:5 0.12:5)
+	104.attr(128)
+
+#3396 1 super grimreaper sickle e screen
+	0.effect(0 4,0.3:1 0.0:1[1183 0.1:1 0.2:1)
+	104.attr(8)
+	109.effect(5 3397)
+
+#3397 1 super grimreaper hit e screen
+	0.effect(0 14,0.13:3 0.0:3 0.1:2[1184 0.2:1 0.3:2 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3)
+	104.attr(8)
+	109.effect(6 -1)
+
+#3401 1 dire bat ll e screen
+	0.effect(0 6,0.5:4 0.0:4 0.1:4[1179 0.2:4 0.3:4 0.4:4)
+	104.attr(8)
+
+#3417 8 dire bat l e screen
+	0.effect(1 12,0.11:4 0.0:4 0.1:4 0.2:4 0.3:4[1178 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)
+	104.attr(8)
+	109.effect(5 3401)
+
+#3572 1 deep flower attack
+	0.animation(0 10,0.9:4 0.0:5[1233 0.1:7! 0.2:6 0.3:5 0.4:5 0.5:5 0.6:5 0.7:5 0.8:4)
+	101.shadow(3573)
+	102.type(0)
+	109.effect(1 -1)
+
+#3573 1 deep flower attack s
+	102.type(0)
+
+#3584 1 mole rock
+	0.animation(0 1,0.0:4)
+	101.shadow(3595)
+	102.type(9)
+	109.effect(3 -1)
+
+#3595 1 mole rock s
+	102.type(0)
+
+#3685 8 ice eruption
+	0.animation(1 13,0.12:2 0.0:3 0.1:3[1271 0.2:6! 0.3:5 0.4:6 0.5:7 0.6:8 0.7:8 0.8:9 0.9:9 0.10:10 0.11:10)
+	101.shadow(3686)
+	104.type(8)
+	109.effect(7 3687)
+
+#3686 8 ice eruption s
+	102.type(0)
+
+#3687 1 ice and eruption
+	0.animation(0 12,0.11:2 0.0:2 0.1:3[1272 0.2:6! 0.3:4 0.4:4 0.5:4 0.6:5 0.7:6 0.8:7 0.9:8 0.10:9)
+	101.shadow(3688)
+	104.type(8)
+	109.effect(6 -1)
+
+#3688 1 ice and eruption s
+	102.type(0)
+
+#3700 1 black wizard attack e
+	0.effect(0 11,0.10:4 0.0:4 0.1:4 0.2:4[1280 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)
+	102.type(0)
+	104.attr(128)
+	109.effect(1 -1)
+
+#3704 1 cone of cold ii bomb
+	0.animation(0 10,0.9:4 0.0:2 0.1:2[1281 0.2:3 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4)
+	102.type(0)
+	104.attr(8)
+	109.effect(1 -1)
+
+#3705 8 cone of cold ii shooting
+	0.animation(1 3,0.2:1<1282 0.0:1 0.1:1)
+	102.type(0)
+	104.attr(8)
+	109.effect(3 3704)
+
+#3762 1 darkelf forester ii attack
+	0.animation(0 6,0.10:4 0.5:4<1323! 0.6:4 0.7:4 0.8:4 0.9:4)
+	101.shadow(3763)
+	102.type(0)
+	105.clothes(1 3764)
+	109.effect(1 -1)
+
+#3763 1 darkelf forester attack s
+	102.type(0)
+
+#3764 1 darkelf forester attack e
+	102.type(0)
+	104.attr(8)
+
+#4026 1	abyss flame attack e
+	0.fireball(0 3,0.2:4 0.0:4[969 0.1:4)
+	104.attr(8)
+	109.effect(3 4027)
+
+#4027 1	abyss flame attack e boom
+	0.boom(0 6,0.5:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4)
+	104.attr(8)
+
+#4031 1	abyss ground rockdown
+	0.rockdown(0 11,0.10:4 0.0:4[965 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)
+	101.shadow(2754)
+	105.clothes(1 4032)
+	109.effect(1 -1)
+
+#4032 1	abyss ground rockdown effect
+	102.type(0)
+	104.attr(8)
+
+#4081 8 blue tale laser fly
+	0.animation(1 2,0.1:4 0.0:4)
+	104.attr(8)
+	109.effect(5 4082)
+
+#4082 8 blue tale laser hit
+	0.animation(1 4,0.3:4 0.0:4<1488 0.1:4 0.2:4)
+	104.attr(8)
+	109.effect(6 -1)
+
+#4156 8 antaras effect fly
+	0.animation(1 4,0.3:1 0.0:1 0.1:1 0.2:1)
+	102.type(0)
+	105.clothes(1 4157)
+	109.effect(5 4159)
+
+#4157 8 antaras effect fly
+	102.type(0)
+	104.attr(8)
+
+#4159 8 antaras effect boom
+	0.animation(1 17,0.16:4 0.0:2 0.1:2! 0.2:2<1386 0.3:2 0.4:2 0.5:2 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:4 0.12:4 0.13:4 0.14:5 0.15:5)
+	104.attr(8)
+	105.cloths(1 4196)
+
+#4163 8 fafurion effect fly
+	0.animation(1 4,0.3:2 0.0:2[1389 0.1:2 0.2:2)
+	102.type(0)
+	104.attr(8)
+	109.effect(5 4165)
+
+#4165 8 fafurion effect boom
+	0.animation(1 12,0.11:5 0.0:1 0.1:2<1388 0.2:2 0.3:2 0.4:2 0.5:3 0.6:3 0.7:4 0.8:4 0.9:5 0.10:5)
+	104.attr(8)
+
+#4166 8 lindvior effect fly
+	0.animation(1 4,0.3:1 0.0:1<1395 0.1:1 0.2:1)
+	102.type(0)
+	104.attr(8)
+	109.effect(5 4167)
+
+#4167 1 lindvior effect boom
+	0.animation(0 31,0.30:2 0.0:2 0.1:2 0.2:2<1394 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2 0.20:2 0.21:2 0.22:2 0.23:2 0.24:2 0.25:2 0.26:2 0.27:2 0.28:2 0.29:2)
+	104.attr(8)
+
+#4170 8 mambo rabbit v e
+	0.animation(1 15,0.14:2 0.0:2 0.1:2 0.2:3 0.3:2 0.4:2 0.5:4 0.6:4 0.7:3[1465 0.8:3 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2)
+	102.type(0)
+	104.attr(8)
+
+#4196 8 antharas effect
+	102.type(0)
+
+#4238 8 high lizardman fly
+	0.animation(1 4,0.3:1 0.0:1[1389 0.1:1 0.2:1)
+	102.type(0)
+	104.attr(8)
+	109.effect(5 4239)
+
+#4239 1 high lizardman boom
+	0.animation(0 11,0.10:2 0.0:2[1444 0.1:2 0.2:3 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4 0.9:5)
+	102.type(0)
+	104.attr(8)
+
+#4373 8 ariorc attack i e
+	0.animation(1 15,0.14:4 0.0:4 0.1:4 0.2:4 0.3:4[1631 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4)
+	104.attr(8)
+
+#4374 8 ariorc attack ii e
+	0.animation(1 11,0.10:5 0.0:2 0.1:3 0.2:3 0.3:3 0.4:4 0.5:4<1634 0.6:4 0.7:4 0.8:4 0.9:4)
+	104.attr(8)
+
+#4375 8 ariorc attack iii e
+	0.animation(1 9,0.8:3 0.0:3 0.1:2 0.2:2 0.3:4 0.4:2 0.5:2 0.6:4 0.7:3)
+	104.attr(8)
+
+#4406 1	great spirit of fire fireball retouch
+	0.fireball(0 4,0.2:4 0.0:0<969 0.0:4 0.1:4)
+	104.attr(8)
+	109.effect(5 4859)
+
+#4432 8 ariorc fire
+	0.animation(1 4,0.3:1 0.0:1<97 0.1:1 0.2:1)
+	102.type(0)
+	104.attr(8)
+	109.effect(5 4433)
+
+#4433 1 ariorc boom
+	0.animation(0 8,0.7:2 0.0:2<1282 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2)
+	104.attr(8)
+
+#4496 8 spirid magic fly
+	0.animation(1 4,0.3:1 0.0:1<1625 0.1:1 0.2:1)
+	104.attr(128)
+	105.clothes(2 4497 4498)
+	109.effect(5 4499)
+
+#4497 8 spirid magic fly e
+	104.attr(8)
+
+#4498 8 spirid magic fly ee
+	104.attr(8)
+
+#4499 1 spirid magic hit
+	0.animation(0 6,0.5:4 0.0:2<1624 0.1:2 0.2:4 0.3:4 0.4:4)
+	104.attr(128)
+	105.clothes(2 4500 4501)
+
+#4500 1 spirid magic hit e
+	104.attr(8)
+
+#4501 1 spirid magic hit ee
+	104.attr(8)
+
+#4505 8 spirid quarter magic fly
+	0.animation(1 4,0.3:1 0.0:1<1625 0.1:1 0.2:1)
+	104.attr(128)
+	105.clothes(2 4506 4507)
+	109.effect(5 4508)
+
+#4506 8 spirid quarter magic fly e
+	104.attr(8)
+
+#4507 8 spirid quarter magic fly ee
+	104.attr(8)
+
+#4508 1 spirid quarter magic hit
+	0.animation(0 6,0.5:4 0.0:2<1624 0.1:2 0.2:4 0.3:4 0.4:4)
+	104.attr(128)
+	105.clothes(2 4509 4510)
+
+#4509 1 spirid quarter magic hit e
+	104.attr(8)
+
+#4510 1 spirid quarter magic hit ee
+	104.attr(8)
+
+#4523 8 priest of chaos two flying spear
+	0.animation(1 3,0.1:2 0.0:0 0.0:2)
+	101.shadow(4524)
+	109.effect(3 -1)
+
+#4524 8 priest of chaos two flying spear s
+	102.type(0)
+
+#4530 8 slave spell dir e
+	0.animation(1 4,0.3:1 0.0:1<1693 0.1:1 0.2:1)
+	104.attr(8)
+	109.effect(3 -1)
+
+#4536 8 helvine undedly fire fly
+  0.animation(1 4,0.3:4 0.0:4 0.1:4 0.2:4)
+  104.attr(8)
+  109.effect(5 4537)
+
+#4537 1 helvine undedly fire boom
+  0.animation(0 6,0.5:4 0.0:4<1827 0.1:4 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#4539 1 helvine deadfall
+  0.animation(0 29,0.28:4 0.0:4 0.1:4<1823 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4! 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4)
+  104.attr(128)
+  109.effect(2 -1)
+
+#4547 1 priest of chaos three magic fly
+  0.animation(0 3,0.2:1 0.0:1<1943 0.1:1)
+  104.attr(8)
+  109.effect(3 -1)
+
+#4552 8 priest of chaos one fly spear
+  0.animation(1 3,0.0:0 0.1:2<1958 0.0:2)
+  101.shadow(4553)
+  109.effect(3 -1)
+
+#4553 8 priest of chaos one fly spear s
+  102.type(0)
+
+#4568 8 baeckg e
+  0.animation(1 8,0.7:4 0.0:12 0.1:1 0.2:2<3354 0.3:2 0.4:2 0.5:3! 0.6:3)
+  104.attr(8)
+
+#4584 1 white dog magic e
+  0.animation(0 16,0.15:4 0.0:4 0.1:4<3373 0.2:2 0.3:2! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4)
+  104.attr(8)
+  109.effect(1 -1)
+
+#4592 8 death attack three fly
+  0.animation(1 4,0.3:1 0.0:1<3030 0.1:1 0.2:1)
+  104.attr(8)
+  109.effect(5 4593)
+
+#4593 8 death attack three hit
+  0.animation(1 4,0.3:4 0.0:4<3031 0.1:4 0.2:4)
+  104.attr(8)
+
+#4599 8 chaos attack three fly
+  0.animation(1 4,0.3:1 0.0:1<3047 0.1:1 0.2:1)
+  104.attr(8)
+  109.effect(5 4600)
+
+#4600 1 chaos attack three bomb
+  0.animation(0 7,0.6:4 0.0:4<3048 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4)
+  104.attr(8)
+
+#4621 8 attack two blade fly
+  0.animation(1 4,0.3:1 0.0:1<1693 0.1:1 0.2:1)
+  104.attr(8)
+  109.effect(3 -1)
+
+#4629 8 Cripers attack two fly e
+  0.animation(1 4,0.3:1 0.0:1 0.1:1 0.2:1)
+  104.attr(8)
+  109.effect(5 4630)
+
+#4630 8 Cripers attack two hit e
+  0.animation(1 6,0.5:4 0.0:4<1830 0.1:4 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#4660 8 dark_overlord attack one hell explosion
+  0.animation(1 5,0:4:1 0.0:1 0.1:1 0.2:1 0.3:1)
+  104.attr(8)
+  109.effect(5 4661)
+
+#4661 1 dark_overlord attack one hell explosion(explosion)
+  0.animation(0 8,0.7:3 0.0:3<1836 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3)
+  104.attr(8)
+
+#4706 8 kait attack two fly
+  0.animation(1 2,0.1:4 0.0:4)
+  104.attr(8)
+  109.effect(5 4707)
+
+#4707 8 kait attack two bomb
+  0.animation(1 7,0.6:4 0.0:4<1870 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4)
+  104.attr(8)
+
+#4749 8 cargo attack two fly e
+ 0.animation(1 4,0.3:1 0.0:1<3140 0.1:1 0.2:1)
+ 104.attr(8)
+ 109.effect(5 4750)
+
+#4750 1 cargo attack two bomb e
+ 0.animation(0 5,0.4:4 0.0:2 0.1:2<3141 0.2:4 0.3:4)
+ 104.attr(8)
+
+#4794 8 mammon attack three fly e
+ 0.animation(1 4,0.3:1 0.0:1<4097 0.1:1 0.2:1)
+ 104.attr(8)
+ 109.effect(5 4795)
+
+#4795 1 mammon attack three bomb e
+ 0.animation(0 4,0.3:4 0.0:2<4098 0.1:3 0.2:4)
+ 104.attr(8)
+
+#4834 8 xinclair spell one fly e
+  0.animation(1 4,0.3:4 0.0:4[4126 0.1:4 0.2:4)
+  104.attr(8)
+  109.effect(5 4835)
+
+#4835 1 xinclair spell one bomb e
+  0.animation(0 14,0.13:4 0.0:4[4127 0.1:4<1861 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4)
+  104.attr(8)
+
+#4836 1 xinclair spell two e
+  0.animation(0 12,0.10:4 0.0:0]4837 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4<1859 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)
+  104.attr(8)
+  109.effect(0 -1)
+
+#4837 1 xinclair spell two bomb one
+  0.animation(0 35,0.34:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4<1860 0.10:40 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4 0.28:4 0.29:4 0.30:4 0.31:4 0.32:4 0.33:4)
+  105.clothes(1 4838)
+  104.attr(8)
+
+#4838 1 xinclair spell two bomb two
+  104.attr(8)
+
+#4840 8 baunti spell one fly e
+  0.animation(1 4,0.3:4 0.0:4 0.1:4 0.2:4)
+  104.attr(8)
+  109.effect(5 4841)
+
+#4841 1 baunti spell one bomb e
+  0.animation(0 14,0.13:4 0.0:4 0.1:4<1858 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4)
+  104.attr(8)
+
+#4842 1 baunti spell two e
+  0.animation(0 13,0.11:4 0.0:0]4843 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4<1855 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)
+  104.attr(8)
+  109.effect(0 -1)
+
+#4843 1 baunti spell two bomb one
+  0.animation(0 30,0.29:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4<1856 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4 0.28:4)
+  105.clothes(1 4844)
+  104.attr(8)
+
+#4844 1 baunti spell two bomb two
+  104.attr(8)
+
+#4846 8 karmiel spell one fly e
+  0.animation(1 4,0.3:4 0.0:4 0.1:4 0.2:4)
+  104.attr(128)
+  109.effect(5 4847)
+
+#4847 1 karmiel spell one bomb e
+  0.animation(0 14,0.13:4 0.0:4 0.1:4<1863 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4)
+  104.attr(128)
+
+#4848 1 karmiel spell two e
+  0.animation(0 12,0.10:4 0.0:0]4849 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4<1859 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)
+  104.attr(128)
+  109.effect(0 -1)
+
+#4849 1 karmiel spell two bomb one
+  0.animation(0 35,0.34:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4<1860 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:4 0.28:4 0.29:4 0.30:4 0.31:4 0.32:4 0.33:4)
+  105.clothes(1 4850)
+  104.attr(128)
+
+#4850 1 karmiel spell two bomb two
+  104.attr(128)
+
+#4857 1 taros count spell fly e
+  0.animation(0 4,0.3:1 0.0:1<4126 0.1:1 0.2:1)
+  104.attr(8)
+  109.effect(5 4858)
+
+#4858 8 taros count spell bomb e
+  0.animation(1 4,0.3:4 0.0:2<4127 0.1:2 0.2:3)
+  104.attr(8)
+
+#4859 1	great spirit of fire fireball boom retouch
+	0.boom(0 6,0.5:4 0.0:4<1684 0.1:4 0.2:4 0.3:4 0.4:4)
+	104.attr(8)
+
+#5131 1 high tiger attack three bomb e
+  0.animation(0 17,0.16:4 0.0:2 0.1:2 0.2:2! 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4)
+  104.attr(8)
+  105.clothes(1 5132)
+  109.effect(1 -1)
+
+#5132 1 high tiger attack three bomb e
+   104.attr(8)
+
+#5261 8 thupon spell attack four e
+  0.animation(1 10,0.8:4 0.0:0]5263 0.0:2<3527 0.1:3 0.2:4! 0.3:5 0.4:5 0.5:5 0.6:7 0.7:10)
+  101.shadow(5262)
+
+#5262 8 thupon spell attack four e s
+  102.type(0)
+
+#5263 8 thupon spell attack four ee
+  0.animation(1 6,0.5:5 0.0:2 0.1:3 0.2:4 0.3:5 0.4:5)
+  104.attr(8)
+  105.clothes(1 5264)
+
+#5264 8 thupon spell attack four eee
+  104.attr(8)
+
+#5280 1 tiames first attack bomb e
+  0.animation(0 5,0.4:5 0.0:3<3541 0.1:3 0.2:4 0.3:5)
+  104.attr(8)
+
+#5281 8 tiames first attack fly e
+  0.animation( 1 3,0.2:3 0.0:3[3540 0.1:3)
+  104.attr(8)
+  109.effect(5 5280)
+
+#5301 8 edea attack three fly e
+  0.animation(1 3,0.2:3 0.0:3[3570 0.1:3)
+  104.attr(8)
+  109.effect(5 5302)
+
+#5302 1 edea attack three fly bomb
+  0.animation(0 9,0.8:2 0.0:2<3571 0.1:2 0.2:3 0.3:3 0.4:4 0.5:4 0.6:5 0.7:5)
+  104.attr(8)
+
+#5320 8 silvasous air attack one spear fly
+  0.animation(1 2,0.1:2 0.0:2)
+  101.shadow(5321)
+  109.effect(5 5322)
+
+#5321 8 silvasous air attack one spear fly s
+  102.type(0)
+
+#5322 8 silvasous air attack one spear hold
+  0.animation(1 1,0.0:4)
+  101.shadow(5323)
+
+#5323 8 silvasous air attack one spear hold s
+  102.type(0)
+
+#5327 8 silvasous water attack one spear fly
+  0.animation(1 2,0.1:2 0.0:2)
+  101.shadow(5328)
+  109.effect(5 5329)
+
+#5328 8 silvasous water attack one spear fly s
+  102.type(0)
+
+#5329 8 silvasous water attack one spear hold
+  0.animation(1 1,0.0:4)
+  101.shadow(5330)
+
+#5330 8 silvasous water attack one spear hold s
+  102.type(0)
+
+#5334 8 silvasous fire attack one spear fly
+  0.animation(1 2,0.1:2 0.0:2)
+  101.shadow(5335)
+  109.effect(5 5336)
+
+#5335 8 silvasous fire attack one spear fly s
+  102.type(0)
+
+#5336 8 silvasous fire attack one spear hold
+  0.animation(1 1,0.0:4)
+  101.shadow(5337)
+
+#5337 8 silvasous fire attack one spear hold s
+  102.type(0)
+
+#5341 8 silvasous earth attack one spear fly
+  0.animation(1 2,0.1:2 0.0:2)
+  101.shadow(5342)
+  109.effect(5 5343)
+
+#5342 8 silvasous earth attack one spear fly s
+  102.type(0)
+
+#5343 8 silvasous earth attack one spear hold
+  0.animation(1 1,0.0:4)
+  101.shadow(5344)
+
+#5344 8 silvasous earth attack one spear hold s
+  102.type(0)
+
+#5408 8 asheous eel attack two fly
+  0.animation(1 3,0.2:3 0.0:3 0.1:3)
+  101.shadow(5409)
+  109.effect(5 5410)
+
+#5409 8 asheous eel attack two fly s
+  102.type(0)
+
+#5410 1 asheous eel attack two bomb
+  0.animation(0 2,0.1:4 0.0:4<3810)
+  101.shadow(5411)
+
+#5411 1 asheous eel attack two bomb s
+  102.type(0)
+
+#5415 8 drowned woman attack three fly e
+  0.animation(1 3,0.2:3 0.0:3 0.1:3)
+  104.attr(8)
+  105.cloth(1 5416)
+  109.effect(3 -1)
+
+#5416 8 drowned woman attack three fly ee
+  104.attr(128)
+
+#5417 1 drowned woman attack three bomb e
+  0.animation(0 1,0.0:4)
+  104.attr(8)
+  105.cloth(3 5418 5670 5671)
+
+#5418 1 drowned woman attack three bomb ee
+  104.attr(128)
+
+#5445 8 otu attack three fly e
+  0.animation(1 3,0.2:3 0.0:3 0.1:3)
+  104.attr(8)
+  109.effect(5 5446)
+
+#5446 1 otu attack three bomb e
+  0.animation(0 7,0.6:6 0.0:2<3599 0.1:3 0.2:3 0.3:4 0.4:4 0.5:5)
+  104.attr(8)
+
+#5451 8 sael attack four fly e
+  0.animation(1 3,0.2:3 0.0:3 0.1:3)
+  104.attr(8)
+  109.effect(5 5452)
+
+#5452 1 sael attack four bomb e
+  0.animation(0 7,0.6:4 0.0:4<3612 0.1:4! 0.2:4 0.3:4 0.4:4 0.5:4)
+  104.attr(8)
+
+#5466 8 pazuzu after attack one fly e
+  0.animation(1 2,0.1:4 0.0:2<3782)
+  104.attr(8)
+  109.effect(5 5467)
+
+#5467 1 pazuzu after attack one bomb e
+  0.animation(0 6,0.5:4 0.0:4<3777 0.1:4 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#5469 8 pazuzu after attack two fly e
+  0.animation(1 3,0.2:2 0.0:2 0.1:2)
+  104.attr(8)
+  109.effect(5 5470)
+
+#5470 1 pazuzu after attack two bomb e
+  0.animation(0 6,0.5:4 0.0:4<3777 0.1:4 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#5474 8 barod attack three fly e
+  0.animation(1 3,0.2:2 0.0:2[3623 0.1:2)
+  104.attr(8)
+  109.effect(5 5475)
+
+#5475 1 barod attack three bomb e
+  0.animation(0 5,0.4:6 0.0:4[3622 0.1:4 0.2:5 0.3:6)
+  104.attr(8)
+
+#5521 8 cursed wizard attack two fly e
+  0.animation(1 3,0.2:2 0.0:2 0.1:2)
+  104.attr(8)
+  109.effect(5 5522)
+
+#5522 1 cursed wizard attack two bomb e
+  0.animation(0 5,0.4:4 0.0:4<3863 0.1:4 0.2:4 0.3:4)
+  104.attr(8)
+
+#5524 1 cursed wizard attack three bomb e
+  0.animation(0 5,0.4:4 0.0:4<3867 0.1:4 0.2:4! 0.3:4)
+  104.attr(128)
+  109.effect(1 -1)
+
+#5551 8 great king squid attack four e
+  0.animation(1 6,0.5:4 0.0:1<3854 0.1:2 0.2:6 0.3:6 0.4:3)
+  101.shadow(5552)
+  105.cloth(1 5553)
+  109.effect(1 -1)
+
+#5552 8 great king squid attack four s
+  102.type(0)
+
+#5553 8 great king squid attack four e
+  104.attr(8)
+
+#5570 8 attendant attack one fly e
+  0.animation(1 3,0.2:3 0.0:3 0.1:3)
+  104.attr(8)
+  109.effect(5 5571)
+
+#5571 8 attendant attack one bomb e
+  0.animation(1 6,0.5:4 0.0:4 0.1:4<3961 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#5572 1 attendant attack two e
+  0.animation(0 17,0.16:8 0.0:8 0.1:8 0.2:8 0.3:8 0.4:8 0.5:8 0.6:8! 0.7:8 0.8:8 0.9:8 0.10:8 0.11:8 0.12:8 0.13:8 0.14:8 0.15:8)
+  104.attr(128)
+
+#5631 1 cursed knight attack three e
+  0.animation(0 12,0.11:12 0.0:2 0.1:3 0.2:3<3939 0.3:4! 0.4:3 0.5:3 0.6:5 0.7:5 0.8:6 0.9:8 0.10:10)
+  101.shadow(5632)
+  105.cloth(1 5634)
+  109.effect(7 5633)
+
+#5632 1 cursed knight attack three e s
+  102.type(0)
+
+#5633 1 cursed knight attack three ground e
+  0.animation(0 14,0.13:4 0.0:2 0.1:2 0.2:3<3939 0.3:4! 0.4:3 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:6 0.12:4)
+  101.shadow(5777)
+  105.cloth(1 5784)
+
+#5634 1 cursed knight attack three e two e
+  104.attr(128)
+
+#5651 1 kirtaz storm
+  0.animation(0 31,0.30:30 0.0:4 0.1:4 0.2:4<3944 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4! 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4 0.26:4 0.27:10 0.28:15 0.29:30)
+  105.cloth(1 5652)
+  101.shadow(5666)
+
+#5652 1 kirtaz storm e
+  104.attr(8)
+
+#5660 8 pazuzu small after attack one fly e
+  0.animation(1 2,0.1:4 0.0:2<3782)
+  104.attr(8)
+  109.effect(5 5661)
+
+#5661 1 pazuzu small after attack one bomb e
+  0.animation(0 6,0.5:4 0.0:4<3777 0.1:4 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#5663 8 pazuzu small after attack two fly e
+  0.animation(1 3,0.2:2 0.0:2 0.1:2)
+  104.attr(8)
+  109.effect(5 5664)
+
+#5664 1 pazuzu small after attack two bomb e
+  0.animation(0 6,0.5:4 0.0:4<3782 0.1:4 0.2:4 0.3:4 0.4:4)
+  104.attr(8)
+
+#5666 1 kirtaz storm s
+  102.type(0)
+
+#5670 1 drowned woman attack three bomb eee
+ 104.attr(8)
+
+#5671 1 drowned woman attack three bomb eeee
+ 104.attr(128)
+
+#5777 1 cursed knight attack three ground e s
+  102.type(0)
+
+#5784 1 cursed knight attack three ground e two e
+  104.attr(128)
+
+#5805 8 taros count attack two cloth effect
+
+#5889 1 green lightning storm
+  0.animation(0 8,0.7:4 0.0:4<4336 0.1:4 0.2:4! 0.3:4 0.4:4 0.5:4 0.6:4)
+  104.attr(8)
+  109.effect(1 -1)
+
+#5902 8 taros count attack two effect
+  0.animation(1 15,0.14:5 0.0:3[4129 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:4 0.8:4 0.9:4! 0.10:4 0.11:5 0.12:5 0.13:5)
+  104.attr(8)
+  105.cloth(1 5805)
+
+#6317 1 panda spell attack e one
+  0.animation(0 9,0.7:4 0.0:0<4573 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4)
+  104.attr(8)
+  105.cloth(1 6318)
+
+#6318 1 panda spell attack e two
+  104.attr(128)
+
