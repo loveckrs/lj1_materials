@@ -12,6 +12,7 @@
   動作 3 幀序/duration、每檔大小與 sha256、來源；另有 `dependencies` 附屬層清單與缺檔說明。
 - `list-spr-definitions.txt`：173 GFX + 14 附屬層在 182 `list.spr` 的原始定義（cp950 轉 utf8，tab 保留）。
 - `objects-summary.json`：34 張地圖各自物件筆數/chunk 數/GFX 筆數（驗收用；座標不在此檔，隨地圖包 s32，前端解析 chunk 物件段建實體）。
+- `objects-raw.json`：2026-12-29 補，內嵌物件原始 6B 記錄 3,202 筆（含 tempseg 13 筆標記，實機 3,189 筆）＋世界座標/`raw_hex`；地圖 part 段索引見 `../../depth/map-part-index.json`，chunk 原檔在 `../../map/loose/`。
 
 ## 來源與範圍
 

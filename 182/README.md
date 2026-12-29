@@ -2,6 +2,13 @@
 
 只放已抽取檔案，不放 182 客戶端原檔與原始 pak。
 
+## 深度重烘 `depth/`（2026-12-29）
+- `depth/`：RE-深度byte來源、SPR 逐檔索引、地圖 part 段索引，詳見 `depth/README.md`。
+- `basic/sprites/main/`：182 `Sprite.pak` 完整抽出 `.spr` 原檔 61,129 檔（逐 part 深度在檔內 5B 記錄）。
+- `index/Sprite.idx`：182 Sprite 索引原檔（pak 本體不進倉庫）。
+- `map/loose/`：182 `map/` 散檔全集 2,577 檔（s32/seg chunk，含 L2 6B／L4 7B→記憶體 12B／cntC 5B／內嵌物件 6B 原始記錄）。
+- `list-spr-original/`：182 原始 list.spr 13,999 筆 + 109 特效 259 筆 JSON。
+
 ## 地圖包 `map/`
 - `map/tile/47.til`：182 `Tile.pak` 抽出的 47 號地圖磚庫（256 切片）。
   - 船艙圖 map5/6/83/84 的地面海面格是 ref **(bank 47, slice 199)** 與 **(bank 47, slice 202)**，各 4096 格交替鋪滿；先前交辦文寫的「tile 12231/12234」是 47*256+199 / 47*256+202 的合併編號，不是獨立 .til 檔名，Tile.pak 裡沒有 12231.til。
