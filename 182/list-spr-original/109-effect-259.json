@@ -1,0 +1,1556 @@
+[
+ {
+  "gfx": 10,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#10\t1\tlightning\t0.lightning(0 6,0.5:1 0.0:4[34! 0.1:3 0.2:3 0.3:3 0.4:3) 102.type(0) 104.attr(8) 109.effect(2 -1)"
+ },
+ {
+  "gfx": 66,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#66   8       arrow               0.fly(1 3,0.2:1 0.0:1 0.1:1) 102.type(9) 109.effect(3 -1)"
+ },
+ {
+  "gfx": 123,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#123  1       earth attack        0.attack(0 8,0.7:240 0.0:2 0.1:3 0.2:4 0.3:8! 0.4:7 0.5:6 0.6:5) 101.shadow(124) 102.type(0) 109.effect(6 -1)"
+ },
+ {
+  "gfx": 129,
+  "mode": 7,
+  "impact": 123,
+  "definition": "#129  4       crust               0.attack(1 10,0.9:240[129 0.0:2[128 0.1:2 0.2:2 0.3:3 0.4:4 0.5:5 0.6:6 0.7:7 0.8:4) 101.shadow(130) 102.type(0) 109.effect(7 123)"
+ },
+ {
+  "gfx": 167,
+  "mode": 4,
+  "impact": 219,
+  "definition": "#167  4       energy bolt         0.fly(1 4,0.3:3 0.0:2[97 0.1:3 0.2:2) 104.attr(8) 109.effect(4 219)"
+ },
+ {
+  "gfx": 171,
+  "mode": 5,
+  "impact": 218,
+  "definition": "#171  8       fireball            0.fly(1 5,0.4:1 0.0:1[98 0.1:1 0.2:1 0.3:1) 104.attr(8) 109.effect(5 218)"
+ },
+ {
+  "gfx": 236,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#236  8       vampiric touch      0.fire(1 6,0.5:3 0.0:1[103 0.1:2 0.2:3 0.3:4 0.4:1!) 104.attr(8) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 243,
+  "mode": 8,
+  "impact": -1,
+  "definition": "#243  8       Burst               0.fire(1 9,0.8:4 0.0:2 0.1:2[90 0.2:3! 0.3:4 0.4:1 0.5:6 0.6:4 0.7:4) 104.attr(8) 109.effect(8 -1)"
+ },
+ {
+  "gfx": 252,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#252  8       chill touch         0.fire(1 6,0.5:3 0.0:1[110 0.1:2 0.2:3 0.3:4 0.4:1!) 104.attr(8) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 756,
+  "mode": 4,
+  "impact": 219,
+  "definition": "#756  8       Ice Lance           0.fire(1 4,0.3:2 0.0:2 0.1:2 0.2:2) 104.attr(8) 109.effect(4 219)"
+ },
+ {
+  "gfx": 762,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#762  1       strike              0.fire(0 20,0.19:3 0.0:1[130 0.1:1 0.2:1 0.3:1! 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:3 0.16:3 0.17:3 0.18:3) 104.attr(8) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1043,
+  "mode": 4,
+  "impact": 1044,
+  "definition": "#1043 1       basilisk s blast    0.blast(0 6,0.5:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4) 102.type(0) 104.attr(8) 109.effect(4 1044)"
+ },
+ {
+  "gfx": 1115,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#1115 1       succubus v magic    0.smoke(0 12,0.11:4 0.0:4 0.1:4[269! 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4) 102.type(0) 104.attr(8) 109.effect(2 -1)"
+ },
+ {
+  "gfx": 1119,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#1119 1       succubus g magic    0.smoke(0 12,0.11:4 0.0:4 0.1:4[269! 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4) 102.type(0) 104.attr(8) 109.effect(2 -1)"
+ },
+ {
+  "gfx": 1156,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#1156 1       stone               0.fly(0 1,0.0:1) 101.shadow(1157) 102.type(9) 109.effect(3 -1)"
+ },
+ {
+  "gfx": 1161,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#1161 1       imp magic effect    0.effect(0 16,0.15:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4! 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4) 102.type(0) 109.effect(2 -1)"
+ },
+ {
+  "gfx": 1214,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#1214 1       orc mage effect     0.effect(0 11,0.10:2 0.0:2[502 0.1:2 0.2:2 0.3:2 0.2:2! 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2) 102.type(0) 104.attr(8) 109.effect(2 -1)"
+ },
+ {
+  "gfx": 1583,
+  "mode": 4,
+  "impact": 218,
+  "definition": "#1583 4       fire bolt           0.fly(1 4,0.3:3 0.0:2[97 0.1:3 0.2:2) 104.attr(8) 109.effect(4 218)"
+ },
+ {
+  "gfx": 1606,
+  "mode": 5,
+  "impact": 1607,
+  "definition": "#1606 8       seadancer m A       0.bubble(1 6,0.5:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4) 104.attr(8) 109.effect(5 1607)"
+ },
+ {
+  "gfx": 1608,
+  "mode": 5,
+  "impact": 1609,
+  "definition": "#1608 8       seadancer m B       0.whirl(1 4,0.3:4 0.0:4 0.1:4 0.2:4) 104.attr(8) 109.effect(5 1609)"
+ },
+ {
+  "gfx": 1662,
+  "mode": 5,
+  "impact": 1663,
+  "definition": "#1662 8       sinwarrior m e      0.holy sword(1 7,0.6:4 0.0:4[607 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4) 102.type(0) 104.attr(8) 109.effect(5 1663)"
+ },
+ {
+  "gfx": 1776,
+  "mode": 5,
+  "impact": 1778,
+  "definition": "#1776 8       ifrit magic         0.animation(1 4,0.0:4 0.1:4 0.2:4 0.3:4) 102.type(0) 104.attr(8) 105.clothes(1 1777) 109.effect(5 1778)"
+ },
+ {
+  "gfx": 1794,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#1794 1       phoenix magic       0.animation(0 14,0.13:2 0.0:2[657 0.1:2 0.2:2 0.3:2 0.4:2 0.5:4 0.6:4 0.7:3 0.8:3 0.9:3 0.10:3! 0.11:3 0.12:3) 102.type(0) 104.attr(128) 105.clothes(1 1793) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1797,
+  "mode": 5,
+  "impact": 1798,
+  "definition": "#1797 8       icedagger shooting  0.fly(1 4,0.3:2 0.0:2[719 0.1:2 0.2:2) 104.attr(8) 109.effect(5 1798)"
+ },
+ {
+  "gfx": 1799,
+  "mode": 4,
+  "impact": 1800,
+  "definition": "#1799 4       windcutter shooting 0.fly(0 5,0.4:2 0.0:2[719 0.1:2 0.2:2 0.3:2) 104.attr(8) 109.effect(4 1800)"
+ },
+ {
+  "gfx": 1801,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#1801 1       stalac              0.fire(0 9,0.8:5 0.0:4[712 0.1:3 0.2:3 0.3:4! 0.4:5 0.5:5 0.6:5 0.7:5) 101.shadow(1802) 105.clothes(1 1803) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1804,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#1804 1       frozen cloud        0.fire(0 21,0.20:5 0.0:4[714 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:5! 0.8:5 0.9:5 0.10:5 0.11:5 0.12:5 0.13:5! 0.14:5 0.15:5 0.16:5 0.17:5 0.18:5 0.19:5) 104.attr(8) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1805,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#1805 1       earthjail           0.fire(0 17,0.16:4 0.0:3 0.1:3[718 0.2:3 0.3:3! 0.4:3 0.5:3 0.6:4! 0.7:4 0.8:4 0.9:4 0.10:5 0.11:5 0.12:5 0.13:5 0.14:5 0.15:4) 101.shadow(1806) 105.clothes(1 1807) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1808,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#1808 8       coneofcold circle   0.fire(1 9,0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4) 104.attr(8) 109.effect(0 -1)"
+ },
+ {
+  "gfx": 1809,
+  "mode": 5,
+  "impact": 1810,
+  "definition": "#1809 8       coneofcold shooting 0.fly(1 3,0.2:2 0.0:2 0.1:2) 104.attr(8) 109.effect(5 1810)"
+ },
+ {
+  "gfx": 1811,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#1811 1       sunburst            0.fire(0 19,0.18:4 0.0:1[709 0.1:1 0.2:1 0.3:1 0.4:1 0.5:1 0.6:1 0.7:1 0.8:1 0.9:1 0.10:4! 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4) 104.attr(8) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1812,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#1812 1       earthquake          0.fire(0 16,0.0:2 0.1:2[716 0.2:3 0.3:3 0.4:4 0.5:5! 0.6:5 0.7:5 0.8:5 0.9:5 0.10:5 0.11:5 0.12:48 0.13:48 0.14:48 0.15:48) 101.shadow(1813) 105.clothes(1 1814) 109.effect(0 -1)"
+ },
+ {
+  "gfx": 1815,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#1815 1       disintegrate spear  0.fire(0 21,0.20:4 0.0:2[717 0.1:2 0.2:2 0.3:2 0.4:2 0.5:6! 0.6:5 0.7:3 0.8:3 0.9:3 0.10:2 0.11:6 0.12:3! 0.13:2 0.14:3 0.15:3 0.16:4 0.17:4 0.18:4 0.19:4) 101.shadow(1816) 105.clothes(2 1817 1818) 109.effect(1 -1)"
+ },
+ {
+  "gfx": 1819,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#1819 1       firestorm           0.fire(0 14,0.13:6 0.0:3[710 0.1:3 0.2:3 0.3:4 0.4:4 0.5:4 0.6:4! 0.7:4 0.8:4 0.9:4 0.10:4 0.11:5 0.12:5) 104.attr(8) 109.effect(0 -1)"
+ },
+ {
+  "gfx": 1991,
+  "mode": 5,
+  "impact": 1990,
+  "definition": "#1991 8       seed bomb           0.animation(1 1,0.0:4) 102.type(0) 109.effect(5 1990)"
+ },
+ {
+  "gfx": 2349,
+  "mode": 3,
+  "impact": 219,
+  "definition": "#2349 8\t energy arrow\t    \t0.fly(1 1,0.0:10[97) 102.type(9) 104.attr(8) 109.effect(3 219)"
+ },
+ {
+  "gfx": 2483,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#2483 \t1=1812       earthquake a          0.fire(0 16,0.0:2 0.1:2[716 0.2:3 0.3:3 0.4:4 0.5:5! 0.6:5 0.7:5 0.8:5 0.9:5 0.10:5 0.11:5 0.12:48 0.13:48 0.14:48 0.15:48) 101.shadow(1813) 105.clothes(1 1814) 109.effect(0 -1)"
+ },
+ {
+  "gfx": 2484,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#2484\t1=1812       earthquake b          0.fire(0 16,0.0:2 0.1:2[716 0.2:3 0.3:3 0.4:4 0.5:5! 0.6:5 0.7:5 0.8:5 0.9:5 0.10:5 0.11:5 0.12:48 0.13:48 0.14:48 0.15:48) 101.shadow(1813) 105.clothes(1 1814) 109.effect(0 -1)"
+ },
+ {
+  "gfx": 2546,
+  "mode": 5,
+  "impact": 2551,
+  "definition": "#2546\t8\tlich e two\n\t0.animation(1 3,0.2:4 0.0:4 0.1:4)\n\t109.effect(5 2551)\n\t102.type(0)\n\t104.attr(8)"
+ },
+ {
+  "gfx": 2559,
+  "mode": 5,
+  "impact": 2560,
+  "definition": "#2559\t8\tgelatincube e one\n\t0.animation(1 2,0.1:4 0.0:4)\n\t105.clothes(1 2561)\n\t109.effect(5 2560)\n\t102.type(0)\n\t104.attr(8)"
+ },
+ {
+  "gfx": 2710,
+  "mode": 5,
+  "impact": 2507,
+  "definition": "#2710\t8\tgiant stone\n\t0.animation(1 6,0.2:2 0.0:2 0.1:2 0.2:2 0.0:2 0.1:2)\n\t102.type(0)\n\t109.effect(5 2507)"
+ },
+ {
+  "gfx": 2719,
+  "mode": 5,
+  "impact": 2721,
+  "definition": "#2719\t8       seadancer m A       0.bubble(1 6,0.5:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4) 104.attr(8) 109.effect(5 2721)"
+ },
+ {
+  "gfx": 2720,
+  "mode": 5,
+  "impact": 2722,
+  "definition": "#2720\t8       seadancer m B       0.whirl(1 4,0.3:4 0.0:4 0.1:4 0.2:4) 104.attr(8) 109.effect(5 2722)"
+ },
+ {
+  "gfx": 3936,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#3936 \t1\n        0.(0 13,0.12:2 0.0:3 0.1:4<1354 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:5 0.9:5 0.10:6 0.11:6)\n        102.(0)\n        104.(8)\n        109.(0 -1)"
+ },
+ {
+  "gfx": 4184,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#4184 \t1\n\t\t\t0.(0 13,0.12:3 0.0:2 0.1:2 0.2:3[1454 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4)\n\t\t\t102.(0)\n\t\t\t104.(128)\n\t\t\t109.(1 -1)"
+ },
+ {
+  "gfx": 6012,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#6012 1 frozen cloud\n\t0.fire(0 21,0.20:5 0.0:4[714 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:5! 0.8:5 0.9:5 0.10:5 0.11:5 0.12:5 0.13:5 0.14:5 0.15:5 0.16:5 0.17:5 0.18:5 0.19:5)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 6251,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#6251 1 the horror attack one e\n\t0.animation(0 16,0.15:4 0.0:1 0.1:1 0.2:1 0.3:1 0.4:1 0.5:2 0.6:2 0.7:3! 0.8:3 0.9:3 0.10:3 0.11:3 0.12:4 0.13:4 0.14:4)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 6288,
+  "mode": 7,
+  "impact": 6289,
+  "definition": "#6288 1 elvenbow of moon attack e start\n\t0.animation(0 7,0.6:2 0.0:1<4405 0.1:1 0.2:1 0.3:1 0.4:2! 0.5:2)\n\t104.attr(8)\n\t109.effect(7 6289)"
+ },
+ {
+  "gfx": 6295,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#6295 1 giant ant attack four front damage\n\t0.animation(0 6,0.4:4 0.0:0<4507 0.0:10! 0.1:4 0.2:2 0.3:4)\n\t101.shadow(6297)\n\t105.cloth(2 6296 6298)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 6306,
+  "mode": 5,
+  "impact": 6308,
+  "definition": "#6306 8 giant acid ant attack one effect one\n\t0.animation(1 4,0.2:1 0.0:0<4517 0.0:1 0.1:1)\n\t104.attr(8)\n\t105.cloth(1 6307)\n\t109.effect(5 6308)"
+ },
+ {
+  "gfx": 6324,
+  "mode": 5,
+  "impact": 6328,
+  "definition": "#6324 8 boxer kangaroo attack three e\n\t0.animation(1 4,0.3:4 0.0:5 0.1:2 0.2:5)\n\t104.attr(8)\n\t109.effect(5 6328)"
+ },
+ {
+  "gfx": 6327,
+  "mode": 5,
+  "impact": 6328,
+  "definition": "#6327 8 baby kangaroo attack two e\n\t0.animation(1 5,0.4:4 0.0:5 0.1:2 0.2:5 0.3:3)\n\t104.attr(8)\n\t109.effect(5 6328)"
+ },
+ {
+  "gfx": 6387,
+  "mode": 5,
+  "impact": 6388,
+  "definition": "#6387 8 ghost hamel general attack three fly e\n\t0.animation(1 4,0.3:1 0.0:1[3623 0.1:1 0.2:1)\n\t104.attr(128)\n\t109.effect(5 6388)"
+ },
+ {
+  "gfx": 6512,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#6512 1 thunder grab object\n\t0.animation(0 10,0.9:6 0.0:1<1831 0.1:2<4424 0.2:3 0.3:3! 0.4:3 0.5:3 0.6:3 0.7:4 0.8:5)\n\t109.effect(1 -1)\n\t105.cloth(2 6510 6511)"
+ },
+ {
+  "gfx": 6516,
+  "mode": 5,
+  "impact": 6513,
+  "definition": "#6516 8 magma breath fly s\n\t0.animation(1 3,0.4:2 0.0:2<4820 0.1:2)\n\t104.attr(8)\n\t105.cloth(2 6517 6518)\n\t109.effect(5 6513)"
+ },
+ {
+  "gfx": 6572,
+  "mode": 5,
+  "impact": 6573,
+  "definition": "#6572 8 Tebe horus att two fireball\n\t0.animation(1 3,0.2:1 0.0:1 0.1:1)\n\t104.attr(8)\n\t109.type(5 6573)"
+ },
+ {
+  "gfx": 6590,
+  "mode": 0,
+  "impact": 6591,
+  "definition": "#6590 1 burning slash\n\t0.animation(0 13,0.12:3 0.0:0<4793 0.1:1 0.2:1 0.3:1 0.4:2 0.5:2 0.6:2! 0.7:3 0.8:2 0.9:1 0.10:2 0.11:3)\n\t104.attr(8)\n\t109.effect(0 6591)"
+ },
+ {
+  "gfx": 6598,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#6598 1 tebe anubis att eff lightning\n\t0.animation(0 12,0.11:3 0.0:3<4279 0.1:4! 0.2:5 0.3:3 0.4:3 0.5:4 0.6:5 0.7:3 0.8:3 0.9:3 0.10:3)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 6668,
+  "mode": 5,
+  "impact": 6669,
+  "definition": "#6668 8 tebe ni hos att eff fly sc\n\t0.animation(1 3,0.4:1 0.0:1 0.1:1)\n\t104.attr(8)\n\t109.effect(5 6669)"
+ },
+ {
+  "gfx": 6703,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#6703 1 m strike\n\t0.animation(0 12,0.11:4 0.0:1<4408 0.1:1 0.2:2 0.3:2! 0.4:2 0.5:3 0.6:3 0.7:3 0.8:3 0.9:4 0.10:4)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 6762,
+  "mode": 5,
+  "impact": 6763,
+  "definition": "#6762 8 s of h castle guard change att eff e sc\n\t0.holy sword(1 7,0.6:4 0.0:4[607 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(5 6763)"
+ },
+ {
+  "gfx": 6767,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#6767 8 s of g las slave change eff fly sc\n\t0.animation(1 4,0.3:1 0.0:1<1693 0.1:1 0.2:1)\n\t104.attr(8)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 6784,
+  "mode": 5,
+  "impact": 6785,
+  "definition": "#6784 8 Dragonnight prokel fly\n\t0.animation(1 3,0.0:2 0.1:2<1693 0.2:2)\n\t104.attr(8)\n\t109.effect(5 6785)"
+ },
+ {
+  "gfx": 6791,
+  "mode": 5,
+  "impact": 6792,
+  "definition": "#6791 8 ifrit otherworld fly sc\n\t0.animation(1 4,0.0:4 0.1:4 0.2:4 0.3:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 6991)\n\t109.effect(5 6792)"
+ },
+ {
+  "gfx": 6808,
+  "mode": 5,
+  "impact": 6809,
+  "definition": "#6808 8 scarf of panda eff leaf bolt\n\t0.animation(1 3,0.2:2 0.0:2<3064 0.1:2)\n\t104.attr(8)\n\t109.effect(5 6809)"
+ },
+ {
+  "gfx": 6922,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#6922 1 disenchantment body a\n\t0.ani(0 19,0.17:0 0.17:14<4841 0.0:2 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t101.shadow(6923)\n\t105.cloth(1 6924)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 6972,
+  "mode": 5,
+  "impact": 6973,
+  "definition": "#6972 8 illusionist larc att two eff fly\n\t0.ani(1 3,0.2:2 0.0:2<3623 0.1:2)\n\t104.attr(8)\n\t109.effect(5 6973)"
+ },
+ {
+  "gfx": 6975,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#6975 1=6922 disenchantment body v\n\t0.ani(0 19,0.17:0 0.17:14<4841 0.0:2 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t101.shadow(6923)\n\t105.cloth(1 6925)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 6976,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#6976 1=6922 disenchantment body f\n\t0.ani(0 19,0.17:0 0.17:14<4841 0.0:2 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t101.shadow(6923)\n\t105.cloth(1 6926)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 6981,
+  "mode": 5,
+  "impact": 6982,
+  "definition": "#6981 8 illusionist azel ball eff\n\t0.ani(1 3,0.2:2 0.0:2<3623 0.1:2)\n\t104.attr(8)\n\t109.effect(5 6982)"
+ },
+ {
+  "gfx": 7004,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7004 1 illusionist silrein att two eff light\n\t0.ani(0 12,0.11:3 0.0:2 0.1:2 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7005,
+  "mode": 5,
+  "impact": 7006,
+  "definition": "#7005 8 illusionist silrein att three eff fly\n\t0.ani(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7006)"
+ },
+ {
+  "gfx": 7064,
+  "mode": 5,
+  "impact": 7065,
+  "definition": "#7064 8 santa claus spell eff fly\n\t0.eff(1 3,0.2:2 0.0:2<3623 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7065)"
+ },
+ {
+  "gfx": 7093,
+  "mode": 5,
+  "impact": 7095,
+  "definition": "#7093 8 Tikal eku uka fly multi\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(128)\n\t105.cloth(1 7094)\n\t109.effect(5 7095)"
+ },
+ {
+  "gfx": 7116,
+  "mode": 5,
+  "impact": 7117,
+  "definition": "#7116 8 Tikal eku bla fly mt\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(128)\n\t109.effect(5 7117)"
+ },
+ {
+  "gfx": 7191,
+  "mode": 5,
+  "impact": 7192,
+  "definition": "#7191 8 Tikal eku et leaf eff fly sc\n\t0.eff(1 3,0.2:2 0.0:2<3074 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7192)"
+ },
+ {
+  "gfx": 7288,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#7288 8 monkey two spell dir fly eff\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 7331,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7331 1 antharas whirl eff rock\n\t0.eff(0 15,0.14:1 0.0:1<3625 0.1:2 0.2:3 0.3:3 0.4:3! 0.5:3 0.6:3 0.7:3 0.8:2 0.9:2 0.10:2 0.11:2 0.12:1 0.13:1)\n\t101.shadow(7494)\n\t105.clothes(2 7329 7330)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7367,
+  "mode": 5,
+  "impact": 7368,
+  "definition": "#7367 8 Hatchling woman att one eff fly sc\n\t0.eff(1 3,0.2:2 0.0:2<3064 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7368)"
+ },
+ {
+  "gfx": 7374,
+  "mode": 7,
+  "impact": 7377,
+  "definition": "#7374 1 antharas eruption a eff crack\n\t0.animation(0 20,0.19:4 0.0:2<3082 0.1:1<1327 0.2:1 0.3:2 0.4:2 0.5:2 0.6:2 0.7:3 0.8:4 0.9:10 0.10:5 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:10 0.18:20)\n\t101.shadow(7375)\n\t105.cloth(1 7376)\n\t109.effect(7 7377)"
+ },
+ {
+  "gfx": 7388,
+  "mode": 5,
+  "impact": 7389,
+  "definition": "#7388 8 bill brown fly sc\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7389)"
+ },
+ {
+  "gfx": 7398,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7398 1 young one kelenis spell one eff bomb sc\n\t0.animation(0 11,0.10:1 0.0:1 0.1:2 0.2:2<4854 0.3:2 0.4:2 0.5:2<3450 0.6:2! 0.7:2 0.8:2 0.9:2)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7403,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7403 1 young two kelenis spell one eff bomb mu\n\t0.animation(0 11,0.10:1 0.0:1 0.1:2 0.2:2 0.3:2 0.4:2<3177 0.5:2 0.6:2! 0.7:2 0.8:2 0.9:2)\n\t104.attr(128)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7484,
+  "mode": 5,
+  "impact": 7486,
+  "definition": "#7484 8 antharas soldier blue att three fly\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t105.cloth(1 7485)\n\t109.effect(5 7486)"
+ },
+ {
+  "gfx": 7491,
+  "mode": 5,
+  "impact": 7493,
+  "definition": "#7491 8 antharas soldier pink att three fly\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t105.cloth(1 7492)\n\t109.effect(5 7493)"
+ },
+ {
+  "gfx": 7499,
+  "mode": 5,
+  "impact": 7500,
+  "definition": "#7499 8 antharas doorman orange att three eff fly sc\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7500)"
+ },
+ {
+  "gfx": 7506,
+  "mode": 5,
+  "impact": 7507,
+  "definition": "#7506 8 antharas doorman green att three eff fly sc\n\t0.eff(1 3,0.2:2 0.0:2<3073 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7507)"
+ },
+ {
+  "gfx": 7512,
+  "mode": 5,
+  "impact": 7513,
+  "definition": "#7512 8 antharas doorman red att three eff fly sc\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7513)"
+ },
+ {
+  "gfx": 7611,
+  "mode": 5,
+  "impact": 7612,
+  "definition": "#7611 8 high hatchling female att two eff fly sc\n\t0.eff(1 3,0.2:2 0.0:2<3064 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7612)"
+ },
+ {
+  "gfx": 7726,
+  "mode": 5,
+  "impact": 7727,
+  "definition": "#7726 8 lito ariorc two fly\n\t0.animation(1 4,0.3:1 0.0:1<97 0.1:1 0.2:1)\n\t104.attr(8)\n\t109.effect(5 7727)"
+ },
+ {
+  "gfx": 7738,
+  "mode": 7,
+  "impact": 7742,
+  "definition": "#7738 8 fafurion eruption a eff rock\n\t0.animation(1 18,0.17:40 0.0:1 0.1:3 0.2:3 0.3:3 0.4:2 0.5:2 0.6:1 0.7:2 0.8:1 0.9:2 0.10:1 0.11:2 0.12:2 0.13:3 0.14:4 0.15:10 0.16:20)\n\t101.shadow(7736)\n\t105.cloth(2 7737 7739)\n\t109.effect(7 7742)"
+ },
+ {
+  "gfx": 7769,
+  "mode": 5,
+  "impact": 7770,
+  "definition": "#7769 8 Klachi att two eff fly sc\n\t0.animation(1 3,0.2:2 0.0:2<4039 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7770)"
+ },
+ {
+  "gfx": 7780,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7780 1 debuff water life\n\t0.animation(0 21,0.20:2 0.0:2 0.1:2 0.2:2[1495 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2! 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2)\n\t104.attr(8)\n\t105.cloth(1 7831)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7791,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7791 8 krap att two front leg\n\t0.animation(1 7,0.6:2 0.0:2 0.1:3! 0.2:4 0.3:3 0.4:3 0.5:3)\n\t101.shadow(7794)\n\t105.cloth(2 7792 7793)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7795,
+  "mode": 5,
+  "impact": 7797,
+  "definition": "#7795 8 krap att three fly eff mu\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(128)\n\t105.cloth(1 7796)\n\t109.effect(5 7797)"
+ },
+ {
+  "gfx": 7937,
+  "mode": 5,
+  "impact": 7938,
+  "definition": "#7937 8 lindvior soldier magic att two sc fly\n\t0.eff(1 3,0.2:2 0.0:2<3570 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7938)"
+ },
+ {
+  "gfx": 7944,
+  "mode": 5,
+  "impact": 7945,
+  "definition": "#7944 8 lindvior soldier att three fly\n\t0.eff(1 3,0.2:2 0.0:2<5334 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7945)"
+ },
+ {
+  "gfx": 7972,
+  "mode": 5,
+  "impact": 7973,
+  "definition": "#7972 8 knight of heaven fly eff su\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 7973)"
+ },
+ {
+  "gfx": 7977,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7977 1 lindvior lightning sc\n\t0.eff(0 13,0.12:0 0.0:0<5365 0.1:1 0.2:3 0.3:2 0.4:3! 0.5:2 0.6:4 0.7:2 0.8:3 0.9:3 0.10:3 0.11:3)\n\t104.attr(8)\n\t105.cloth(1 7978)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 7980,
+  "mode": 7,
+  "impact": 7985,
+  "definition": "#7980 8 lindvior small eruption rock\n\t0.eff(1 10,0.9:0 0.0:4<5364 0.1:4 0.2:4! 0.3:4 0.4:4 0.5:5 0.6:20 0.7:30 0.8:60)\n\t101.shadow(7979)\n\t105.cloth(1 7981)\n\t109.effect(7 7985)"
+ },
+ {
+  "gfx": 7985,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#7985 1 lindvior eruption big eff rock front\n\t0.eff(0 15,0.14:4 0.0:2<5366 0.1:3 0.2:4 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:20 0.12:40 0.13:80)\n\t101.shadow(7982)\n\t105.cloth(3 7983 7984 7986)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 7987,
+  "mode": 8,
+  "impact": -1,
+  "definition": "#7987 3 lindvior magic arrow att e sc\n\t0.eff(0 18,0.17:3 0.0:2<5379 0.1:2 0.2:2 0.3:2 0.4:3! 0.5:4 0.6:4 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:3 0.16:3)\n\t104.attr(8)\n\t105.cloth(1 7988)\n\t109.effect(8 -1)"
+ },
+ {
+  "gfx": 7993,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#7993 1 lindvior hold eff sc\n\t0.eff(0 8,0.7:4 0.0:4 0.1:4 0.2:4! 0.3:4 0.4:4 0.5:4 0.6:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 7994)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8007,
+  "mode": 5,
+  "impact": 8006,
+  "definition": "#8007 8 Lindvior Golem fly blue\n\t0.animation(1 3,0.2:2 0.0:2<3073 0.1:2)\n\t104.attr(8)\n\t109.effect(5 8006)"
+ },
+ {
+  "gfx": 8008,
+  "mode": 5,
+  "impact": 8028,
+  "definition": "#8008 8 Lindvior Golem fly green\n\t0.animation(1 3,0.2:2 0.0:2<3073 0.1:2)\n\t104.attr(8)\n\t109.effect(5 8028)"
+ },
+ {
+  "gfx": 8009,
+  "mode": 5,
+  "impact": 8029,
+  "definition": "#8009 8 Lindvior Golem fly red\n\t0.animation(1 3,0.2:2 0.0:2<3073 0.1:2)\n\t104.attr(8)\n\t109.effect(5 8029)"
+ },
+ {
+  "gfx": 8010,
+  "mode": 5,
+  "impact": 8030,
+  "definition": "#8010 8 Lindvior Golem fly yellow\n\t0.animation(1 3,0.2:2 0.0:2<3073 0.1:2)\n\t104.attr(8)\n\t109.effect(5 8030)"
+ },
+ {
+  "gfx": 8032,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#8032 1 Lindvior shout eff sc\n\t0.animation(0 19,0.18:0 0.0:0<5363 0.1:1 0.2:1 0.3:2 0.4:2 0.5:3 0.6:2 0.7:3 0.8:2 0.9:2 0.10:3 0.11:3 0.12:2 0.13:3! 0.14:4 0.15:4 0.16:4 0.17:4)\n\t104.attr(8)\n\t105.cloth(2 8033 8034)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8050,
+  "mode": 8,
+  "impact": -1,
+  "definition": "#8050 3=7987 lindvior magic arrow att f sc\n\t0.eff(0 18,1.17:3 1.0:2<5379 1.1:2 1.2:2 1.3:2 1.4:3! 1.5:4 1.6:4 1.7:3 1.8:3 1.9:3 1.10:3 1.11:3 1.12:3 1.13:3 1.14:3 1.15:3 1.16:3)\n\t104.attr(8)\n\t105.cloth(1 7988)\n\t109.effect(8 -1)"
+ },
+ {
+  "gfx": 8051,
+  "mode": 8,
+  "impact": -1,
+  "definition": "#8051 3=7987 lindvior magic arrow att g sc\n\t0.eff(0 18,2.17:3 2.0:2<5379 2.1:2 2.2:2 2.3:2 2.4:3! 2.5:4 2.6:4 2.7:3 2.8:3 2.9:3 2.10:3 2.11:3 2.12:3 2.13:3 2.14:3 2.15:3 2.16:3)\n\t104.attr(8)\n\t105.cloth(1 7988)\n\t109.effect(8 -1)"
+ },
+ {
+  "gfx": 8084,
+  "mode": 5,
+  "impact": 8085,
+  "definition": "#8084 8 nerverous fox att two fly\n\t0.animation(1 3,0.2:2 0.0:2<3623 0.1:2)\n\t104.attr(8)\n\t109.effect(5 8085)"
+ },
+ {
+  "gfx": 8091,
+  "mode": 5,
+  "impact": 8093,
+  "definition": "#8091 8 great cloud elemental att two fly sc\n\t0.animation(1 3,0.2:2 0.0:2<3028 0.1:2)\n\t104.attr(8)\n\t105.cloth(1 8092)\n\t109.effect(5 8093)"
+ },
+ {
+  "gfx": 8121,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#8121 1 Lindvior rockdown\n\t0.eff(0 17,0.16:5 0.0:0 0.1:4 0.2:4 0.3:4 0.4:3! 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:4)\n\t101.shadow(8122)\n\t105.cloth(1 8123)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8171,
+  "mode": 5,
+  "impact": 8172,
+  "definition": "#8171 8 sema att three fly\n\t0.animation(1 3,0.2:2 0.0:2<5468 0.1:2)\n\t104.attr(8)\n\t109.effect(5 8172)"
+ },
+ {
+  "gfx": 8179,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#8179 1 small phoenix att two sc\n\t0.eff(0 11,0.10:3 0.0:1<5631 0.1:2 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3! 0.7:3 0.8:3 0.9:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8227,
+  "mode": 5,
+  "impact": 8228,
+  "definition": "#8227 8 strawberry throw\n\t0.animation(1 4,0.3:2 0.0:1 0.1:2 0.2:1)\n\t102.type(0)\n\t109.effect(5 8228)"
+ },
+ {
+  "gfx": 8489,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#8489 1 deathknight horse spelldir hit sc\n\t0.animation(0 6,0.5:3 0.0:2<3016 0.1:3! 0.2:3 0.3:3 0.4:3)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8490,
+  "mode": 7,
+  "impact": 8493,
+  "definition": "#8490 8 valakas small eruption rock\n\t0.eff(1 17,0.16:30 0.0:1<5612 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:5 0.14:10 0.15:20)\n\t101.shadow(8491)\n\t109.effect(7 8493)"
+ },
+ {
+  "gfx": 8493,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#8493 1 valakas eruption big rock front\n\t0.eff(0 23,0.22:4 0.0:1<5613 0.1:1 0.2:2 0.3:2 0.4:3 0.5:3! 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:4 0.16:4 0.17:4 0.18:4 0.19:10 0.20:20 0.21:30)\n\t101.shadow(8495)\n\t105.cloth(3 8492 8494 8496)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 8538,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#8538 1 valakas fireball target\n\t0.animation(0 16,0.6:4 0.0:4<5614 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.0:4 0.1:4 0.2:4 0.3:0]8537 0.3:4 0.4:4 0.5:4 0.6:4 0.6:4!)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8721,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#8721 8 gamma orange spell dir fly\n\t0.animation(1 4,0.3:1 0.0:2<5530 0.1:1 0.2:2)\n\t104.attr(8)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 8771,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#8771 8 snow boy fly\n\t0.animation(1 3,0.2:2 0.0:2<3376 0.1:2)\n\t104.attr(8)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 8904,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#8904 8 young helvine fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(128)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 8916,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#8916 8 young gilian fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 8975,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#8975 1 shield grab front\n\t0.eff(0 12,0.11:4 0.0:0<5738 0.1:2 0.2:3 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 8976)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 8984,
+  "mode": 0,
+  "impact": 9374,
+  "definition": "#8984 1 heavy slash\n\t0.eff(0 10,0.9:3 0.0:1<5736 0.1:2 0.2:3 0.3:4 0.4:4 0.5:4! 0.6:4 0.7:4 0.8:4)\n\t104.attr(8)\n\t109.effect(0 9374)"
+ },
+ {
+  "gfx": 8985,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#8985 1 double break eff sc\n\t0.eff(0 14,0.13:3 0.0:1<5760 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:4 0.10:3 0.11:3 0.12:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 8986,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#8986 1 critical break eff sc\n\t0.eff(0 15,0.14:3 0.0:1<5761 0.1:4 0.2:4 0.3:4 0.4:4 0.5:3 0.6:2 0.7:2 0.8:2 0.9:2 0.10:4 0.11:3 0.12:3 0.13:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 8987,
+  "mode": 0,
+  "impact": 9373,
+  "definition": "#8987 1 venom slash sc\n\t0.eff(0 16,0.15:2 0.0:1<5762 0.1:2 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3! 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:2)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 8988)\n\t109.effect(0 9373)"
+ },
+ {
+  "gfx": 8989,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#8989 1 cry of warrier\n\t0.eff(0 16,0.15:3 0.0:0<5743 0.1:2 0.2:3 0.3:4 0.4:4 0.5:3 0.6:0 0.7:0 0.8:0 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9010,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9010 1 counter wave dam\n\t0.eff(0 8,0.7:3 0.0:1<5742 0.1:3 0.2:4! 0.3:3 0.4:3 0.5:3 0.6:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9015,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9015 1 howl of swan dam sc\n\t0.eff(0 13,0.12:2 0.0:2<5725 0.1:4 0.2:4 0.3:3! 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 9016)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9018,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9018 1 howl of leo dam\n\t0.eff(0 8,0.7:3 0.0:2<5727 0.1:3 0.2:3 0.3:3 0.4:3 0.5:4 0.6:3!)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9221,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9221 1 burning dagger\n\t0.eff(0 13,0.12:2 0.0:1 0.1:1 0.2:2 0.3:3 0.4:4 0.5:4 0.6:4! 0.7:4 0.8:4 0.9:4 0.10:4 0.11:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9222,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9222 1 lightning arrow\n\t0.eff(0 20,0.19:3 0.0:1<5746 0.1:2 0.2:3 0.3:4 0.4:4! 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:3 0.13:3 0.14:3 0.15:3 0.16:3 0.17:3 0.18:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9223,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9223 1 Thorn of Giant Ant\n\t0.eff(0 19,0.18:2 0.0:1<5747 0.1:2 0.2:2 0.3:3 0.4:4! 0.5:4 0.6:4 0.7:4 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:2 0.16:2 0.17:2)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9265,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9265 1 pet haste\n\t0.eff(0 6,0.5:5 0.0:5<5744 0.1:5 0.2:5 0.3:5 0.4:5)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9271,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9271 1=6922 disenchantment body l\n\t0.ani(0 19,0.17:0 0.17:14<4841 0.0:2 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t101.shadow(6923)\n\t105.cloth(1 9266)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9272,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9272 1 burning body mu\n\t0.effect(0 19,0.18:4 0.0:2<5748 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:3 0.14:4 0.15:4 0.16:4 0.17:5)\n\t102.type(0)\n\t104.attr(128)\n\t105.cloth(2 9273 9274)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9360,
+  "mode": 0,
+  "impact": 9361,
+  "definition": "#9360 8 Soul of Typoon eff sc\n\t0.effect(1 14,0.13:1 0.0:1<5753 0.1:0 0.2:1 0.3:0 0.4:2 0.5:3 0.6:2 0.7:4! 0.8:4 0.9:3 0.10:2 0.11:1 0.12:1)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 9361)"
+ },
+ {
+  "gfx": 9545,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#9545 8 bow of shaya fly\n\t0.animation(1 2,0.1:2 0.0:2)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 9719,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9719 1=4824 reduction armor a\n\t0.animation(0 19,0.18:4 0.0:1 0.1:1 0.2:1<3089 0.3:2 0.4:2 0.5:2 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9722,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9722 1=4648 bounce attack a\n\t0.animation(0 22,0.21:4 0.0:1 0.1:1 0.2:1 0.3:1<1924 0.4:1 0.5:1 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:3 0.13:3 0.14:3 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9730,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9730 1=4401 water life a\n\t0.animation(0 21,0.20:2 0.0:2 0.1:2 0.2:2[1495 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2! 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9731,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9731 1=4401 bless of sea a\n\t0.animation(0 21,0.20:2 0.0:2 0.1:2 0.2:2[1495 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2! 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9743,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9743 1=3932 wind shackle a\n\t0.effect(0 13,0.12:4 0.0:4 0.1:4<1349 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:5 0.9:5 0.10:6 0.11:7)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9744,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9744 1=3932 slow hands a\n\t0.effect(0 13,0.12:4 0.0:4 0.1:4<1349 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:5 0.9:5 0.10:6 0.11:7)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9770,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9770 1=2942 venom bleed a\n\t0.effect(0 9,0.8:4 0.0:7[1505 0.1:6 0.2:2 0.3:2 0.4:3 0.5:4 0.6:4 0.7:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9771,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9771 1=2943 shadow armor a\n\t0.effect(0 13,0.12:4 0.0:2[1509 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 2954)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9772,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9772 1=2945 moving acceleratic a\n\t0.effect(0 6,0.5:4 0.0:4[1508 0.1:4 0.2:4 0.3:4 0.4:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9773,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9773 1=2946 burning spirit a\n\t0.effect(0 9,0.8:4 0.0:6[1503 0.1:4 0.2:2 0.3:2 0.4:5 0.5:4 0.6:4 0.7:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9774,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9774 1=2947 dark blind a\n\t0.effect(0 9,0.8:4 0.0:3[1504 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3)\n\t102.type(0)\n\t104.attr(128)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9775,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9775 1=2948 venom resist a\n\t0.effect(0 11,0.10:4 0.0:3[1512 0.1:3 0.2:3 0.3:5 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9776,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9776 1=2949 double beake sequela\n\t0.effect(0 13,0.12:4 0.0:2[1501 0.1:2 0.2:2 0.3:2 0.4:5 0.5:4 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9777,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9777 1=2949 critical breake sequela\n\t0.effect(0 13,0.12:4 0.0:2[1501 0.1:2 0.2:2 0.3:2 0.4:5 0.5:4 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9778,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9778 1=2950 uncanny dodge a\n\t0.effect(0 15,0.14:4 0.0:3[1511 0.1:3 0.2:3 0.3:3 0.4:3 0.5:2 0.6:2 0.7:2 0.8:2 0.9:7 0.10:4 0.11:3 0.12:3 0.13:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9779,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9779 1=2951 shadow fang a\n\t0.effect(0 13,0.12:4 0.0:2[1510 0.1:2 0.2:2 0.3:2 0.4:3 0.5:6 0.6:5 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 2955)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9782,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9782 8=3909 dress mighty a\n\t0.effect(1 18,0.17:2 0.0:2 0.1:2 0.2:2<1588 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9783,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9783 8=3910 dress dexterity a\n\t0.effect(1 18,0.17:2 0.0:2 0.1:2 0.2:2<1588 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9784,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9784 8=3911 dress evasion a\n\t0.effect(1 18,0.17:2 0.0:2 0.1:2 0.2:2<1588 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9785,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9785 1=3935 advance spirit a\n\t0.effect(0 19,0.18:4 0.0:2<1356 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:3 0.14:4 0.15:4 0.16:4 0.17:5)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9786,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9786 1=3936 holy walk a\n\t0.effect(0 13,0.12:2 0.0:3 0.1:4<1354 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:5 0.9:5 0.10:6 0.11:6)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9787,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9787 8=3943 berserks a\n\t0.effect(1 27,0.26:3 0.0:3 0.1:3[1361 0.2:3 0.3:3 0.4:3 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:3 0.19:3 0.20:3 0.21:3 0.22:3 0.23:3 0.24:3 0.25:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9789,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9789 1=4396 efwa fall down a\n\t0.animation(0 26,0.25:2 0.0:1 0.1:1 0.2:1[1494 0.3:1 0.4:1 0.5:1 0.6:1 0.7:1 0.8:1 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2! 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2 0.20:2 0.21:2 0.22:3 0.23:3 0.24:3)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9790,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9790 1=4400 exotic vitalize a\n\t0.animation(0 16,0.15:2 0.0:2 0.1:2 0.2:2[1497 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2! 0.8:2 0.9:2 0.10:2 0.11:2 0.12:3 0.13:3 0.14:3)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9791,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9791 1=4402 elemental fire a\n\t0.animation(0 16,0.15:2 0.0:2 0.1:2[1496 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2! 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:3 0.14:3)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9886,
+  "mode": 0,
+  "impact": 9888,
+  "definition": "#9886 1 magic bullet eff sc\n\t0.effect(0 12,0.11:4 0.0:1<5872 0.1:2 0.2:2 0.3:2 0.4:3 0.5:3 0.6:3 0.7:3 0.8:4! 0.9:4 0.10:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 9887)\n\t109.effect(0 9888)"
+ },
+ {
+  "gfx": 9894,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#9894 1=7781 debuff decay potion e\n\t0.animation(0 21,0.20:4 0.0:3[838 0.1:3 0.2:2 0.3:2 0.4:2 0.5:2 0.6:3 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2)\n\t102.type(0)\n\t105.cloth(1 7832)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 9895,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9895 1 flare bomb\n\t0.effect(0 15,0.14:3 0.0:0<5874 0.1:2 0.2:3 0.3:3 0.4:4! 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9911,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9911 1 blessing of land white sc\n\t0.effect(0 17,0.16:2 0.0:0<5875 0.1:2 0.2:3 0.3:3 0.4:4 0.5:4 0.6:4 0.7:4 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:3)\n\t104.attr(8)\n\t105.cloth(1 9912)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9913,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9913 1 blessing of land blue sc\n\t0.effect(0 17,0.16:2 0.0:0<5875 0.1:2 0.2:3 0.3:3 0.4:4 0.5:4 0.6:4 0.7:4 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:3)\n\t104.attr(8)\n\t105.cloth(1 9914)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 9915,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#9915 1 blessing of land yellow sc\n\t0.effect(0 17,0.16:2 0.0:0<5875 0.1:2 0.2:3 0.3:3 0.4:4 0.5:4 0.6:4 0.7:4 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:3)\n\t104.attr(8)\n\t105.cloth(1 9916)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 10145,
+  "mode": 7,
+  "impact": 10147,
+  "definition": "#10145 1 sandwarm small eruption\n\t0.eff(0 12,0.11:4 0.0:2<6164 0.1:3 0.2:4! 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)\n\t104.attr(8)\n\t105.cloth(1 10146)\n\t109.effect(7 10147)"
+ },
+ {
+  "gfx": 10147,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#10147 1 sandwarm big eruption\n\t0.eff(0 16,0.15:4 0.0:2<6165 0.1:3 0.2:4 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4)\n\t104.attr(8)\n\t105.cloth(1 10148)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 10175,
+  "mode": 7,
+  "impact": 10177,
+  "definition": "#10175 8 hedgehog small eruption\n\t0.eff(1 13,0.12:3 0.0:2<6117 0.1:3! 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3)\n\t101.shadow(10176)\n\t109.effect(7 10177)"
+ },
+ {
+  "gfx": 10177,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#10177 1 hedgehog big eruption\n\t0.eff(0 13,0.12:3 0.0:2<6118 0.1:3! 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3)\n\t101.shadow(10178)\n\t102.type(0)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 10418,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10418 8=3944 ressuction\n\t0.effect(1 24,0.23:3 0.0:3 0.1:3[1362 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:3 0.15:3 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:5 0.22:5)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 10441,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#10441 1=3935 advance spirit a\n\t0.effect(0 19,0.18:4 0.0:2<1356 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:3 0.14:4 0.15:4 0.16:4 0.17:5)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 10443,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#10443 1=4400 gm exotic vitalize\n\t0.animation(0 16,0.15:2 0.0:2 0.1:2 0.2:2[1497 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2! 0.8:2 0.9:2 0.10:2 0.11:2 0.12:3 0.13:3 0.14:3)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 10508,
+  "mode": 5,
+  "impact": 10509,
+  "definition": "#10508 8 sample success a fly eff\n\t0.animation(1 3,0.2:2 0.0:2<3064 0.1:2)\n\t104.attr(8)\n\t109.effect(5 10509)"
+ },
+ {
+  "gfx": 10514,
+  "mode": 5,
+  "impact": 10515,
+  "definition": "#10514 8 sample success c fly eff\n\t0.animation(1 3,0.2:2 0.0:2<3064 0.1:2)\n\t104.attr(8)\n\t109.effect(5 10515)"
+ },
+ {
+  "gfx": 10537,
+  "mode": 5,
+  "impact": 10539,
+  "definition": "#10537 8 sample unknown boss organ fly eff sc\n\t0.animation(1 3,0.2:2 0.0:2<6069 0.1:2)\n\t104.attr(8)\n\t105.cloth(1 10538)\n\t109.effect(5 10539)"
+ },
+ {
+  "gfx": 10543,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10543 1 sample unknown boss fatal target eff sc\n\t0.animation(0 19,0.18:10 0.0:2<6068 0.1:3 0.2:3! 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3 0.13:3 0.14:4 0.15:4 0.16:6 0.17:8)\n\t104.attr(8)\n\t105.cloth(1 10544)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 10568,
+  "mode": 5,
+  "impact": 10686,
+  "definition": "#10568 8 kappa fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t102.type(0)\n\t109.effect(5 10686)"
+ },
+ {
+  "gfx": 10584,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10584 1 narikama hit sc\n\t0.eff(0 10,0.9:4 0.0:4<6207 0.1:4! 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4)\n\t104.attr(8)\n\t105.cloth(1 10585)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 10603,
+  "mode": 5,
+  "impact": 10604,
+  "definition": "#10603 8 kamaitachi fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 10604)"
+ },
+ {
+  "gfx": 10657,
+  "mode": 5,
+  "impact": 10806,
+  "definition": "#10657 8 ushioni fly\n\t0.animation(1 4,0.3:2 0.0:2<6221 0.1:2 0.2:2)\n\t101.shadow(10658)\n\t105.cloth(1 10808)\n\t109.effect(5 10806)\n\t102.type(0)"
+ },
+ {
+  "gfx": 10672,
+  "mode": 5,
+  "impact": 10746,
+  "definition": "#10672 8 nue fly sc\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t102.type(0)\n\t104.attr(8)\n\t105.cloth(1 10673)\n\t109.effect(5 10746)"
+ },
+ {
+  "gfx": 10682,
+  "mode": 5,
+  "impact": 10753,
+  "definition": "#10682 8 rokurokubi hairpin fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t102.type(0)\n\t109.effect(5 10753)"
+ },
+ {
+  "gfx": 10699,
+  "mode": 3,
+  "impact": 10700,
+  "definition": "#10699 8 shelob fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(3 10700)"
+ },
+ {
+  "gfx": 10701,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#10701 1=2174 counter magic\n\t0.animation(0 15,0.14:2 0.0:2[801 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:3 0.10:7 0.11:6 0.12:5 0.13:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 10702,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10702 1 counter magic dam\n\t0.animation(0 15,0.14:2 0.0:2[801 0.1:4 0.2:4 0.3:4 0.4:5 0.5:3 0.6:2 0.7:2 0.8:2! 0.9:2 0.10:2 0.11:2 0.12:2 0.13:2)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 10708,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10708 1=2241 area of silence dam\n\t0.animation(0 13,0.12:4 0.0:4[845 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4! 0.9:4 0.10:4 0.11:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 10711,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#10711 1 bounce attack\n\t0.animation(0 22,0.21:4 0.0:1 0.1:1 0.2:1 0.3:1<1924 0.4:1 0.5:1 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:3 0.13:3 0.14:3 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 10712,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10712 1 bounce attack dam\n\t0.animation(0 5,0.4:2 0.0:2 0.1:4 0.2:3! 0.3:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 10777,
+  "mode": 5,
+  "impact": 10778,
+  "definition": "#10777 8 tamamo spell dir fly eff mu\n\t0.eff(1 3,0.1:4 0.0:4 0.1:4)\n\t104.attr(128)\n\t109.effect(5 10778)"
+ },
+ {
+  "gfx": 10782,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#10782 8 asura fly\n\t0.animation(1 2,0.1:2 0.0:2)\n\t101.shadow(10783)\n\t102.type(0)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 10877,
+  "mode": 5,
+  "impact": 218,
+  "definition": "#10877 8=7288 dragon knight fly eff\n\t0.eff(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 218)"
+ },
+ {
+  "gfx": 10895,
+  "mode": 7,
+  "impact": 10897,
+  "definition": "#10895 1 oren yeti small eruption\n\t0.eff(0 19,0.18:4 0.0:2<6145 0.1:3 0.2:4 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4)\n\t104.attr(8)\n\t105.cloth(1 10896)\n\t109.effect(7 10897)"
+ },
+ {
+  "gfx": 10897,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#10897 1 oren yeti big eruption\n\t0.eff(0 19,0.18:4 0.0:2<6146 0.1:3 0.2:4 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4)\n\t104.attr(8)\n\t105.cloth(1 10898)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 10952,
+  "mode": 5,
+  "impact": 10954,
+  "definition": "#10952 8 kyuubi spell dir eff sc\n\t0.eff(1 12,0.11:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)\n\t104.attr(8)\n\t105.clothes(1 10953)\n\t109.effect(5 10954)"
+ },
+ {
+  "gfx": 10963,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#10963 1=8077 target tornado\n\t0.eff(0 20,0.19:3 0.0:2<5367 0.1:2 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:3 0.11:3 0.12:3! 0.13:3 0.14:3 0.15:3 0.16:3 0.17:3 0.18:3)\n\t101.shadow(8080)\n\t102.type(0)\n\t105.clothes(2 8078 8079)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11250,
+  "mode": 5,
+  "impact": 11252,
+  "definition": "#11250 8 audience change male fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t102.type(0)\n\t105.clothes(1 11251)\n\t109.effect(5 11252)"
+ },
+ {
+  "gfx": 11254,
+  "mode": 5,
+  "impact": 11256,
+  "definition": "#11254 8 audience change female fly\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t102.type(0)\n\t105.clothes(1 11255)\n\t109.effect(5 11256)"
+ },
+ {
+  "gfx": 11473,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11473 1 kirtas death power energy eff sc\n\t0.effect(0 21,0.20:4 0.0:4<6407 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 11474)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11501,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#11501 8 Dinos_Pitcher ball\n\t0.walk(1 3,0.0:2 0.1:2 0.2:2)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 11671,
+  "mode": 5,
+  "impact": 11673,
+  "definition": "#11671 8 tw the real monster spell eff fly sc\n\t0.walk(1 3,0.0:2 0.1:2 0.2:2)\n\t104.attr(8)\n\t105.clothes(1 11672)\n\t109.effect(5 11673)"
+ },
+ {
+  "gfx": 11673,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#11673 1 tw the real monster spell eff hit sc\n\t0.effect(0 20,0.19:4 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4)\n\t104.attr(8)\n\t105.clothes(1 11674)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 11677,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11677 1 tw the real monster non spell eff back hit\n\t0.effect(0 18,0.17:4 0.0:4! 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4)\n\t105.clothes(3 11678 11679 11680)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11728,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11728 1 renewal bounce attack eff sc\n\t0.effect(0 16,0.15:3 0.0:0<5743 0.1:2 0.2:3 0.3:4 0.4:4 0.5:3 0.6:0 0.7:0 0.8:0 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11736,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#11736 1 renewal call lightning\n\t0.lightning(0 6,0.5:1 0.0:4[34 0.1:3! 0.2:3 0.3:3 0.4:3)\n\t104.attr(8)\n\t109.effect(2 -1)"
+ },
+ {
+  "gfx": 11737,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#11737 1 renewal call lightning_violet\n\t0.lightning(0 6,0.5:1 0.0:4[34 0.1:3! 0.2:3 0.3:3 0.4:3)\n\t104.attr(8)\n\t109.effect(2 -1)"
+ },
+ {
+  "gfx": 11738,
+  "mode": 5,
+  "impact": 11740,
+  "definition": "#11738 8 renewal cone of cold fly sc\n\t0.fly(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t105.clothes(1 11739)\n\t109.effect(5 11740)"
+ },
+ {
+  "gfx": 11742,
+  "mode": 5,
+  "impact": 11744,
+  "definition": "#11742 8 renewal cone of cold violet fly sc\n\t0.fly(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t105.clothes(1 11743)\n\t109.effect(5 11744)"
+ },
+ {
+  "gfx": 11746,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11746 1 renewal disintegrate sc\n\t0.effect(0 18,0.17:3 0.0:2[717 0.1:2 0.2:6! 0.3:5 0.4:5 0.5:3 0.6:3 0.7:3 0.8:3 0.9:2 0.10:1 0.11:3 0.12:1 0.13:4 0.14:5 0.15:5 0.16:4)\n\t104.attr(8)\n\t105.clothes(1 11747)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11748,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11748 1 renewal disintegrate violet sc\n\t0.effect(0 18,0.17:3 0.0:2[717 0.1:2 0.2:6! 0.3:5 0.4:5 0.5:3 0.6:3 0.7:3 0.8:3 0.9:2 0.10:1 0.11:3 0.12:1 0.13:4 0.14:5 0.15:5 0.16:4)\n\t104.attr(8)\n\t105.clothes(1 11749)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11750,
+  "mode": 7,
+  "impact": 11752,
+  "definition": "#11750 1 renewal eruption small sc\n\t0.effect(0 10,0.9:240[129 0.0:2[128 0.1:3 0.2:6 0.3:4 0.4:4 0.5:3 0.6:3 0.7:3 0.8:3)\n\t104.attr(8)\n\t105.clothes(1 11751)\n\t109.effect(7 11752)"
+ },
+ {
+  "gfx": 11752,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#11752 1 reneal eruption big sc\n\t0.effect(0 9,0.8:240 0.0:2 0.1:3<3080 0.2:7! 0.3:5 0.4:5 0.5:4 0.6:4 0.7:4)\n\t104.attr(8)\n\t105.clothes(1 11753)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 11754,
+  "mode": 7,
+  "impact": 11756,
+  "definition": "#11754 1 renewal eruption yellow small sc\n\t0.effect(0 10,0.9:240[129 0.0:2[128 0.1:3 0.2:6 0.3:4 0.4:4 0.5:3 0.6:3 0.7:3 0.8:3)\n\t104.attr(8)\n\t105.clothes(1 11755)\n\t109.effect(7 11756)"
+ },
+ {
+  "gfx": 11756,
+  "mode": 6,
+  "impact": -1,
+  "definition": "#11756 1 reneal eruption yellow big sc\n\t0.effect(0 9,0.8:240 0.0:2 0.1:3<3080 0.2:7! 0.3:5 0.4:5 0.5:4 0.6:4 0.7:4)\n\t104.attr(8)\n\t105.clothes(1 11757)\n\t109.effect(6 -1)"
+ },
+ {
+  "gfx": 11758,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11758 1 renewal sun burst sc\n\t0.effect(0 19,0.18:3 0.0:2[709 0.1:3 0.2:3 0.3:3 0.4:2 0.5:1 0.6:1 0.7:1 0.8:3 0.9:4 0.10:1 0.11:1! 0.12:2 0.13:4 0.14:5 0.15:4 0.16:3 0.17:3)\n\t104.attr(8)\n\t105.clothes(1 11759)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11760,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11760 1 renewal sun burst violet sc\n\t0.effect(0 19,0.18:3 0.0:2[709 0.1:3 0.2:3 0.3:3 0.4:2 0.5:1 0.6:1 0.7:1 0.8:3 0.9:4 0.10:1 0.11:1! 0.12:2 0.13:4 0.14:5 0.15:4 0.16:3 0.17:3)\n\t104.attr(8)\n\t105.clothes(1 11761)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11762,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#11762 8 renewal triple arrow fly sc\n\t0.fly(1 3,0.2:1 0.0:1 0.1:1)\n\t104.attr(8)\n\t105.clothes(1 11763)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 11764,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11764 1 renewal triple arrow buff sc\n\t0.animation(0 7,0.6:1 0.0:1 0.1:2<1489 0.2:2! 0.3:2 0.4:2 0.5:1)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11765,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11765 1 renewal uncanny dodge sc\n\t0.effect(0 15,0.14:4 0.0:3[1511 0.1:3 0.2:3 0.3:3 0.4:3 0.5:2 0.6:2 0.7:2 0.8:2 0.9:7 0.10:4 0.11:3 0.12:3 0.13:3)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11766,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11766 1 renewal uncanny dodge gold sc\n\t0.effect(0 15,0.14:4 0.0:3[1511 0.1:3 0.2:3 0.3:3 0.4:3 0.5:2 0.6:2 0.7:2 0.8:2 0.9:7 0.10:4 0.11:3 0.12:3 0.13:3)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11767,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11767 8 renewal chill toch eff sc\n\t0.effect(1 6,0.5:3 0.0:1[110 0.1:2 0.2:3 0.3:4 0.4:1!)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 11768)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11769,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#11769 8 renewal vampiric touch eff sc\n\t0.effect(1 6,0.5:3 0.0:1[103 0.1:2 0.2:3 0.3:4 0.4:1!)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 11770)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 11772,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11772 1 renewal brave mental eff sc\n\t0.effect(0 12,0.11:4 0.0:3[6498 0.1:3 0.2:3 0.3:3 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11773,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11773 1 renewal burning spirit eff sc\n\t0.effect(0 8,0.7:4 0.0:3[6499 0.1:3 0.2:3 0.3:4 0.4:4 0.5:4 0.6:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11777,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11777 1 renewal elemental fire eff sc\n\t0.effect(0 12,0.11:3 0.0:3[1496 0.1:3 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3! 0.8:3 0.9:3 0.10:3)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11926,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11926 1 disenchantment_antalas_small_sc\n\t0.ani(0 19,0.17:0 0.17:0<4841 0.0:0 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t104.attr(8)\n\t105.cloth(1 11929)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11927,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11927 1 disenchantment_fafurion_small_sc\n\t0.ani(0 19,0.17:0 0.17:0<4841 0.0:0 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t104.attr(8)\n\t105.cloth(1 11929)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11928,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#11928 1 disenchantment_valakas_small_sc\n\t0.ani(0 19,0.17:0 0.17:0<4841 0.0:0 0.1:2<3077 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:3 0.9:3 0.10:4 0.11:5 0.12:6 0.13:7 0.14:7 0.15:7 0.16:7)\n\t104.attr(8)\n\t105.cloth(1 11929)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 11958,
+  "mode": 5,
+  "impact": 11959,
+  "definition": "#11958 8 Ecilote fly eff sc\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t104.attr(8)\n\t109.effect(5 11959)"
+ },
+ {
+  "gfx": 12119,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12119 1 crister_darkslayer_eff_sc\n\t0.animation(0 12,0.11:2 0.0:2<6723 0.1:2! 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12120,
+  "mode": 5,
+  "impact": 12121,
+  "definition": "#12120 8 crister_tormblade_fly_eff_sc\n\t0.walk(1 3,0.0:2 0.1:2 0.2:2)\n\t104.attr(8)\n\t109.effect(5 12121)"
+ },
+ {
+  "gfx": 12141,
+  "mode": 5,
+  "impact": 12143,
+  "definition": "#12141 8 Dynamite_Throw\n\t0.animation(1 3,0.2:2 0.0:2 0.1:2)\n\t105.clothes(1 12142)\n\t109.effect(5 12143)"
+ },
+ {
+  "gfx": 12183,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12183 1 darkmeteor exp under eff sc\n\t0.effect(0 13,0.12:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(3 12184 12185 12186)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12189,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12189 1 darkeruption exp under eff sc\n\t0.effect(0 13,0.12:4 0.0:4 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(3 12190 12191 12192)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12248,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12248 1 seige meteor under mu\n\t0.effect(0 19,0.18:4 0.0:4 0.1:4<6698 0.2:4 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4)\n\t102.type(0)\n\t104.attr(128)\n\t105.clothes(3 12249 12250 12251)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12252,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12252 1 seige poison under mu\n\t0.effect(0 24,0.23:4 0.0:4<6699 0.1:4 0.2:4 0.3:4! 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4)\n\t102.type(0)\n\t104.attr(128)\n\t105.clothes(3 12253 12254 12255)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12256,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12256 1 seige tornado under mu\n\t0.effect(0 27,0.26:4 0.0:4<6700 0.1:4 0.2:4 0.3:4 0.4:4! 0.5:4 0.6:4 0.7:4 0.8:4 0.9:4 0.10:4 0.11:4 0.12:4 0.13:4 0.14:4 0.15:4 0.16:4 0.17:4 0.18:4 0.19:4 0.20:4 0.21:4 0.22:4 0.23:4 0.24:4 0.25:4)\n\t102.type(0)\n\t104.attr(128)\n\t105.clothes(3 12257 12258 12259)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12274,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12274 1=2241 catapult silence\n\t0.animation(0 13,0.12:4 0.0:4[845 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4 0.6:4 0.7:4 0.8:4! 0.9:4 0.10:4 0.11:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12471,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#12471 1 black elder death watch single eff sc\n\t0.effect(0 7,0.6:4 0.0:4<6746 0.1:4 0.2:4 0.3:4 0.4:4 0.5:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 12472)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 12524,
+  "mode": 4,
+  "impact": 12617,
+  "definition": "#12524 8 warrior axe fly\n\t0.walk(1 6,0.0:1 0.1:1<6816 0.2:1 0.3:1 0.4:1 0.5:1)\n\t102.type(0)\n\t109.effect(4 12617)\n\t105.clothes(1 12616)"
+ },
+ {
+  "gfx": 12583,
+  "mode": 5,
+  "impact": 12585,
+  "definition": "#12583 8 high valbados spell dir fly sc\n\t0.effect(1 3,0.0:1<4243 0.1:1 0.2:1)\n\t104.attr(8)\n\t105.clothes(1 12584)\n\t109.effect(5 12585)"
+ },
+ {
+  "gfx": 12615,
+  "mode": 3,
+  "impact": -1,
+  "definition": "#12615 8=12524 warrior turban axe fly\n\t0.animation(1 6,0.0:1 0.1:1 0.2:1 0.3:1 0.4:1 0.5:1)\n\t109.effect(3 -1)"
+ },
+ {
+  "gfx": 13209,
+  "mode": 2,
+  "impact": -1,
+  "definition": "#13209 1 new elite vampire att target eff sc\n\t0.effect(0 6,0.5:4 0.0:15 0.1:4 0.2:4 0.3:4 0.4:4)\n\t102.type(0)\n\t104.attr(8)\t\n\t109.effect(2 -1)"
+ },
+ {
+  "gfx": 13270,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13270 8=4162 vmagic\n\t0.animation(1 13,0.12:1 0.0:1 0.1:1 0.2:1<1391 0.3:1 0.4:2 0.5:2 0.6:2 0.7:3 0.8:3 0.9:3 0.10:4 0.11:4)\n\t104.attr(8)\n  109.effect(1 -1)"
+ },
+ {
+  "gfx": 13282,
+  "mode": 0,
+  "impact": -1,
+  "definition": "#13282 1=3935 om advance eff\n\t0.effect(0 19,0.18:4 0.0:2<1356 0.1:2 0.2:2 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2 0.10:2 0.11:2 0.12:2 0.13:3 0.14:4 0.15:4 0.16:4 0.17:5)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(0 -1)"
+ },
+ {
+  "gfx": 13325,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13325 1=7780 Death Heal\n\t0.animation(0 21,0.20:2 0.0:2 0.1:2 0.2:2[1495 0.3:2 0.4:2 0.5:2 0.6:2 0.7:2 0.8:2 0.9:2! 0.10:2 0.11:2 0.12:2 0.13:2 0.14:2 0.15:2 0.16:2 0.17:2 0.18:2 0.19:2)\n\t104.attr(8)\n\t105.clothes(1 7831)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13338,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13338 1 magicdoll attack blue mu\n\t0.effect(0 9,0.8:3 0.0:3 0.1:3<1391 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3)\n\t102.type(0)\n\t104.attr(128)\n\t105.clothes(1 13339)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13340,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13340 1 magicdoll attack blue mu\n\t0.effect(0 9,0.8:3 0.0:3 0.1:3<1391 0.2:3 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3)\n\t102.type(0)\n\t104.attr(128)\n\t105.clothes(1 13341)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13542,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13542 1 tw real blaze shock\n\t0.effect(0 13,0.12:2 0.0:2<1357 0.1:2 0.2:2 0.3:3 0.4:3 0.5:3 0.6:3 0.7:3 0.8:4 0.9:4 0.10:4 0.11:4)\n\t102.type(0)\n\t104.attr(8)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13987,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13987 1 tw holy magic a\n\t0.effect(0 7,0.6:5 0.0:2<956 0.1:2 0.2:2! 0.3:3 0.4:4 0.5:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 13988)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13989,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13989 1 tw holy magic a cri\n\t0.effect(0 7,0.6:5 0.0:2<956 0.1:2 0.2:2! 0.3:3 0.4:4 0.5:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 13990)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13991,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13991 1 tw holy magic b\n\t0.effect(0 10,0.9:4 0.0:2<958 0.1:2 0.2:2! 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 13992)\n\t109.effect(1 -1)"
+ },
+ {
+  "gfx": 13993,
+  "mode": 1,
+  "impact": -1,
+  "definition": "#13993 1 tw holy magic b cri\n\t0.effect(0 10,0.9:4 0.0:2<958 0.1:2 0.2:2! 0.3:3 0.4:3 0.5:3 0.6:4 0.7:4 0.8:4)\n\t102.type(0)\n\t104.attr(8)\n\t105.clothes(1 13994)\n\t109.effect(1 -1)"
+ }
+]
