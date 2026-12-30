@@ -18,6 +18,15 @@
   共 1071 條。`182_partial_keep` 31 種不含在內（182 已有部分圖、定義不覆蓋）。
 - `mapping-22000-22022.csv`：圖號碰撞 23 號登記（2026-12-29 同步，
   狀態 REGISTERED_NOT_BAKED，見下方專節）。
+- `mapping-digit-conflict-22017-22048.csv`／
+  `list-spr-definitions-digit-conflict.txt`：數字衝突全改（2026-12-30
+  使用者定案）：2760–2810 飄血數字/MISS 號段內所有非數字 GFX
+  全改 22017–22048，含黑妖男女本體 2786/2796→22017/22021、
+  商人 2794→22019、36 範本、技能 10003/10004/12057 castgfx。
+  22017–22022 原 source-only 登記改為本體號；殺人蜂 2788/2789
+  先前已改 18093/18094 不重複。前端烘 22017–22048 入基本包、
+  5861=22017、5862=22021、2907=22019 繼承引用同步，
+  後端跑 `lj1_182server/bat/apply-gfx-digit-conflict.bat`。
 - `summon-repair-279-manifest.json`／`summon-repair-279.csv`：
   GM 召喚清單（L1Monster 1098 範本／504 GFX）中手機正式包缺圖或
   動作不全的 279 主 GFX 補充清單（2026-12-29）。其中 212 種不在

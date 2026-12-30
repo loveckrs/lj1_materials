@@ -16,9 +16,9 @@ new_gfx,old_gfx_363,target,template_or_skill_ids,purpose,status
 22014,2798,attached/overlay,,眼魔第二光效,REGISTERED_NOT_BAKED
 22015,2805,attached/overlay,,殭屍王 screen 光效,REGISTERED_NOT_BAKED
 22016,2806,skills.castgfx,10000,殭屍王 multiply 光效 (腐蝕之血),REGISTERED_NOT_BAKED
-22017,2786,source-only,,5861 source 像素 (勿改黑妖玩家2786),REGISTERED_NOT_BAKED
-22018,2787,source-only shadow,,5861 source 影,REGISTERED_NOT_BAKED
-22019,2794,source-only,,2907 source 像素 (勿改182商人/傳送師2794共14範本),REGISTERED_NOT_BAKED
-22020,2795,source-only shadow,,2907 source 影,REGISTERED_NOT_BAKED
-22021,2796,source-only,,5862 source 像素 (勿改黑妖玩家2796),REGISTERED_NOT_BAKED
-22022,2797,source-only shadow,,5862 source 影,REGISTERED_NOT_BAKED
+22017,2786,player classId,,darkelf pc male body (2026-12-30 digit-conflict renumber, was source-only),REGISTERED_NOT_BAKED
+22018,2787,shadow,,darkelf pc male shadow,REGISTERED_NOT_BAKED
+22019,2794,npc.gfxid,,darkelf manc body x15 templates (2026-12-30 digit-conflict renumber),REGISTERED_NOT_BAKED
+22020,2795,shadow,,darkelf manc shadow,REGISTERED_NOT_BAKED
+22021,2796,player classId,,darkelf pc female body (2026-12-30 digit-conflict renumber, was source-only),REGISTERED_NOT_BAKED
+22022,2797,shadow,,darkelf pc female shadow,REGISTERED_NOT_BAKED
