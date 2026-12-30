@@ -10,7 +10,7 @@
   - `363/index/`：各 pak 的 .idx 索引原檔
 - `182/`：182 抽取子集（船艙海面、地圖磚、夢島、內嵌 SPR 等），同樣只放抽取後檔案，見 `182/README.md`。
   - `182/depth/`＋`182/basic/sprites/main/`＋`182/map/loose/`＋`182/index/Sprite.idx`：2026-12-29 深度重烘全集（SPR 原檔 61,129、地圖 chunk 2,577、part 原始記錄索引、深度 RE），見 `182/depth/README.md`。
-  - `182/map/tile/`＋`182/index/Tile.idx`：2026-12-29 補 182 `Tile.pak` 完整抽出 TIL 原檔 4,027 檔（數字 bank 4,026、0–4053，438,357,413 bytes；含非數字 `list.til`），全圖逐格深度重烘用，**182 原版、勿拿同號 363 地磚替代**；索引 `182/depth/tile-index.csv`，見 `182/depth/README.md`。
+  - `182/map/tile/`＋`182/index/Tile.idx`：2026-12-29 補 182 `Tile.pak` 完整抽出 TIL 原檔 4,027 檔（數字 bank 4,026、0–4053，438,357,413 bytes；含非數字 `list.til`），全圖逐格深度重烘用，**182 原版、勿拿同號 363 地磚替代**；2026-12-30 補 182 `.lac` 7 檔（pier1-4、ship1/2、water）；索引 `182/depth/tile-index.csv`，見 `182/depth/README.md`。
 
 ## 不放什麼
 - 363 原檔（`363-clean.rar` 約 2.7 GB）、182 客戶端原檔、原始 pak：內容已抽出，不進 git；另外雲端備份。

@@ -18,7 +18,7 @@
 - `spr-index.csv`：61,129 列 `file,pak_entry,pak_offset,size,sha256`。
 - `../map/tile/`：182 `Tile.pak` 完整抽出 TIL 原檔 **4,027 檔、438,357,413 bytes**（數字 bank 4,026 個、0–4053，另含非數字 `list.til`；檔名小寫、無大小寫碰撞），2026-12-29 補齊全圖逐格深度重烘缺口（先前 182 樹 distinct bank 僅 186；map4 chunk `7ffc7ff7` 引用的 50 個 bank 含 0 號，補齊後全在）。**182 原版，勿拿同號 363 地磚替代**；夢島 1854/1857 的 363 補充版只在 `../map/dream-island-303/tile/`，本全集同號為 182 原檔。
 - `tile-index.csv`：4,027 列 `file,pak_entry,bank,pak_offset,size,sha256`。
-- `../index/Tile.idx`：182 `Tile.idx` 原檔（首 dword 4,036 筆、每筆 28B：u32 offset、20B 名稱、u32 size；.til 4,027＋.lac 7＋list.spr＋MagicDollDesc.xml，本批只抽 .til，pak 本體不進倉庫）。
+- `../index/Tile.idx`：182 `Tile.idx` 原檔（首 dword 4,036 筆、每筆 28B：u32 offset、20B 名稱、u32 size；.til 4,027＋.lac 7＋list.spr＋MagicDollDesc.xml，2026-12-30 補抽 .lac 7 檔（pier1-4、ship1/2、water，船艙海面捲動背景用）至 `../map/tile/`，pak 本體不進倉庫）。
 - `../index/Sprite.idx`：182 `Sprite.idx` 原檔（首 dword 筆數 68,198，
   每筆 28B：u32 offset、20B 名稱、u32 size）。pak 本體不進倉庫；
   要重抽非 spr 條目（tbt/img 等）需另行處理，本批只抽 spr。
